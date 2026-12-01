@@ -1,0 +1,26 @@
+{
+  "classification": "OBSERVED_BOUNDED_REGRESSION",
+  "python": "3.13.5",
+  "git_blobs": {
+    "master": "4e9ff8bb5b34c5146d63b6f37e0a0b2ebf1c2d4f",
+    "math_tests": "171aad4eb1a25fb88c74dcdd45f0a7da048a2ed7",
+    "authorization": "da7950ac4dae07a4142e87764a08f451610489cb",
+    "authorization_tests": "4b4ca31fc2145463df8815060bc51bf949326f38"
+  },
+  "command": "python -m unittest discover -s tests -v",
+  "mathematical_tests_passed": 14,
+  "authorization_tests_passed": 5,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.006,
+  "structural_audit": {
+    "status": "PASS",
+    "requirements": 40,
+    "obligations": 16,
+    "approved_gates": 0
+  },
+  "lean_build": "NOT_RUN",
+  "independent_review": false,
+  "universal_grh_verified": false,
+  "certified_artifacts": 0
+}
