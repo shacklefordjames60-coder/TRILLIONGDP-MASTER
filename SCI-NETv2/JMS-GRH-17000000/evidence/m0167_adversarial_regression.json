@@ -1,0 +1,29 @@
+{
+  "classification": "OBSERVED_LOCAL_SYNTHETIC_REGRESSION",
+  "master_blob": "4e9ff8bb5b34c5146d63b6f37e0a0b2ebf1c2d4f",
+  "adversarial_test_blob": "eed2e9349103323466f472e1701e10fc5386405c",
+  "math_test_blob": "171aad4eb1a25fb88c74dcdd45f0a7da048a2ed7",
+  "authorization_blob": "da7950ac4dae07a4142e87764a08f451610489cb",
+  "authorization_test_blob": "4b4ca31fc2145463df8815060bc51bf949326f38",
+  "command": "python -m unittest discover -s tests -v",
+  "tests": 33,
+  "passed": 31,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "elapsed_seconds": 0.02,
+  "known_defects": [
+    "zero_count_complete accepts bool",
+    "zero_count_complete accepts float"
+  ],
+  "spectral_counterexample": {
+    "moment_formula": "1 + 2^k + (-4)^k/1000",
+    "hankel_determinant": "403/250",
+    "p11": "-268163/125"
+  },
+  "independent_review": false,
+  "lean_build": "NOT_RUN",
+  "l_function_zero_workload": false,
+  "universal_grh_verified": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
