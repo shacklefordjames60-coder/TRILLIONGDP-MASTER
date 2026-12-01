@@ -1,0 +1,13 @@
+{
+  "classification": "OBSERVED_SOFTWARE_FIXTURE",
+  "source_blob": "da7950ac4dae07a4142e87764a08f451610489cb",
+  "test_blob": "4b4ca31fc2145463df8815060bc51bf949326f38",
+  "test_methods": 5,
+  "passed": 5,
+  "failed": 0,
+  "negative_field_combinations": 40,
+  "independent_review": false,
+  "mathematical_proof": false,
+  "certified_artifacts": 0,
+  "gate_authorized": false
+}
