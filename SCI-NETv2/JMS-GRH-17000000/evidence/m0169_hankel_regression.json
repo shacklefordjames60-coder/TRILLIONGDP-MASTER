@@ -1,0 +1,36 @@
+{
+  "classification": "OBSERVED_LOCAL_BOUNDED_REGRESSION",
+  "python": "3.13.5",
+  "command": "python -m unittest discover -s tests -v",
+  "source_blobs": {
+    "master": "4e9ff8bb5b34c5146d63b6f37e0a0b2ebf1c2d4f",
+    "authorization": "da7950ac4dae07a4142e87764a08f451610489cb",
+    "spectral": "f9b3e3f2a64e69898471ff73cf06bacc42e07ea3",
+    "hankel": "33b6bfa67f97b26b253727b47e0fc6e65aff587e"
+  },
+  "test_blobs": {
+    "authorization": "4b4ca31fc2145463df8815060bc51bf949326f38",
+    "math": "171aad4eb1a25fb88c74dcdd45f0a7da048a2ed7",
+    "adversarial": "eed2e9349103323466f472e1701e10fc5386405c",
+    "spectral": "c458157da4f7dca2684f016e75f94a3778505fd9",
+    "hankel": "a01a16c0875853d4cbdb0c690e2b6ab98a3ede6e"
+  },
+  "tests": 52,
+  "passed": 50,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 9,
+  "elapsed_seconds": 0.014,
+  "fixture": {
+    "determinant": "20",
+    "lambda_lower": "10/21",
+    "tail_upper": "1/8",
+    "margin": "59/168"
+  },
+  "legacy_master_changed": false,
+  "independent_review": false,
+  "lean_build": "NOT_RUN",
+  "universal_grh_verified": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
