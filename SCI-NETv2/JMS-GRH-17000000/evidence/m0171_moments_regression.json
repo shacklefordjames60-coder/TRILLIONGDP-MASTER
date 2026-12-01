@@ -1,0 +1,37 @@
+{
+  "classification": "OBSERVED_LOCAL_BOUNDED_REGRESSION",
+  "python": "3.13.5",
+  "command": "python -m unittest discover -s tests -v",
+  "local_source_blobs": {
+    "master": "4e9ff8bb5b34c5146d63b6f37e0a0b2ebf1c2d4f",
+    "authorization": "da7950ac4dae07a4142e87764a08f451610489cb",
+    "spectral": "f9b3e3f2a64e69898471ff73cf06bacc42e07ea3",
+    "hankel": "33b6bfa67f97b26b253727b47e0fc6e65aff587e",
+    "jensen": "48f73124d0ee1698a554ef8052c66ec559d873af",
+    "moments": "8030b202468914682485db00b6375c4772fc02fa"
+  },
+  "local_test_blobs": {
+    "authorization": "4b4ca31fc2145463df8815060bc51bf949326f38",
+    "math": "171aad4eb1a25fb88c74dcdd45f0a7da048a2ed7",
+    "adversarial": "eed2e9349103323466f472e1701e10fc5386405c",
+    "spectral": "c458157da4f7dca2684f016e75f94a3778505fd9",
+    "hankel": "a01a16c0875853d4cbdb0c690e2b6ab98a3ede6e",
+    "jensen": "1834ac868660b824664bd57b459691b5a881e14b",
+    "moments": "310d7b897fcd37bfb0aefffa09b1e0dfc2138a54"
+  },
+  "execution_log_sha256": "a299f750b3587757f3bacbe33167ceca70ae9e375f12cd63a7c7537dd58291b6",
+  "tests": 75,
+  "passed": 73,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 12,
+  "elapsed_seconds": 0.016,
+  "dimension_limit": 32,
+  "actual_L_function_moments_tested": false,
+  "infinite_determinacy_verified": false,
+  "independent_review": false,
+  "lean_build": "NOT_RUN",
+  "universal_grh_verified": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
