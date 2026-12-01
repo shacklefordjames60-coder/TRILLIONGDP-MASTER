@@ -1,0 +1,19 @@
+{
+  "classification": "OBSERVED_LOCAL_SYNTHETIC_REGRESSION",
+  "command": "python -m unittest discover -s tests -v",
+  "tests": 138,
+  "passed": 136,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 8,
+  "elapsed_seconds": 0.47,
+  "source_blob": "775bb2dc9aeaad7684e26b63bef620f7a8b1bc75",
+  "test_blob": "acc0bf2b9315bbc06edfff4097e47cfd18e62b33",
+  "log_sha256": "c1f49609679f6ab1509aa3ac50a31c7682ad384a48efc283fed06dac331d645d",
+  "actual_xi_evaluated": false,
+  "universal_positivity_proved": false,
+  "independent_review": false,
+  "lean_build": "NOT_RUN",
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
