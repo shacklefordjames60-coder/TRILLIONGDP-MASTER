@@ -1,0 +1,29 @@
+{
+  "classification": "OBSERVED_LOCAL_REFERENCE_REGRESSION",
+  "python": "3.13.5",
+  "focused_command": "python -m unittest discover -s tests -p test_mertens_energy_m0215.py -v",
+  "focused": {
+    "tests": 8,
+    "passed": 8,
+    "failures": 0,
+    "elapsed_seconds": 0.001
+  },
+  "initial_focused_failure": "incorrect expected fixture values, corrected",
+  "full_workspace": {
+    "tests_discovered": 236,
+    "errors": 1,
+    "status": "INCOMPLETE_FAILED_IMPORT",
+    "missing_dependency": "completion_m0180",
+    "missing_historical_test_modules": 5
+  },
+  "source_blob": "e386cbc63da948d402ad8fcc3f78a8bccb2ec3a8",
+  "test_blob": "a0e3dcfbbe4bc016bdb5a5b7e33ea014cb4b5c9a",
+  "log_sha256": "2d957565591b9060993c2bc13bc816cbaa66435a9918f32299aa07d2fef69b1d",
+  "actual_xi_evaluated": false,
+  "production_mertens_workload": false,
+  "universal_convergence_proved": false,
+  "independent_review": false,
+  "lean_build": "NOT_RUN",
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
