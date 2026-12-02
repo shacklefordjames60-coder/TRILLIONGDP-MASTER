@@ -1,0 +1,43 @@
+{
+  "classification": "OBSERVED_LOCAL_REFERENCE_REGRESSION",
+  "python": "3.13.5",
+  "baseline": {
+    "tests": 487,
+    "passed": 485,
+    "expected_failures": 2,
+    "log_sha256": "9b422483e880c5f6ab3f5c119b753ca9b8ebb7a3b8908bb9fd25e83c69df0339"
+  },
+  "initial": {
+    "tests": 495,
+    "errors": 6,
+    "expected_failures": 2,
+    "log_sha256": "ce64dce7a8dd9c9e67549ee53433efa2f3b0b717343761a214d92415e12e91c4"
+  },
+  "focused": {
+    "tests": 8,
+    "passed": 8,
+    "log_sha256": "6f1d86fe162bf0f3936c322ca12a9c41ab55b91dbaa8bf5f9e57983bb36ac36c"
+  },
+  "expanded": {
+    "tests": 495,
+    "passed": 493,
+    "expected_failures": 2,
+    "unexpected_failures": 0,
+    "elapsed_seconds": 0.794,
+    "log_sha256": "8fbf0efc1d6ac35cb8732e909e156faa3c57df3effdc0511a52297c426a80dd6"
+  },
+  "source_blob": "8455e21426a812ebb84401648750dd4cced9dd95",
+  "test_blob": "3c0f016eec9881c142b6d66e7351501ca3c8d7c7",
+  "zeta_correspondence_verified": false,
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED",
+  "isolated_migration": {
+    "tests": 495,
+    "passed": 495,
+    "expected_failures": 0,
+    "applied_to_main": false,
+    "log_sha256": "21e4bf2420514963f6cb7ff71d66828644e2f19d2f637be813e2f6f2f4a668d7"
+  }
+}
