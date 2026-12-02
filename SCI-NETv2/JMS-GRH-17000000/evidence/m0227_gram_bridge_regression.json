@@ -1,0 +1,27 @@
+{
+  "classification": "OBSERVED_LOCAL_REFERENCE_REGRESSION",
+  "python": "3.13.5",
+  "baseline": {
+    "tests": 383,
+    "passed": 381,
+    "expected_failures": 2,
+    "elapsed_seconds": 0.66
+  },
+  "tests": 391,
+  "passed": 389,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 8,
+  "elapsed_seconds": 0.665,
+  "command": "python -m unittest discover -s tests -v",
+  "source_blob": "f585759b77f043eb40a4f4758e5bcdf6b65cf118",
+  "test_blob": "39948090ed3c411746159003b7adfa5a3818333f",
+  "log_sha256": "9eb0642b0805c5c97e1ec0d385af38c902b5b986d6febde510bb96eb482a470b",
+  "external_source": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf",
+  "external_arithmetic_premises_verified_locally": false,
+  "local_lean_replay": false,
+  "independent_project_proof": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
