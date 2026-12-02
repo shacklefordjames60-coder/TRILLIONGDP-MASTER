@@ -1,0 +1,59 @@
+name: JMS-GRH merged candidate regression
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'SCI-NETv2/JMS-GRH-17000000/**'
+      - '.github/workflows/jms-grh-regression.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run candidate tests and record evidence
+        working-directory: SCI-NETv2/JMS-GRH-17000000
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p ci-evidence
+          git rev-parse HEAD | tee ci-evidence/commit.txt
+          python3 --version | tee ci-evidence/python.txt
+          python3 - <<'PY' 2>&1 | tee ci-evidence/regression.log
+          import unittest
+          from pathlib import Path
+          def flatten(suite):
+              for item in suite:
+                  if isinstance(item, unittest.TestSuite):
+                      yield from flatten(item)
+                  else:
+                      yield item
+          loader = unittest.TestLoader()
+          suite = loader.discover("tests")
+          ids = [t.id() for t in flatten(suite)]
+          Path("ci-evidence/test-identities.txt").write_text("\n".join(sorted(ids))+"\n")
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          if loader.errors or len(ids) != len(set(ids)) or len(ids) != 606:
+              raise SystemExit("Unexpected discovery count, duplicate identity or discovery error")
+          if result.testsRun != len(ids) or not result.wasSuccessful() or result.skipped or result.expectedFailures or result.unexpectedSuccesses:
+              raise SystemExit("Regression acceptance failed")
+          PY
+      - name: Hash evidence
+        if: always()
+        working-directory: SCI-NETv2/JMS-GRH-17000000
+        shell: bash
+        run: |
+          if [ -d ci-evidence ]; then
+            (cd ci-evidence && sha256sum *.txt *.log > SHA256SUMS)
+          fi
+      - name: Upload regression evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: jms-grh-regression
+          path: SCI-NETv2/JMS-GRH-17000000/ci-evidence/
+          if-no-files-found: error
