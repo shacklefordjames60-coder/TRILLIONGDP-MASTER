@@ -1,0 +1,29 @@
+{
+  "classification": "OBSERVED_FOCUSED_REFERENCE_REGRESSION_FULL_BASELINE_INCOMPLETE",
+  "python": "3.13.5",
+  "focused": {
+    "command": "python -m unittest discover -s tests -p 'test_cm_m0228.py' -v",
+    "tests": 8,
+    "passed": 8,
+    "failures": 0,
+    "elapsed_seconds": 0.008,
+    "log_sha256": "6b7bc663648f9b39dba01eec65b66ff8fa81b37a7e55cee138502352b579908e"
+  },
+  "full": {
+    "command": "python -m unittest discover -s tests",
+    "tests_run": 382,
+    "expected_failures": 2,
+    "setup_errors": 1,
+    "elapsed_seconds": 0.884,
+    "log_sha256": "5f1717bda46d5df6e5c5e62aa684722401ad80c7804e02f0a729ed53694f410f",
+    "complete": false,
+    "blocker": "M0.225 upstream metadata fixtures absent; historical baseline not fully recovered"
+  },
+  "source_blob": "a236b2a69646433c69a10cbfa0f968e49698a26a",
+  "test_blob": "0b82da921286cf7b886d5d796984a7c8590d018a",
+  "theta_bound_verified": false,
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
