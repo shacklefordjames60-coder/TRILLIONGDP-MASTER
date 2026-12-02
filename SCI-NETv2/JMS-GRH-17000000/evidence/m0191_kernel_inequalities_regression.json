@@ -1,0 +1,24 @@
+{
+  "classification": "OBSERVED_LOCAL_SYNTHETIC_REGRESSION",
+  "command": "python -m unittest discover -s tests -v",
+  "tests": 175,
+  "passed": 173,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 9,
+  "elapsed_seconds": 0.786,
+  "source_blob": "d9dbb53cf223c71344ddb9b8514f3ae5ec9e3df7",
+  "test_blob": "49c7e56f071f1faae040c398e068fb4197d9b85b",
+  "log_sha256": "599836309d3906c3c960f26e29cde12a9954a7d6e1ce72232febc283f0f1d81d",
+  "actual_xi_evaluated": false,
+  "universal_positivity_proved": false,
+  "independent_review": false,
+  "lean_build": "NOT_RUN",
+  "certified_artifacts": 0,
+  "authorization": "DISABLED",
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561287/",
+    "https://www.math.kent.edu/~varga/pub/paper_161.pdf",
+    "https://hrcak.srce.hr/file/12426"
+  ]
+}
