@@ -1,0 +1,32 @@
+{
+  "classification": "OBSERVED_FOCUSED_REFERENCE_REGRESSION_FULL_BASELINE_INCOMPLETE",
+  "python": "3.13.5",
+  "baseline": {
+    "tests_run": 422,
+    "expected_failures": 2,
+    "setup_errors": 1,
+    "elapsed_seconds": 0.859,
+    "log_sha256": "6c1372a48a33d6716ddad85ba5ec60441aaea366f80ff150e40a2379fe402907"
+  },
+  "focused": {
+    "tests": 8,
+    "passed": 8,
+    "elapsed_seconds": 0.001,
+    "log_sha256": "655d1a75386ee03ee22c59b87574622b27a591ea02da3f76076a417f3f984fcb"
+  },
+  "full": {
+    "tests_run": 430,
+    "expected_failures": 2,
+    "setup_errors": 1,
+    "elapsed_seconds": 0.69,
+    "complete": false,
+    "log_sha256": "31da9f3a7950663221a2a74df3f75e303392541cc23dc17151ab1d53ce43c673"
+  },
+  "source_blob": "37e204696099741ee97f02305a87a17a1363638a",
+  "test_blob": "c60644fb7d61f7f7b6802c2caddcbc920526e130",
+  "theta_bound_verified": false,
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
