@@ -51,13 +51,63 @@ jobs:
           if result.testsRun != len(ids) or not result.wasSuccessful() or result.skipped or result.expectedFailures or result.unexpectedSuccesses:
               raise SystemExit("Regression acceptance failed")
           PY
+      - name: Verify master structural contracts and closed authorization
+        working-directory: SCI-NETv2/JMS-GRH-17000000
+        shell: bash
+        run: |
+          set -euo pipefail
+          master=src/JMS_GRH_17000000_MASTER_M0158.py
+          python3 "$master" --audit | tee ci-evidence/structural-audit.json
+          python3 "$master" --gates > ci-evidence/gate-contracts.json
+          python3 "$master" --obligations > ci-evidence/proof-obligations.json
+          python3 "$master" --provenance > ci-evidence/source-provenance.json
+          python3 "$master" > ci-evidence/master-status.json
+          python3 - <<'PY' | tee ci-evidence/structural-validation.log
+          import json, hashlib
+          from pathlib import Path
+          evidence = Path("ci-evidence")
+          def load(name):
+              return json.loads((evidence / name).read_text())
+          def require(condition, message):
+              if not condition:
+                  raise SystemExit(message)
+          audit = load("structural-audit.json")
+          expected = dict(structural_status="PASS", issues=[], gates=8, requirements=40,
+                          obligations=16, approved_gates=0, authorization="DISABLED",
+                          certified_artifacts=0, math_regression="NOT_RUN", lean_build="NOT_RUN")
+          require(audit == expected, "Unexpected master structural audit")
+          plan = load("gate-contracts.json")
+          gates = plan["gates"]
+          require(set(gates) == {f"G{i}" for i in range(8)}, "Gate inventory mismatch")
+          ids = []
+          for key, gate in gates.items():
+              require(gate["status"] == "CLOSED_PENDING_INDEPENDENT_EVIDENCE", "Gate not closed")
+              for req in gate["requirements"]:
+                  require(req["status"] == "NOT_VERIFIED_IN_THIS_RELEASE", "Unexpected requirement promotion")
+                  require(req["id"].startswith(key+"-R"), "Requirement binding mismatch")
+                  ids.append(req["id"])
+          require(len(ids) == len(set(ids)) == 40, "Requirement inventory mismatch")
+          obligations = load("proof-obligations.json")
+          seen = set()
+          for o in obligations["obligations"]:
+              require(o["obligation_id"] not in seen and o["gate"] in gates and set(o["requires"]) <= seen, "Invalid obligation dependency")
+              seen.add(o["obligation_id"])
+          require(len(seen) == 16 and obligations["authorized"] is False, "Obligation inventory or authorization mismatch")
+          status = load("master-status.json")
+          require(status["certification"] == "NOT_CERTIFIED" and status["open_gates"] == 0 and status["closed_gates"] == 8 and status["certified_artifacts"] == 0 and status["external_receipt_ingestion"] == "DISABLED" and status["accepted_theorems"] == [], "Unexpected certification promotion")
+          source = Path("src/JMS_GRH_17000000_MASTER_M0158.py").read_bytes()
+          provenance = load("source-provenance.json")
+          require(provenance["current_source_sha256"] == hashlib.sha256(source).hexdigest() and provenance["bytes"] == len(source) and provenance["independent_approval"] is False, "Source provenance mismatch")
+          print("STRUCTURAL PASS: 8 closed gates, 40 unverified requirements, 16 obligations, zero certified artifacts")
+          print("This check is structural only; no independent approval, Lean replay or mathematical proof claimed.")
+          PY
       - name: Hash evidence
         if: always()
         working-directory: SCI-NETv2/JMS-GRH-17000000
         shell: bash
         run: |
           if [ -d ci-evidence ]; then
-            (cd ci-evidence && sha256sum *.txt *.log > SHA256SUMS)
+            (cd ci-evidence && find . -maxdepth 1 -type f ! -name SHA256SUMS -printf '%f\\0' | sort -z | xargs -0 -r sha256sum > SHA256SUMS)
           fi
       - name: Upload regression evidence
         if: always()
