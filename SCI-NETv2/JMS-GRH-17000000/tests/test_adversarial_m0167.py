@@ -86,12 +86,10 @@ class AdversarialMath(unittest.TestCase):
         self.assertLess(p[11].hi,0)
         self.assertEqual(M.negative_witness(M.hankel(p,1,11),[Q(1)]).predicate,'NEGATIVE_HANKEL_WITNESS')
 
-    @unittest.expectedFailure
     def test_known_gap_boolean_count(self):
-        # Strict integer schema should reject bool; inherited helper does not.
+        # Strict integer schema rejects bool.
         with self.assertRaises((ValueError,TypeError)): M.zero_count_complete(True,[1])
 
-    @unittest.expectedFailure
     def test_known_gap_float_count(self):
         with self.assertRaises((ValueError,TypeError)): M.zero_count_complete(1.0,[1])
 
