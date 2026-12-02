@@ -36,3 +36,44 @@ def overlap_bounds(left, right, error1, error2):
                 intercept_difference_squared=norm2*(1/w+12*center**2/w**3),
                 premises_verified=False,universal_grh_verified=False,
                 project_certified=False,authorization='DISABLED')
+
+
+def detrend(values, start=0):
+    """Values on consecutive unit cells starting at a rational coordinate."""
+    v = tuple(map(exact_q, values))
+    x = exact_q(start)
+    n = len(v)
+    if not 1 <= n <= 512:
+        raise ValueError('Reference budget exceeded')
+    center = x+Q(n,2)
+    mean = sum(v,Q(0))/n
+    cross = sum((z*(Q(j*2+1-n,2)) for j,z in enumerate(v)),Q(0))
+    slope = 12*cross/n**3
+    energy = sum((z*z for z in v),Q(0))-n*mean**2-Q(n**3,12)*slope**2
+    if energy < 0:
+        raise ArithmeticError('Negative projection residual')
+    return dict(center=center,mean=mean,slope=slope,intercept=mean-slope*center,
+                energy=energy,universal_grh_verified=False,project_certified=False,
+                authorization='DISABLED')
+
+
+def affine_energy(intercept, slope, left, right):
+    """Exact squared integral of a real affine function."""
+    a,b,l,r = map(exact_q,(intercept,slope,left,right))
+    if not l < r:
+        raise ValueError('Invalid interval')
+    w = r-l
+    return w*(a+b*(l+r)/2)**2+w**3*b*b/12
+
+
+def overlap_limits(left, right, energy_one, energy_two):
+    """Conditional difference bounds for fits to the same function on an overlap."""
+    l,r,e,f = map(exact_q,(left,right,energy_one,energy_two))
+    if not l < r or e<0 or f<0:
+        raise ValueError('Invalid overlap premises')
+    w = r-l
+    budget = 2*(e+f)
+    return dict(center=(l+r)/2,center_gap_squared=budget/w,
+                slope_gap_squared=12*budget/w**3,premises_verified=False,
+                universal_grh_verified=False,project_certified=False,
+                authorization='DISABLED')
