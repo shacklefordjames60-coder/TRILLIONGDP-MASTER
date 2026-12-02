@@ -1,0 +1,23 @@
+{
+  "classification": "OBSERVED_FOCUSED_REFERENCE_REGRESSION_FULL_BASELINE_INCOMPLETE",
+  "focused": {
+    "tests": 8,
+    "passed": 8,
+    "elapsed_seconds": 0.001,
+    "log_sha256": "73d0fc4fd19a5e89577ac4b2fbff62d10702dbc0d700ced4ebcbe02f33a13e8f"
+  },
+  "full": {
+    "tests_run": 422,
+    "expected_failures": 2,
+    "setup_errors": 1,
+    "elapsed_seconds": 0.853,
+    "complete": false,
+    "log_sha256": "1ca02d417e3452c1267799404a629ddfab8599736721f677fd8daf7a290dc1df"
+  },
+  "source_blob": "9a8ca0fbda855ba799689584d5d7c2cc445b00b0",
+  "test_blob": "c365b7abe94115b32bc932510f65808265efd88b",
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
