@@ -611,9 +611,12 @@ class _ReferenceMath:
 
     @staticmethod
     def zero_count_complete(upper_count: int, isolated_counts: Sequence[int]) -> bool:
-        if upper_count<0 or any(k<1 for k in isolated_counts): raise ValueError('Invalid counts')
+        if type(upper_count) is not int: raise TypeError('Exact integer count required')
+        counts=tuple(isolated_counts)
+        if any(type(k) is not int for k in counts): raise TypeError('Exact integer multiplicities required')
+        if upper_count<0 or any(k<1 for k in counts): raise ValueError('Invalid counts')
         # Caller must verify same region, disjoint enclosures and certified multiplicities.
-        return sum(isolated_counts)==upper_count
+        return sum(counts)==upper_count
 
     @staticmethod
     def dirichlet_tail(s_abs_upper: Q, sigma: Q, N: int, partial_sum_bound: Q, N_pow_sigma_lower: Q) -> Q:
