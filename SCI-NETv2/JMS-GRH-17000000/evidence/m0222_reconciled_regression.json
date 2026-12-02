@@ -1,0 +1,32 @@
+{
+  "classification": "OBSERVED_LOCAL_RECONCILED_REFERENCE_REGRESSION",
+  "supersedes_for_current_source": "evidence/m0222_detrend_regression.json",
+  "python": "3.13.5",
+  "command": "python -m unittest discover -s tests -v",
+  "baseline": {
+    "tests": 341,
+    "passed": 339,
+    "expected_failures": 2,
+    "elapsed_seconds": 0.736
+  },
+  "tests": 351,
+  "passed": 349,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 10,
+  "elapsed_seconds": 0.688,
+  "prior_remote_source_blob": "eea625894d1794d28280d9ae45e795a59601a7d6",
+  "merged_source_blob": "0f36041ab12704b9d92fc5f33efb62afae2a1192",
+  "test_blob": "d14d3b0296aa66a32991b76bccd2fe496d81fc91",
+  "compatibility_test_blob": "71759e68aa73d6c333c4ce1c577c71846e957962",
+  "log_sha256": "67609fb734e634471db2947fddcfa5b59b5fbe7543b4e5ea62884ee9224a69b0",
+  "source_commit": "b6d20567c30bfcd176756b53aaa1a0e876e65198",
+  "reconciliation": "Concurrent source and spec preserved; new APIs appended; both APIs tested for parity. Historical pre-merge evidence retained.",
+  "actual_xi_evaluated": false,
+  "production_mobius_workload": false,
+  "uniform_detrended_energy_bound_proved": false,
+  "independent_review": false,
+  "lean_build": "NOT_RUN",
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
