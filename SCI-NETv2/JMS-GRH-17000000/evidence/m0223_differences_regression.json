@@ -1,0 +1,27 @@
+{
+  "classification": "OBSERVED_LOCAL_REFERENCE_REGRESSION",
+  "python": "3.13.5",
+  "baseline": {
+    "tests": 351,
+    "passed": 349,
+    "expected_failures": 2,
+    "elapsed_seconds": 0.668
+  },
+  "tests": 359,
+  "passed": 357,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 8,
+  "elapsed_seconds": 0.666,
+  "command": "python -m unittest discover -s tests -v",
+  "source_blob": "aee6c258f49a1f2bdc8b9cf7d4df5ae4ce2aec53",
+  "test_blob": "c229880d4755724aca9cf2e6d23e014092f8dd14",
+  "log_sha256": "bc821430fb4b161c20aec83e8d8a6940bbe2e3af990b8e93250dfe4b3e5658b1",
+  "actual_xi_evaluated": false,
+  "production_mobius_workload": false,
+  "uniform_difference_energy_bound_proved": false,
+  "independent_review": false,
+  "lean_build": "NOT_RUN",
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
