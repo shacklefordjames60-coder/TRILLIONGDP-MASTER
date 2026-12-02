@@ -15,6 +15,14 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Prepare isolated pinned regression dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/jms-grh-venv"
+          "$RUNNER_TEMP/jms-grh-venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: --no-deps sympy==1.14.0 mpmath==1.3.0
+          "$RUNNER_TEMP/jms-grh-venv/bin/python" -m pip check
+          echo "$RUNNER_TEMP/jms-grh-venv/bin" >> "$GITHUB_PATH"
       - name: Run candidate tests and record evidence
         working-directory: SCI-NETv2/JMS-GRH-17000000
         shell: bash
@@ -23,6 +31,7 @@ jobs:
           mkdir -p ci-evidence
           git rev-parse HEAD | tee ci-evidence/commit.txt
           python3 --version | tee ci-evidence/python.txt
+          python3 -m pip freeze --all | tee ci-evidence/dependencies.txt
           python3 - <<'PY' 2>&1 | tee ci-evidence/regression.log
           import unittest
           from pathlib import Path
