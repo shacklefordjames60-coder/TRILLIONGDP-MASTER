@@ -1,0 +1,39 @@
+{
+  "classification": "OBSERVED_LOCAL_INCOMPLETE_REGRESSION",
+  "python": "3.13.5",
+  "initial_baseline": {
+    "tests_run": 110,
+    "errors": 55
+  },
+  "recovered_baseline": {
+    "tests_run": 562,
+    "expected_failures": 2,
+    "setup_errors": 1
+  },
+  "focused": {
+    "tests_run": 8,
+    "passed": 8
+  },
+  "expanded": {
+    "tests_run": 570,
+    "expected_failures": 2,
+    "setup_errors": 1
+  },
+  "log_sha256": {
+    "m0250_baseline.log": "54148cf4f4fe5b59beb2741bb4afd61bc405bab2a44a4d27ddc3bd2f7e1dbc1f",
+    "m0250_baseline_recovered.log": "e15680a219adf9a33fa42012e27aaf39eae9f92be6fd490847d74307bbb3b76b",
+    "m0250_focused.log": "42d1f5f38e8138cc1b83c54e9fcc435b91104b0d9f579ff9a12d8b2af6018d89",
+    "m0250_full.log": "16f29c3ebdaeb3d8708d49da5a61c6f0a99eeadba63e2a8891cd65c93c7dd5ac",
+    "m0250_restore.log": "4196f7ffc1f2a25f109be60514a0a735ba2e729057dd3e8ad85ce377c4befb75"
+  },
+  "blobs": {
+    "src/cumulant_m0250.py": "556a23cb405d975a09e145a3211d2874a92b923d",
+    "tests/test_cumulant_m0250.py": "f6c5d6b4e2ca70ca0a646ca3929c6f2d41da34ba",
+    "spec/M0250_CUMULANT_OBSTRUCTION.md": "c8590decb271df0e2a4d4aa94d9e27e81963aedc"
+  },
+  "actual_xi_evaluated": false,
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
