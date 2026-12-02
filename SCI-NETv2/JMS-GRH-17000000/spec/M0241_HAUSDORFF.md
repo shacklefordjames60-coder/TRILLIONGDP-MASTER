@@ -1,0 +1,10 @@
+# M0.241 — Xi determinant and Hausdorff moment criterion
+Project originator: James Marcelle Shackelford | TrillionGDP.
+NOT_CERTIFIED. Independent gates remain closed.
+
+For F(z)=Xi(sqrt(z))/Xi(0), evenness gives an entire normalized function of order at most 1/2. RH is equivalent to F being a positive trace-class Fredholm determinant: under RH use eigenvalues gamma_j^(-2), summable by the zero-counting bound and the genus-zero product; conversely all determinant zeros are positive real. The forward construction is circular if offered as proof of RH.
+
+For F=1+sum f_m z^m, the coefficients p_m of -F'/F obey p_m=-m f_m-sum_(j=1)^(m-1) f_j p_(m-j). For a positive trace-class determinant these are traces of powers. For any support ceiling c>0, m_n=p_(n+1)/c^n are moments of sum lambda_j delta_(lambda_j/c) on [0,1]. The Hausdorff criterion is H_(n,k)=sum_(j=0)^k (-1)^j binom(k,j)m_(n+j)>=0 for every n,k>=0. Conversely the Hausdorff theorem gives a finite positive measure and -F'/F equals its transform integral dnu(x)/(1-cxz) near zero. This is analytic on C minus [1/c,infinity); the meromorphic identity excludes zeros of F away from that ray. Thus for Xi the all-order conditions are equivalent to RH. Under RH c=p_1>0 suffices. A finite scan cannot establish the universal condition: multiplying a normalized polynomial by 1+z^(N+1) leaves its prefix through degree N unchanged while introducing a nonpositive or nonreal zero. Negative differences disprove the specified support hypothesis for exact coefficients, not necessarily RH when the ceiling is unverified.
+
+Reference: https://doi.org/10.1186/1687-1847-2013-294 ; https://mathworld.wolfram.com/Xi-Function.html .
+Implementation uses exact rational prefixes through degree 128, explicit positive ceiling, full triangular finite difference scan and fail-closed flags. No actual Xi coefficients evaluated. No novelty claim, no production workload, no local Lean replay. Baseline 495 tests, two expected failures; expanded 503 tests, 501 ordinary passes, two expected failures. Eight new tests passed. Legacy patch unchanged.
