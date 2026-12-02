@@ -1,0 +1,42 @@
+{
+  "classification": "OBSERVED_LOCAL_REFERENCE_REGRESSION",
+  "python": "3.13.5",
+  "baseline": {
+    "tests": 479,
+    "passed": 477,
+    "expected_failures": 2,
+    "elapsed_seconds": 0.814,
+    "log_sha256": "29c8bfca37a38ec9209a8b9947cf578a7a5369f97057dae07485b3abce219b20"
+  },
+  "focused": {
+    "tests": 8,
+    "passed": 8,
+    "elapsed_seconds": 0.005,
+    "log_sha256": "825e984755b20002d313f7fc6a87bf099ade5e8c44e2745e94d699d95a7e7fbb"
+  },
+  "expanded": {
+    "tests": 487,
+    "passed": 485,
+    "expected_failures": 2,
+    "unexpected_failures": 0,
+    "elapsed_seconds": 0.794,
+    "log_sha256": "5a326a919c0005f9a9f434d7a69d4edf4a5c2c2203aefcbc800783b12872113a"
+  },
+  "isolated_migration": {
+    "tests": 487,
+    "passed": 487,
+    "expected_failures": 0,
+    "unexpected_failures": 0,
+    "elapsed_seconds": 0.773,
+    "log_sha256": "ae914ec505014816863f8603a0c6f516aaa57a67a57f39766faca17a482f97dd",
+    "applied_to_main": false
+  },
+  "source_blob": "d2e9c3e4172497e7f2bb26f47f2475138b5b226d",
+  "test_blob": "f2c16ad1bf75fa2794986beb61bb950ee81d6fde",
+  "infinite_operator_verified": false,
+  "theta_bound_verified": false,
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
