@@ -1,0 +1,35 @@
+{
+  "classification": "OBSERVED_LOCAL_METADATA_REGRESSION",
+  "python": "3.13.5",
+  "baseline": {
+    "tests": 367,
+    "passed": 365,
+    "expected_failures": 2,
+    "elapsed_seconds": 0.714
+  },
+  "tests": 375,
+  "passed": 373,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 8,
+  "elapsed_seconds": 0.66,
+  "command": "python -m unittest discover -s tests -v",
+  "source_blob": "c78ea7b87175cc7bc467a89aca450fceccf539d7",
+  "test_blob": "76856bfa48192d694dd6c2e8f2f3c1b9b40d00c3",
+  "log_sha256": "018e0399684e9e937ed707ced7edacb0986cf31c8933cedc1a4b8664669fd070",
+  "upstream_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "local_metadata_sha256": {
+    "src/Main.lean": "e831c518e29e2f1bc06965cda6fed7a8ea77740915c64fdbb96639126ff1c013",
+    "src/Statements.lean": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "comparator.json": "af227d4d6a09bd1449d297a745a7a28d1ecd22ecf85ec62deb2825bd0f164304",
+    "lake-manifest.json": "1390a02c1729c30db51ee0b19ea7199a129ed899ac571a48956da719573590ae"
+  },
+  "external_proof_status": "EXTERNAL_FORMAL_VERIFICATION_REPORTED",
+  "proof_exports_downloaded": false,
+  "local_lean_build": false,
+  "local_kernel_verification": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
