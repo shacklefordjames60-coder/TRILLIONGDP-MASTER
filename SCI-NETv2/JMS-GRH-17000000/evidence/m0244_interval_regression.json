@@ -1,0 +1,28 @@
+{
+  "classification": "OBSERVED_LOCAL_REFERENCE_REGRESSION",
+  "baseline": {
+    "tests": 521,
+    "passed": 519,
+    "expected_failures": 2,
+    "log_sha256": "6aae9e2d58bd869e82080259957d9698f42d85d67c6558745f6079722f7dcbb2"
+  },
+  "focused": {
+    "tests": 10,
+    "passed": 10,
+    "log_sha256": "cc9397edb878a893dcd10fd84b9c0e128b491b4306dd8a156425efa3f34b61f0"
+  },
+  "expanded": {
+    "tests": 531,
+    "passed": 529,
+    "expected_failures": 2,
+    "unexpected_failures": 0,
+    "log_sha256": "242c0380f384b3478ebdeafbf4b8ff3d54bf07cb1ff09f0bba033cf82f530931"
+  },
+  "source_blob": "709ceb25be8460801d5dce9de0a713a088671ee8",
+  "test_blob": "1c43186a5a3075b95ddc2db6e761d9a6ac48d159",
+  "actual_xi_evaluated": false,
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
