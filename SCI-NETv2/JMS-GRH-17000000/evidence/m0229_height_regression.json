@@ -1,0 +1,28 @@
+{
+  "classification": "OBSERVED_LOCAL_REFERENCE_REGRESSION",
+  "python": "3.13.5",
+  "baseline": {
+    "tests": 399,
+    "passed": 397,
+    "expected_failures": 2,
+    "elapsed_seconds": 0.913,
+    "log_sha256": "4d548014e5941e37258849e21119c8c3b5c3c5d6211df8869421994547d47896"
+  },
+  "tests": 407,
+  "passed": 405,
+  "expected_failures": 2,
+  "unexpected_failures": 0,
+  "new_tests_passed": 8,
+  "elapsed_seconds": 0.998,
+  "command": "python -m unittest discover -s tests -v",
+  "source_blob": "b8c3c0b4cab70ac974362c732918554eb9ba2d15",
+  "test_blob": "d5d23a451db3b87657ffcfaa2e315f3cb82044ab",
+  "log_sha256": "e08484cdc509c634da797432b6f94284aefc6a4973d53945deeeeddd6f7318f0",
+  "first_run_fixture_failure_corrected": true,
+  "baseline_recovered": true,
+  "theta_bound_verified": false,
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
