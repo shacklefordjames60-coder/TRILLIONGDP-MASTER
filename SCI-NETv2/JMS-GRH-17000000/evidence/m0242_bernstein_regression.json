@@ -1,0 +1,39 @@
+{
+  "classification": "OBSERVED_LOCAL_REFERENCE_REGRESSION",
+  "python": "3.13.5",
+  "baseline": {
+    "tests": 503,
+    "passed": 501,
+    "expected_failures": 2,
+    "elapsed_seconds": 0.784,
+    "log_sha256": "6db07b5385dc846e0d25b661c70b65c618d616c2c991d2f4590f93a9e1b8b3a9"
+  },
+  "initial": {
+    "tests": 511,
+    "unexpected_errors": 1,
+    "expected_failures": 2,
+    "log_sha256": "e0239f3c8410ad74066506d84fc5b8866c17a002ee2368ce7f4b8e26327787b7"
+  },
+  "focused": {
+    "tests": 8,
+    "passed": 8,
+    "elapsed_seconds": 0.269,
+    "log_sha256": "c60041ddcfc3c4f5931de9de8b434a13803d760e746f2bf556bc250a82ff1d65"
+  },
+  "expanded": {
+    "tests": 511,
+    "passed": 509,
+    "expected_failures": 2,
+    "unexpected_failures": 0,
+    "elapsed_seconds": 1.075,
+    "log_sha256": "e302fa8155d916cef3d7ab3d49c0d20464b868acc64d5a44821b6d16f3b3153a"
+  },
+  "source_blob": "1bd4d7270d7b94fac01a8a94ec7934d8c06dc818",
+  "test_blob": "55f16d9827310214a1eef4ecbfd9251051358ef4",
+  "representing_measure_verified": false,
+  "actual_xi_evaluated": false,
+  "local_lean_replay": false,
+  "independent_gate_approved": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
