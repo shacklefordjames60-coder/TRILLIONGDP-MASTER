@@ -1,0 +1,33 @@
+--- a/src/JMS_GRH_17000000_MASTER_M0158.py
++++ b/src/JMS_GRH_17000000_MASTER_M0158.py
+@@ -611,9 +611,12 @@
+ 
+     @staticmethod
+     def zero_count_complete(upper_count: int, isolated_counts: Sequence[int]) -> bool:
+-        if upper_count<0 or any(k<1 for k in isolated_counts): raise ValueError('Invalid counts')
++        if type(upper_count) is not int: raise TypeError('Exact integer count required')
++        counts=tuple(isolated_counts)
++        if any(type(k) is not int for k in counts): raise TypeError('Exact integer multiplicities required')
++        if upper_count<0 or any(k<1 for k in counts): raise ValueError('Invalid counts')
+         # Caller must verify same region, disjoint enclosures and certified multiplicities.
+-        return sum(isolated_counts)==upper_count
++        return sum(counts)==upper_count
+ 
+     @staticmethod
+     def dirichlet_tail(s_abs_upper: Q, sigma: Q, N: int, partial_sum_bound: Q, N_pow_sigma_lower: Q) -> Q:
+--- a/tests/test_adversarial_m0167.py
++++ b/tests/test_adversarial_m0167.py
+@@ -86,12 +86,10 @@
+         self.assertLess(p[11].hi,0)
+         self.assertEqual(M.negative_witness(M.hankel(p,1,11),[Q(1)]).predicate,'NEGATIVE_HANKEL_WITNESS')
+ 
+-    @unittest.expectedFailure
+     def test_known_gap_boolean_count(self):
+-        # Strict integer schema should reject bool; inherited helper does not.
++        # Strict integer schema rejects bool.
+         with self.assertRaises((ValueError,TypeError)): M.zero_count_complete(True,[1])
+ 
+-    @unittest.expectedFailure
+     def test_known_gap_float_count(self):
+         with self.assertRaises((ValueError,TypeError)): M.zero_count_complete(1.0,[1])
+ 
