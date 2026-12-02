@@ -1,0 +1,30 @@
+{
+  "classification": "OBSERVED_LOCAL_PARTIAL_REGRESSION",
+  "python": "3.13.5",
+  "historical_reported_baseline": 579,
+  "restored_baseline": {
+    "tests_run": 562,
+    "expected_failures": 2,
+    "setup_errors": 1,
+    "log_sha256": "17ee3853f88381998fb3b3ceb78d9f4a3f4ad25d3ebf713c9913f2baf744c3b3"
+  },
+  "focused": {
+    "tests_run": 10,
+    "passed": 10,
+    "log_sha256": "f072d7d4b3dd898672f86d31c79a5afed1f93d3480724858e7216760617e234f"
+  },
+  "expanded": {
+    "tests_run": 572,
+    "expected_failures": 2,
+    "setup_errors": 1,
+    "log_sha256": "be59ce9b386bee0592d4884faddfeb64e80ac88c0fea63c737541ad707672ce7"
+  },
+  "missing_or_blocked_historical_tests": 17,
+  "source_blob": "5e49933a471f6182ac9740cf6710ac453bdf1463",
+  "test_blob": "e077555f9cae740ecfcf32bb4334624df94cde88",
+  "actual_xi_evaluated": false,
+  "independent_gate_approved": false,
+  "local_lean_replay": false,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED"
+}
