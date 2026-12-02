@@ -1,0 +1,13 @@
+# M0.238 — Generalized eigenpair residual and invariant-subspace certificate
+Project originator: James Marcelle Shackelford | TrillionGDP.
+NOT_CERTIFIED; independent gates remain closed.
+
+For Hermitian A and positive definite B, H=B^(-1/2) A B^(-1/2), w=B^(1/2)v. For real shift t and nonzero v, r=Av-tBv. The spectral expansion of (H-tI)w proves min_i |lambda_i-t|^2 <= r^*B^(-1)r/(v^*Bv). If all eigenvalues outside a selected cluster are separated from t by g>0, the squared normalized component outside the cluster is bounded by this squared residual divided by g^2, capped at one.
+
+For full-rank X with k columns set S=X^*BX, C=X^*AX, M=S^(-1)C, R=AX-BXM. The normalized transformed basis Q=B^(1/2)X S^(-1/2) has orthonormal columns. Its compressed operator is S^(-1/2) C S^(-1/2), and its residual is B^(-1/2) R S^(-1/2). The squared Frobenius norm is E2=tr(S^(-1) R^* B^(-1) R). Diagonalize the compression and expand in eigenvectors of H; outside the target cluster each residual entry equals the corresponding overlap entry times an eigenvalue difference of magnitude >=g. Thus sin-angle Frobenius squared <=min(k,E2/g^2). For equal dimensions, projector Frobenius squared is twice sin-angle Frobenius squared; projector operator squared <=min(1,E2/g^2).
+
+The verifier counts the target eigenvalues in [l,u] and in (l-g,u+g) by exact pencil inertia, requiring both counts to equal k. Eigenvalues at the padded endpoints are permitted. It also requires all Ritz eigenvalues in [l,u]. This verifies separation rather than accepting a caller's untested gap assertion. Residual and bounds are invariant under any invertible change of basis of X. Reference: Davis-Kahan residual framework, https://www.cs.cornell.edu/courses/cs6210/2025fa/lec/2025-11-03.html .
+
+Real rational matrices only, at most six rows and columns, input coordinate magnitude budgets inherited from M0.234. Compression validation inherits the same coordinate budget. This is an elementary finite spectral result, not actual theta-lift verification.
+
+Regression: baseline 471 tests, 469 ordinary passes, two expected failures. Expanded 479 tests, 477 ordinary passes, two expected failures. New tests 8/8 passed. A separate migration patch fixes the legacy M0.158 zero_count_complete helper, including exact types for both upper count and multiplicities and one-time materialization of counts. It removes only the two matching expectedFailure markers. The patch was applied in an isolated copy; 479/479 passed there. Archived original files remain unchanged. Strict replacement helper already exists at M0.168. The patch is not applied to main. No production arithmetic workload, local Lean replay, independent gate approval or certified artifacts.
