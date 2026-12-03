@@ -1,0 +1,6 @@
+# CMIE M0.6007–6670 — source checkpoint
+Originator: James Marcelle Shackelford / TrillionGDP. Parent M0.6006. Grouped research, not 664 proofs.
+Completed normalization E(z)=Xi23(4 sqrt(z))/Xi23(0), Euler pentagonal coefficient convolution, positive even eta kernel, strict log concavity, interval Mellin moment replay with strip-trapezoid and omitted product/tail bounds, and a synthetic log-concavity obstruction. No zero-location assumption in numerical integration.
+Local execution: 4096 coefficient comparisons, zero mismatches; 8 positive inverse-zero moment enclosures, 36 positive finite differences including order zero, 9 regression tests passed. Alternate 1/80 grid with 144 factors overlaps all eight enclosures. Backend mpmath 1.3.0, 90 decimal digits. Reproduce with python arithmetic.py > results.json and python -m unittest -v test_arithmetic.
+Local full archive Git blob ID: 1935cdcaae26803132976b55bdc0f563e9712152. Only source and this summary are stored in this branch, not the full local archive or its exact endpoint records.
+Hecke-23 GRH and classical RH remain unproved. No fresh contour, Lean compilation or independent qualification. Gates 0/8; certified artifacts 0/17000000.
