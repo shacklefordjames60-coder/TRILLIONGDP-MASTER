@@ -1,0 +1,23 @@
+{
+  "project": "JMS-GRH-17000000 / CMIE-01",
+  "checkpoint": "M0.1751",
+  "parent": "M0.1650",
+  "parent_git": "1f5bf536852baf86c3a5bd9a9e09c5c79102db6c",
+  "parent_source_archive_sha256": "85a8a86b8b8a9224889f14066c52e995757a812aba47e647fcc62d295978cc21",
+  "parent_source_hashes_passed": 332,
+  "parent_self_contained_tests_passed": 10,
+  "parent_numerical_tests_not_replayed": 5,
+  "new_tests_passed": 14,
+  "conditional_arithmetic_examples": 6,
+  "inherited_complete_height": 104,
+  "inherited_positive_zeros": 112,
+  "inherited_all_index_band": 110889,
+  "inherited_all_index_wedge": 520,
+  "new_asymptotic_bound": "floor(sqrt(r/(9*bit_length(r)))) for all sufficiently large r under premises",
+  "effective_threshold": null,
+  "universal": "OPEN",
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "git_modified": false,
+  "classification": "CONDITIONAL_PRODUCER_RESEARCH"
+}

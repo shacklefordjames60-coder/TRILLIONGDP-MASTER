@@ -1,0 +1,13 @@
+test_conjugacy (test_rays.Rays.test_conjugacy) ... ok
+test_directed_products (test_rays.Rays.test_directed_products) ... ok
+test_domain (test_rays.Rays.test_domain) ... ok
+test_envelope (test_rays.Rays.test_envelope) ... ok
+test_negative_ray (test_rays.Rays.test_negative_ray) ... ok
+test_nonreal_control (test_rays.Rays.test_nonreal_control) ... ok
+test_real_control (test_rays.Rays.test_real_control) ... ok
+test_replay (test_rays.Rays.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.017s
+
+OK

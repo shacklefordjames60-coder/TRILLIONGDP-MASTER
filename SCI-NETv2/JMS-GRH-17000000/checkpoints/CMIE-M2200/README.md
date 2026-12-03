@@ -1,0 +1,2 @@
+# M0.2200: Bernstein variation
+Run `python variation.py fresh-320.json` and `python -m unittest -v test_variation` from this directory. Python standard library only. The downloadable full package includes inherited numerical input and exact row output. The source-only GitHub continuation requires those inputs from the package for full replay. See ANALYTIC.md for assumptions and proof. Not certified.

@@ -1,0 +1,9 @@
+{
+  "k": 330,
+  "r": 3300,
+  "negative": true,
+  "known_plus_tail_less_than_negative_pair": true,
+  "synthetic": true,
+  "classification": "EXACT_NEGATIVE_CONTROL",
+  "unknown_mass_bound": "1/25 + 32/(105^2+1/4) < 1"
+}

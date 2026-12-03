@@ -1,0 +1,15 @@
+test_cube_root (test_far_order1650.FarOrder.test_cube_root) ... ok
+test_cutoff_phase (test_far_order1650.FarOrder.test_cutoff_phase) ... ok
+test_exact_constants (test_far_order1650.FarOrder.test_exact_constants) ... ok
+test_invalid (test_far_order1650.FarOrder.test_invalid) ... ok
+test_log (test_far_order1650.FarOrder.test_log) ... ok
+test_maximum (test_far_order1650.FarOrder.test_maximum) ... ok
+test_no_occupancy_claim (test_far_order1650.FarOrder.test_no_occupancy_claim) ... ok
+test_small_r_inconclusive (test_far_order1650.FarOrder.test_small_r_inconclusive) ... ok
+test_threshold_boundary (test_far_order1650.FarOrder.test_threshold_boundary) ... ok
+test_zero_count (test_far_order1650.FarOrder.test_zero_count) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

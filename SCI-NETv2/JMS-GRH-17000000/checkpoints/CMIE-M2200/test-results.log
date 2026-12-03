@@ -1,0 +1,13 @@
+test_domain (test_variation.Variation.test_domain) ... ok
+test_geometry (test_variation.Variation.test_geometry) ... ok
+test_input_digest (test_variation.Variation.test_input_digest) ... ok
+test_negative_spectrum (test_variation.Variation.test_negative_spectrum) ... ok
+test_positive_spectrum (test_variation.Variation.test_positive_spectrum) ... ok
+test_probe_direct (test_variation.Variation.test_probe_direct) ... ok
+test_probe_transition (test_variation.Variation.test_probe_transition) ... ok
+test_rows_replay (test_variation.Variation.test_rows_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.121s
+
+OK

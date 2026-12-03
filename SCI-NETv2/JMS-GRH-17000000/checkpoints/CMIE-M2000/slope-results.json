@@ -1,0 +1,37 @@
+[
+  {
+    "p": 686,
+    "q": 1,
+    "reduced": true,
+    "exceeds_real_envelope": true,
+    "classification": "SYNTHETIC_GEOMETRY_ONLY"
+  },
+  {
+    "p": 687,
+    "q": 1,
+    "reduced": true,
+    "exceeds_real_envelope": true,
+    "classification": "SYNTHETIC_GEOMETRY_ONLY"
+  },
+  {
+    "p": 688,
+    "q": 1,
+    "reduced": true,
+    "exceeds_real_envelope": true,
+    "classification": "SYNTHETIC_GEOMETRY_ONLY"
+  },
+  {
+    "p": 689,
+    "q": 1,
+    "reduced": true,
+    "exceeds_real_envelope": true,
+    "classification": "SYNTHETIC_GEOMETRY_ONLY"
+  },
+  {
+    "p": 690,
+    "q": 1,
+    "reduced": true,
+    "exceeds_real_envelope": true,
+    "classification": "SYNTHETIC_GEOMETRY_ONLY"
+  }
+]

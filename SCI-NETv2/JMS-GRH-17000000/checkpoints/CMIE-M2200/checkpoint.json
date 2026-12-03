@@ -1,0 +1,14 @@
+{
+  "project": "JMS-GRH-17000000 / CMIE-01",
+  "checkpoint": "M0.2200",
+  "parent": "M0.2000",
+  "classification": "CONDITIONAL_PRODUCER_RESEARCH",
+  "milestone_positions": 200,
+  "tests_passed": 8,
+  "inherited_complete_height": 104,
+  "inherited_positive_zeros": 112,
+  "inherited_all_index_band": 110889,
+  "universal": "OPEN",
+  "independent_gates": 0,
+  "certified_artifacts": 0
+}

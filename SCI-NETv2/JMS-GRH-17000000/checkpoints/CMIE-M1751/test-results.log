@@ -1,0 +1,19 @@
+test_bad_domain (test_m1751.Saddle.test_bad_domain) ... ok
+test_count_conditional (test_m1751.Saddle.test_count_conditional) ... ok
+test_count_rejections (test_m1751.Saddle.test_count_rejections) ... ok
+test_count_strict_margin (test_m1751.Saddle.test_count_strict_margin) ... ok
+test_examples (test_m1751.Saddle.test_examples) ... ok
+test_insufficient_window (test_m1751.Saddle.test_insufficient_window) ... ok
+test_large_index_interior (test_m1751.Saddle.test_large_index_interior) ... ok
+test_log_bound (test_m1751.Saddle.test_log_bound) ... ok
+test_negative_control (test_m1751.Saddle.test_negative_control) ... ok
+test_occupancy_not_claimed (test_m1751.Saddle.test_occupancy_not_claimed) ... ok
+test_phase_and_decay (test_m1751.Saddle.test_phase_and_decay) ... ok
+test_phase_failure (test_m1751.Saddle.test_phase_failure) ... ok
+test_square_rounding (test_m1751.Saddle.test_square_rounding) ... ok
+test_witness_geometry (test_m1751.Saddle.test_witness_geometry) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.333s
+
+OK
