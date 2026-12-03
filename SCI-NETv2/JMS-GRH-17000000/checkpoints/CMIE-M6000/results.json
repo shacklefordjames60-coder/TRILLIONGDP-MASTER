@@ -1,0 +1,23 @@
+[
+  {
+    "kind": "H0",
+    "requested_rank": 79,
+    "proved_leading_rank": 79,
+    "next_pivot_status": "NOT_TESTED",
+    "smallest_lower_pivot": 4.4557274314095096e-94
+  },
+  {
+    "kind": "H1",
+    "requested_rank": 79,
+    "proved_leading_rank": 79,
+    "next_pivot_status": "NOT_TESTED",
+    "smallest_lower_pivot": 1.291158526230527e-94
+  },
+  {
+    "kind": "H0-H1",
+    "requested_rank": 79,
+    "proved_leading_rank": 79,
+    "next_pivot_status": "NOT_TESTED",
+    "smallest_lower_pivot": 1.1017402613271951e-94
+  }
+]

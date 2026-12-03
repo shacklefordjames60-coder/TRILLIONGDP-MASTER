@@ -1,0 +1,10 @@
+test_algebraic_series (test_kernel.Tests.test_algebraic_series) ... ok
+test_atomic_moment_measure (test_kernel.Tests.test_atomic_moment_measure) ... ok
+test_directed_arithmetic (test_kernel.Tests.test_directed_arithmetic) ... ok
+test_reject_indefinite (test_kernel.Tests.test_reject_indefinite) ... ok
+test_spd (test_kernel.Tests.test_spd) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK

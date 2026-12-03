@@ -1,0 +1,15 @@
+{
+  "checkpoint": 6000,
+  "parent": 5500,
+  "range": [
+    5501,
+    6000
+  ],
+  "classification": "CONDITIONAL_RESEARCH_NOT_CERTIFIED",
+  "height_inherited": 104,
+  "positive_zeros_inherited": 112,
+  "independent_gates": 0,
+  "certified_artifacts": 0,
+  "universal_proof": false,
+  "regression_tests_passed": 5
+}
