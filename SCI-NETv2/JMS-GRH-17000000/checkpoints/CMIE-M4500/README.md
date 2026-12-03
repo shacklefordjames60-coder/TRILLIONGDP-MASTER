@@ -1,0 +1,6 @@
+# CMIE-01 / M0.4500 (4001–4500)
+Producer-side conditional research. Originator: James Marcelle Shackelford / TrillionGDP.
+Run python -m unittest -v finite_barrier (4 tests).
+For any integer N>=0 and T>=6 choose a=T+1, b=min(1/2,a/[4(N+1)]) and x=16/(a+ib)^2, with its conjugate. Since |x|<1/2, alpha=|arg x|<=2b/a and beta=|arg(1-x)|<=alpha. Indeed Re(1-x)>=Re x>0 and the imaginary magnitudes are equal. For k+r<=N the absolute phase of x^(k+1)(1-x)^r is at most (N+1)alpha<=1/2, so every corresponding conjugate-pair difference is strictly positive. Nevertheless b>0 and the M3201 dyadic witness has strictly positive excess. This is a family of synthetic spectra, dependent on N; it is not a counterexample for Hecke-23. Adding real nodes in (0,1) preserves finite positivity.
+Exact direct arithmetic checks degrees 0..24 (325 differences). Six finite-cutoff configurations, including 17 million and 10^30, check the symbolic sufficient inequality, not all entries individually. Arbitrarily large finite Bernstein-row positivity does not suffice for universal positivity without an additional arithmetic constraint.
+Height 104, 112 positive zeros and order 110889 inherited. Universal bound OPEN; no fresh contour, Lean or independent qualification. Gates 0/8; certified artifacts 0/17000000. Milestone ranges are research dispositions.
