@@ -1,0 +1,14 @@
+--- a/base.py
++++ b/base.py
+@@ -22,7 +22,10 @@
+         v=float(x); self.lo=self.hi=v
+         if isinstance(x,(str,Q,int)):
+             q=Q(x); self.lo=dn(v) if Q(v)>q else v; self.hi=up(v) if Q(v)<q else v
+-        if y is not None: self.hi=float(y)
++        if y is not None:
++            self.hi=float(y)
++            if isinstance(y,(str,Q,int)) and Q(self.hi)<Q(y):
++                self.hi=up(self.hi)
+         if not math.isfinite(self.lo) or not math.isfinite(self.hi) or self.lo>self.hi: raise ValueError('invalid interval')
+     def __add__(a,b):
+         b=I(b); return I(dn(a.lo+b.lo),up(a.hi+b.hi))

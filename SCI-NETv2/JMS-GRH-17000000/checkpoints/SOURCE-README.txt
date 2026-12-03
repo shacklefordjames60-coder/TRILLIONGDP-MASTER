@@ -1,0 +1,1 @@
+Cumulative historical source snapshots, M0226 to M1650. Each original checkpoint directory is kept separate. Numerical evidence and dependencies remain in the original checkpoint archives; source archive alone is not a full reproduction of every result. Conditional research; no RH or GRH proof or independent certification.

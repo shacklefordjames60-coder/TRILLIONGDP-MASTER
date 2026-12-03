@@ -1,0 +1,2534 @@
+{
+  "project": "JMS-GRH-17000000 / CMIE-01",
+  "scope": "all accessible historical checkpoint code M0226\u2013M1650; not the complete earlier repository or numerical evidence",
+  "source_files": 332,
+  "source_bytes": 872954,
+  "unique_contents": 190,
+  "historical_archives": [
+    {
+      "archive": "CMIE-M0226.zip",
+      "source_entries": 2,
+      "sha256": "04d2eee954e7ab975d2456f3035819da6317ce26bcdace3f05d02d620b324ee8"
+    },
+    {
+      "archive": "CMIE-M0228.zip",
+      "source_entries": 3,
+      "sha256": "018efb60c1c8467c249a1455ebc6f0c329d36f31459b34a13cea24e5724d59ad"
+    },
+    {
+      "archive": "CMIE-M0229.zip",
+      "source_entries": 2,
+      "sha256": "009956fd3b463857e6d89c43c34f0037f0d7ca9d3260629084111b61c1bc13f7"
+    },
+    {
+      "archive": "CMIE-M0230.zip",
+      "source_entries": 3,
+      "sha256": "e9483f6c875a301cd58ef1fc2bfb2429ed8b987fdacef8fe5c0caf2d1cc68ecf"
+    },
+    {
+      "archive": "CMIE-M0231.zip",
+      "source_entries": 4,
+      "sha256": "374187ac42c6d98def2e52c28fd793e36e7d487dd602fd063dcb058901005a32"
+    },
+    {
+      "archive": "CMIE-M0232-M0234.zip",
+      "source_entries": 4,
+      "sha256": "e8d091cf97352851be8f1c1dba46a0bef7e7f1bcf52c91dc6673c177c5ec46e3"
+    },
+    {
+      "archive": "CMIE-M0235.zip",
+      "source_entries": 3,
+      "sha256": "0aa25bed8a9ab93b2ab0b9de4652471ed35e53b23d76072a01c03884e14fd084"
+    },
+    {
+      "archive": "CMIE-M0236-M0250.zip",
+      "source_entries": 8,
+      "sha256": "2e5236d2f0cd3637d38d848085056327839b2f48707f308dea1cae490be8202c"
+    },
+    {
+      "archive": "CMIE-M0251.zip",
+      "source_entries": 6,
+      "sha256": "79ef5e7491aef927adcef9d9909c28c958408d772c35d8c983016064b9c1d345"
+    },
+    {
+      "archive": "CMIE-M0252.zip",
+      "source_entries": 7,
+      "sha256": "b55a1e9424f6db73d7af4cd64359aca345e9df9065195c786ba90ce2f3bad50f"
+    },
+    {
+      "archive": "CMIE-M0253-M0260.zip",
+      "source_entries": 10,
+      "sha256": "7730c9a6418be3d980c2331b8af20cede253863a8da91a6e314b97000f9808cf"
+    },
+    {
+      "archive": "CMIE-M0261-M0278.zip",
+      "source_entries": 12,
+      "sha256": "5e5fe1e7661cc14f9703a203f58bfde072065ad70aee57375d7229325eea6bde"
+    },
+    {
+      "archive": "CMIE-M0279-M0281.zip",
+      "source_entries": 4,
+      "sha256": "d2267db50a8ebe300439e91e3b4fc571c043ff05aef1c0314e9e0d24309f95b5"
+    },
+    {
+      "archive": "CMIE-M0282.zip",
+      "source_entries": 5,
+      "sha256": "c95bb0bda4cd7563c6618ab6ffb72a60fb872753119d598a0eaf6f43e46a572e"
+    },
+    {
+      "archive": "CMIE-M0283-M0290.zip",
+      "source_entries": 6,
+      "sha256": "f58650be8222ed5cc4a488262828eaa959a1070ddf1483c4f1414b205ce0f592"
+    },
+    {
+      "archive": "CMIE-M0291.zip",
+      "source_entries": 2,
+      "sha256": "90d822fc545c32e25a1003ae9f8976945f010290d95512f68b387ca26e4124af"
+    },
+    {
+      "archive": "CMIE-M0292-M0305.zip",
+      "source_entries": 9,
+      "sha256": "cced0df07b6571bc82a235df2dff62d85f518018c5dafa9f04f53f49306ea81a"
+    },
+    {
+      "archive": "CMIE-M0306-M0325.zip",
+      "source_entries": 10,
+      "sha256": "8776878b3b9363156edcd67347bfefd56bdaef8e92f6a49892ee924f16de4b32"
+    },
+    {
+      "archive": "CMIE-M0326-M0350.zip",
+      "source_entries": 15,
+      "sha256": "90b8e984a9c91f400ac8b5ca640260831f64c5ad812bebcdb15c5f36a15b0137"
+    },
+    {
+      "archive": "CMIE-M0351-M0390.zip",
+      "source_entries": 16,
+      "sha256": "3bfc187415b8e2b3a27cab5d7af4ce6af96ed92926acd10b980adf0f59443e70"
+    },
+    {
+      "archive": "CMIE-M0391-M0450.zip",
+      "source_entries": 13,
+      "sha256": "c5e00338320c0f3715f616f1c905e030877cc2ebd420374af15626d30a053d42"
+    },
+    {
+      "archive": "CMIE-M0451-M0600.zip",
+      "source_entries": 5,
+      "sha256": "c335da8ae0bcaf4e50fd3bca407806d7e366c51ab362065da88e7bab3c83a075"
+    },
+    {
+      "archive": "CMIE-M0601.zip",
+      "source_entries": 7,
+      "sha256": "31197c4a3a5cd65ba5d71e51c80ed675aacc2ef799d86cdd3d45bfabf7419670"
+    },
+    {
+      "archive": "CMIE-M0602-M0700.zip",
+      "source_entries": 14,
+      "sha256": "1720f87f003ac6906105d087fab17d91670f764c3a2bd491a2bd89a9316a5bf9"
+    },
+    {
+      "archive": "CMIE-M0701-M0725.zip",
+      "source_entries": 11,
+      "sha256": "96c90aee676462706e1ab30243dcdf575ba4b1d682d9551d029e530102d7e98d"
+    },
+    {
+      "archive": "CMIE-M0726-M0826.zip",
+      "source_entries": 12,
+      "sha256": "fd8441fa1d2d9479d01a0bacfc6d02204ce7234e7152a7da6b270c1b37279503"
+    },
+    {
+      "archive": "CMIE-M0827.zip",
+      "source_entries": 4,
+      "sha256": "772627374ae439a0e012d12a1da3177ed4d1ea85700e465a22576b816553b7f2"
+    },
+    {
+      "archive": "CMIE-M0828-M0900.zip",
+      "source_entries": 7,
+      "sha256": "1d8071e98067a4517fd9242b89bee891f4cb343078fbba68c5c9e863b1f585c6"
+    },
+    {
+      "archive": "CMIE-M0901-M1000.zip",
+      "source_entries": 7,
+      "sha256": "b54b49e409fafda4bd540893f1138dd9d965577eb6cb568f714db4e3a9df5d9a"
+    },
+    {
+      "archive": "CMIE-M1001.zip",
+      "source_entries": 6,
+      "sha256": "3d664f2c511128c2f6fcd084107319c6c70e5713a993e86c0a0a45cfeb3287a2"
+    },
+    {
+      "archive": "CMIE-M1002.zip",
+      "source_entries": 8,
+      "sha256": "ce22d9c90d060ac1d43c00d6663208ad7175f44a2c917d012abdc630c49eec69"
+    },
+    {
+      "archive": "CMIE-M1003-M1015.zip",
+      "source_entries": 9,
+      "sha256": "9913236347249f92a9fb8320dcfdabdbe3624ad6fcfab829a6b9ec3f4d09d9cf"
+    },
+    {
+      "archive": "CMIE-M1016-M1046.zip",
+      "source_entries": 10,
+      "sha256": "8d6f13ae1ec8d59fc15034472633a2718fc5e5df33fd97748c09e66f3bf3581e"
+    },
+    {
+      "archive": "CMIE-M1047-M1100.zip",
+      "source_entries": 11,
+      "sha256": "4b169402875182bc8be1297988466347aacc7d42c85c35a92d5de1ff42dad175"
+    },
+    {
+      "archive": "CMIE-M1101-M1200.zip",
+      "source_entries": 14,
+      "sha256": "cb3e9cac45d92aeb8045bfa3c94f83253adf3f10c1af032acd51d19666687f29"
+    },
+    {
+      "archive": "CMIE-M1201-M1250.zip",
+      "source_entries": 8,
+      "sha256": "310d8d9a77d6bba29527b6af7298db7f2a5e144fc678d246d2c5684fd0da53e0"
+    },
+    {
+      "archive": "CMIE-M1251.zip",
+      "source_entries": 9,
+      "sha256": "724e71af0f9d96bf6680b9a53a657642079e0aede7d6f7bf7bb9ac729a8f71d4"
+    },
+    {
+      "archive": "CMIE-M1252-M1400.zip",
+      "source_entries": 17,
+      "sha256": "376b17c8edef4e162f3303281e49f1b2b033ad4e4136e6c0462f28735c20c669"
+    },
+    {
+      "archive": "CMIE-M1401-M1501.zip",
+      "source_entries": 20,
+      "sha256": "25a701d940407739d5a61dc3ab5103eb123c4c6d01ab0e1cbb703369acc1c851"
+    }
+  ],
+  "mounted_extra": [],
+  "mounted_variants": [],
+  "python_syntax_failures": [],
+  "credential_pattern_flags": [],
+  "files": [
+    {
+      "path": "CMIE-M0226/audit.py",
+      "size": 5685,
+      "sha256": "1208072ad687835b82c2b9ad6e4c7ea144c82d5d28e11bae5f57fa4f9ee47859",
+      "git_blob_sha": "3a1ad31387c9f5f0c263b1f67ad374237be8be06",
+      "origin": "CMIE-M0226.zip"
+    },
+    {
+      "path": "CMIE-M0226/tests/test_audit.py",
+      "size": 2590,
+      "sha256": "b833037e7213ad7e030bbb6d4f0bd72460bdf7e32d14ad8a4daf7db8e983066d",
+      "git_blob_sha": "b1d0c180d12d21e27829dcf28505b010e72a40c5",
+      "origin": "CMIE-M0226.zip"
+    },
+    {
+      "path": "CMIE-M0228/Reduction.lean",
+      "size": 917,
+      "sha256": "7ea8413ee3bb2a388f000ff19c66614d839796c63b697403cb579a7b123ab3ac",
+      "git_blob_sha": "c20ec6e3c9b1d0f465e24384911da8b8ccb85f85",
+      "origin": "CMIE-M0228.zip"
+    },
+    {
+      "path": "CMIE-M0228/tests/test_verify.py",
+      "size": 1246,
+      "sha256": "8570087ef7b6cadafe6a50c338f3d4e050548a5a64779e8520697f4d39f8981a",
+      "git_blob_sha": "15b5339e13e107b0a4537e73424ff087a9a7f119",
+      "origin": "CMIE-M0228.zip"
+    },
+    {
+      "path": "CMIE-M0228/verify.py",
+      "size": 2974,
+      "sha256": "c0c3974787404b5fa158a04a6b7f1f8671db016ef12c77450eda05d35556cded",
+      "git_blob_sha": "49ffddf0c97f6bcfc0d0390262e7b79eaf2d678b",
+      "origin": "CMIE-M0228.zip"
+    },
+    {
+      "path": "CMIE-M0229/tests/test_verify.py",
+      "size": 1044,
+      "sha256": "e803298d0dc994b385930650f4d0c5325de0c42df8e93d64eae1bb1364a366d3",
+      "git_blob_sha": "b9a24dfa336e537a906570e30f313fbd972f477d",
+      "origin": "CMIE-M0229.zip"
+    },
+    {
+      "path": "CMIE-M0229/verify.py",
+      "size": 1731,
+      "sha256": "6abecccb64abeb759019752565df7d6f3bdf4e52f2c1b4d73082459e5e6e756f",
+      "git_blob_sha": "f15c84e8266244b70cfe803fbabfa66f1101adb4",
+      "origin": "CMIE-M0229.zip"
+    },
+    {
+      "path": "CMIE-M0230/coefficients.py",
+      "size": 1731,
+      "sha256": "6abecccb64abeb759019752565df7d6f3bdf4e52f2c1b4d73082459e5e6e756f",
+      "git_blob_sha": "f15c84e8266244b70cfe803fbabfa66f1101adb4",
+      "origin": "CMIE-M0230.zip"
+    },
+    {
+      "path": "CMIE-M0230/tests/test_verify.py",
+      "size": 1134,
+      "sha256": "f4a2048000b489047ced21262a502c6fbc6102705dce6b4153099875bafb760d",
+      "git_blob_sha": "6b65c88ee8963d3ac8f9fdc11ec3ace2bae47108",
+      "origin": "CMIE-M0230.zip"
+    },
+    {
+      "path": "CMIE-M0230/verify.py",
+      "size": 2688,
+      "sha256": "92c0fb468deaf5c33ff49f6d081e65c384e76c83035208b9bec111c50e875f55",
+      "git_blob_sha": "e57b787b549fb82fbb405fc6b9593ed1baa68450",
+      "origin": "CMIE-M0230.zip"
+    },
+    {
+      "path": "CMIE-M0231/coefficients.py",
+      "size": 1731,
+      "sha256": "6abecccb64abeb759019752565df7d6f3bdf4e52f2c1b4d73082459e5e6e756f",
+      "git_blob_sha": "f15c84e8266244b70cfe803fbabfa66f1101adb4",
+      "origin": "CMIE-M0231.zip"
+    },
+    {
+      "path": "CMIE-M0231/contour.py",
+      "size": 4163,
+      "sha256": "d9cd5668a5c524252e4ca1388204cf6178631af330a4dc785448361d876adee3",
+      "git_blob_sha": "117502db7580f079a8f916c88d7aed64e29dde26",
+      "origin": "CMIE-M0231.zip"
+    },
+    {
+      "path": "CMIE-M0231/tests/test_contour.py",
+      "size": 1659,
+      "sha256": "1106c48a68f8f46252330c5e362a6e6779968498bdad15b942ab9261336fc60d",
+      "git_blob_sha": "090cdbdf5d481f2183f1a33ee5d802e6289cd770",
+      "origin": "CMIE-M0231.zip"
+    },
+    {
+      "path": "CMIE-M0231/verify.py",
+      "size": 2688,
+      "sha256": "92c0fb468deaf5c33ff49f6d081e65c384e76c83035208b9bec111c50e875f55",
+      "git_blob_sha": "e57b787b549fb82fbb405fc6b9593ed1baa68450",
+      "origin": "CMIE-M0231.zip"
+    },
+    {
+      "path": "CMIE-M0234/backend.py",
+      "size": 6802,
+      "sha256": "11f8bb40769b6a85f5ab80a11945f41b47891320a1f02395a95ab4a6cbdd6549",
+      "git_blob_sha": "943ed5789c0f9f51bc4fd520d0cb6f0e574d284e",
+      "origin": "CMIE-M0232-M0234.zip"
+    },
+    {
+      "path": "CMIE-M0234/certification.py",
+      "size": 5033,
+      "sha256": "b5d1e5615f9b08820756ccba00ba92eeae85c8857689af5c6f1fb713d9bfe4af",
+      "git_blob_sha": "30ee9d8936825f03e2bf7b20e78cde80e16661ef",
+      "origin": "CMIE-M0232-M0234.zip"
+    },
+    {
+      "path": "CMIE-M0234/spectral.py",
+      "size": 1916,
+      "sha256": "6142bec8150bea47372b1dfd2fe3d663f17ae80da89d1c5d0bb33436ce319856",
+      "git_blob_sha": "3ea9ab814c37c6a3ea25165b77219de5ab8c89cd",
+      "origin": "CMIE-M0232-M0234.zip"
+    },
+    {
+      "path": "CMIE-M0234/tests/test_m0234.py",
+      "size": 2652,
+      "sha256": "e725df72797d0ff81177dc7c06ea92e3d38a3f192e53d55f75eb65196d50d40d",
+      "git_blob_sha": "b1811cb662b937e0bb040954698dc4f47bb5cfeb",
+      "origin": "CMIE-M0232-M0234.zip"
+    },
+    {
+      "path": "CMIE-M0235/backend.py",
+      "size": 7101,
+      "sha256": "37f4ab03d77bbe75156a8ae974f4ce8ed2e69f52ab6bead9bb5ad849721735ad",
+      "git_blob_sha": "e3605a4a78e512250a3ed5272e5d866fd498cc84",
+      "origin": "CMIE-M0235.zip"
+    },
+    {
+      "path": "CMIE-M0235/recordcheck.py",
+      "size": 3266,
+      "sha256": "c77d73bfed7e04cf1eb80dac1f4645fcfd05949f8dc0416b375d2a19b3856d23",
+      "git_blob_sha": "05f4e5e1610fdeaea5c3431df6a64dc4ac113368",
+      "origin": "CMIE-M0235.zip"
+    },
+    {
+      "path": "CMIE-M0235/tests/test_m0235.py",
+      "size": 1961,
+      "sha256": "8dabfef808aa2a49af199ad0af9799b456df829e33c564c7c0097ece3eb78ca5",
+      "git_blob_sha": "8b247692d8f7a710da273fd4b747b087adad77be",
+      "origin": "CMIE-M0235.zip"
+    },
+    {
+      "path": "CMIE-M0250/audit.py",
+      "size": 1528,
+      "sha256": "758207ceb87591875da500615fe399f5a97c39919f4b30e8e87a9e129655a122",
+      "git_blob_sha": "0cdbc2643e5d9cebc99522a61fb1d73cc88373c4",
+      "origin": "CMIE-M0236-M0250.zip"
+    },
+    {
+      "path": "CMIE-M0250/base.py",
+      "size": 7101,
+      "sha256": "37f4ab03d77bbe75156a8ae974f4ce8ed2e69f52ab6bead9bb5ad849721735ad",
+      "git_blob_sha": "e3605a4a78e512250a3ed5272e5d866fd498cc84",
+      "origin": "CMIE-M0236-M0250.zip"
+    },
+    {
+      "path": "CMIE-M0250/moments.py",
+      "size": 2228,
+      "sha256": "6c4c20776188f5892e38bb2f73d0e3ac58bc5d7a7c8ccbe0f1917bb223e0cede",
+      "git_blob_sha": "a689ee5cd8b42b4e7d7cee2ebed147d63f0237fe",
+      "origin": "CMIE-M0236-M0250.zip"
+    },
+    {
+      "path": "CMIE-M0250/reconcile.py",
+      "size": 1596,
+      "sha256": "65bc97fa29b4a75aba426aa449c5302ef4e439d91d51eb11b177979ec281ad4c",
+      "git_blob_sha": "9088eb72fcd04e0c3848344bcdb21db9c2168447",
+      "origin": "CMIE-M0236-M0250.zip"
+    },
+    {
+      "path": "CMIE-M0250/recordcheck.py",
+      "size": 3279,
+      "sha256": "02222b6f93e627d0128af0dea54a533c880da10814c65f4d58a52d1e00432d84",
+      "git_blob_sha": "182af4c50f4d65523e61d8eaf3db435c73c7fc13",
+      "origin": "CMIE-M0236-M0250.zip"
+    },
+    {
+      "path": "CMIE-M0250/shifted.py",
+      "size": 2622,
+      "sha256": "76f59c236f14733f331c266b242e19b4e4a11de60913a4acdcfc16da75d054f6",
+      "git_blob_sha": "9278a636b263e3950059c757d853d46ee5a67ef2",
+      "origin": "CMIE-M0236-M0250.zip"
+    },
+    {
+      "path": "CMIE-M0250/spectral.py",
+      "size": 1913,
+      "sha256": "817d729be0020f74da1f039151535f3691ae8b44ec55f7c56111dc3d3b221fd3",
+      "git_blob_sha": "713fb268dc669a1497a73043b9891f2256a9c0b8",
+      "origin": "CMIE-M0236-M0250.zip"
+    },
+    {
+      "path": "CMIE-M0250/tests/test_m0250.py",
+      "size": 3268,
+      "sha256": "761a49cc2224a762289d8432b018b64c5cf843d4babc2ba6b24440e23f570739",
+      "git_blob_sha": "4e0bfb41657b94dee27d6c96535f8c4fc1b50728",
+      "origin": "CMIE-M0236-M0250.zip"
+    },
+    {
+      "path": "CMIE-M0251/hausdorff.py",
+      "size": 729,
+      "sha256": "d300684620d842ffdbfabdd6c18c57f3276faa7604e2f95634fe3c1a7b9db487",
+      "git_blob_sha": "0b4770541f371f994234ea367042a5a6fdd769d9",
+      "origin": "CMIE-M0251.zip"
+    },
+    {
+      "path": "CMIE-M0251/legacy-endpoint.patch",
+      "size": 614,
+      "sha256": "e00014e4827af4bc9ba0b7725fba4280c13a0a530a590b691e3270aa13acc90f",
+      "git_blob_sha": "111458fa74e22dc0f03fd701cb9b81d4a049ecd9",
+      "origin": "CMIE-M0251.zip"
+    },
+    {
+      "path": "CMIE-M0251/refine.py",
+      "size": 2464,
+      "sha256": "f24bf4250e73d58f69b30c355bfa035bdcb7ae0360de2c22dd91e669df86c7a5",
+      "git_blob_sha": "e4da2177c7982f9da203d98bbce3ca83b867e76f",
+      "origin": "CMIE-M0251.zip"
+    },
+    {
+      "path": "CMIE-M0251/tests/test_remediation.py",
+      "size": 2720,
+      "sha256": "f056bfb84a912e38b5f675f6ac08ea97bdadea26881201f300979c48b840245c",
+      "git_blob_sha": "a0d5c969e0b2454aaa28f1e98911fa16249c3a36",
+      "origin": "CMIE-M0251.zip"
+    },
+    {
+      "path": "CMIE-M0251/verify.py",
+      "size": 2973,
+      "sha256": "0a8854154401600319ee581f03a3e6ea648322d5a110ffa502ac48ae4f05a414",
+      "git_blob_sha": "791233dc9b81a5d1bc691a0c8b269229fba61803",
+      "origin": "CMIE-M0251.zip"
+    },
+    {
+      "path": "CMIE-M0251/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M0251.zip"
+    },
+    {
+      "path": "CMIE-M0252/audit_rounding.py",
+      "size": 2485,
+      "sha256": "1c69b906dc8832272d9fa9013959de4b3813fcaba2c5c29889ba3324962841d9",
+      "git_blob_sha": "6114343d66c0af5014fdbabe2511dd4aa346c1f9",
+      "origin": "CMIE-M0252.zip"
+    },
+    {
+      "path": "CMIE-M0252/contour.py",
+      "size": 3872,
+      "sha256": "a65a189fdc80ca5fadc01c9c8ee04931a33dea0febebbc403402eb578ccc107e",
+      "git_blob_sha": "1184dd90a34a25d77bb84eaae48b7558896f7454",
+      "origin": "CMIE-M0252.zip"
+    },
+    {
+      "path": "CMIE-M0252/recordcheck.py",
+      "size": 2041,
+      "sha256": "9febf4378e6c069cbd0955613d7a249c29dbc66c67fe35fbf8de58a5c4dbc466",
+      "git_blob_sha": "71d58d74da64ac118328986b207d9fd7940a0f87",
+      "origin": "CMIE-M0252.zip"
+    },
+    {
+      "path": "CMIE-M0252/refine.py",
+      "size": 2464,
+      "sha256": "f24bf4250e73d58f69b30c355bfa035bdcb7ae0360de2c22dd91e669df86c7a5",
+      "git_blob_sha": "e4da2177c7982f9da203d98bbce3ca83b867e76f",
+      "origin": "CMIE-M0252.zip"
+    },
+    {
+      "path": "CMIE-M0252/tests/test_m0252.py",
+      "size": 1975,
+      "sha256": "9c53a34d5b380073f562a24eecbf8c02fd32b17d7ce335bc2e9a56febc397a34",
+      "git_blob_sha": "96c4424920b2c1b576150af178738cdcc037704d",
+      "origin": "CMIE-M0252.zip"
+    },
+    {
+      "path": "CMIE-M0252/wedge.py",
+      "size": 588,
+      "sha256": "5f9258e6ba70001f46ecf6d6848c9e334bb093081ff0ede46ea5d88c5788dcac",
+      "git_blob_sha": "143ad1ccfb8aaf90e7d26d7d214571cdd8e93467",
+      "origin": "CMIE-M0252.zip"
+    },
+    {
+      "path": "CMIE-M0252/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M0252.zip"
+    },
+    {
+      "path": "CMIE-M0260/analytic.py",
+      "size": 1926,
+      "sha256": "432d346e9782e4d1529b7aa87a1cdb99a7a27f5be1e37b6d23da2028ea33e1cb",
+      "git_blob_sha": "dedcb7fd0f7c58de2fc1cbce421a4d97aa5a370e",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/audit.py",
+      "size": 2432,
+      "sha256": "c67b34e1e82196380fff8579a13148284099d039c8f160287e8d69ee901908c8",
+      "git_blob_sha": "5774b02afca0983b28ef95c3242618a24fc690be",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/contour.py",
+      "size": 3872,
+      "sha256": "a65a189fdc80ca5fadc01c9c8ee04931a33dea0febebbc403402eb578ccc107e",
+      "git_blob_sha": "1184dd90a34a25d77bb84eaae48b7558896f7454",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/hausdorff.py",
+      "size": 729,
+      "sha256": "d300684620d842ffdbfabdd6c18c57f3276faa7604e2f95634fe3c1a7b9db487",
+      "git_blob_sha": "0b4770541f371f994234ea367042a5a6fdd769d9",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/measure.py",
+      "size": 1548,
+      "sha256": "d019bede43b8ce97340f80c682dd3a847d593eaa5cc7cdfdf1bb4a19f3e979b7",
+      "git_blob_sha": "d5765b3aee92d1366e6744ce96363430edfe7c6d",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/recordcheck.py",
+      "size": 2041,
+      "sha256": "9febf4378e6c069cbd0955613d7a249c29dbc66c67fe35fbf8de58a5c4dbc466",
+      "git_blob_sha": "71d58d74da64ac118328986b207d9fd7940a0f87",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/refine.py",
+      "size": 2464,
+      "sha256": "f24bf4250e73d58f69b30c355bfa035bdcb7ae0360de2c22dd91e669df86c7a5",
+      "git_blob_sha": "e4da2177c7982f9da203d98bbce3ca83b867e76f",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/tests/test_m0260.py",
+      "size": 2863,
+      "sha256": "dff2e2babca92b23537f8ea8ee678fa22fa894534fbe1608207c5d1aa5f0da4e",
+      "git_blob_sha": "ddb96d5cb5a5496f3527b4ada738a8aaf594b073",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/verify.py",
+      "size": 2973,
+      "sha256": "0a8854154401600319ee581f03a3e6ea648322d5a110ffa502ac48ae4f05a414",
+      "git_blob_sha": "791233dc9b81a5d1bc691a0c8b269229fba61803",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0260/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M0253-M0260.zip"
+    },
+    {
+      "path": "CMIE-M0278/analytic.py",
+      "size": 3450,
+      "sha256": "29a273b3ad280b915560bd09a8fed13c2ff2777a42a85da4d25a13b2e8348020",
+      "git_blob_sha": "b68eaa6c94d111aa0765e854af7beb82acf715ce",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/arithmetic.py",
+      "size": 1731,
+      "sha256": "6abecccb64abeb759019752565df7d6f3bdf4e52f2c1b4d73082459e5e6e756f",
+      "git_blob_sha": "f15c84e8266244b70cfe803fbabfa66f1101adb4",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/audit.py",
+      "size": 2286,
+      "sha256": "506333c8a8ddd54d973edbc3df7f5e04c96ac117a618e27979820e227f419622",
+      "git_blob_sha": "bd8c63248404cbbae0424d645a3ee9775c879799",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/contour.py",
+      "size": 3872,
+      "sha256": "a65a189fdc80ca5fadc01c9c8ee04931a33dea0febebbc403402eb578ccc107e",
+      "git_blob_sha": "1184dd90a34a25d77bb84eaae48b7558896f7454",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/euler_mellin.py",
+      "size": 2768,
+      "sha256": "7b99c1f7081d5cd9697b85636b8d6f1abcc3982f13f1600c5eb347c31715b6ba",
+      "git_blob_sha": "2560820ee4d221b8cbf04f7ea311a147060120c4",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/hausdorff.py",
+      "size": 729,
+      "sha256": "d300684620d842ffdbfabdd6c18c57f3276faa7604e2f95634fe3c1a7b9db487",
+      "git_blob_sha": "0b4770541f371f994234ea367042a5a6fdd769d9",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/measure.py",
+      "size": 1548,
+      "sha256": "d019bede43b8ce97340f80c682dd3a847d593eaa5cc7cdfdf1bb4a19f3e979b7",
+      "git_blob_sha": "d5765b3aee92d1366e6744ce96363430edfe7c6d",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/recordcheck.py",
+      "size": 2041,
+      "sha256": "9febf4378e6c069cbd0955613d7a249c29dbc66c67fe35fbf8de58a5c4dbc466",
+      "git_blob_sha": "71d58d74da64ac118328986b207d9fd7940a0f87",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/refine.py",
+      "size": 2464,
+      "sha256": "751827c263b2b9d0fa95fbf61893c048566c918ce982b309d1eef658a243b7b9",
+      "git_blob_sha": "5572db2435d23b7ae32512efa2f36aba3804ec44",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/tests/test_m0278.py",
+      "size": 2602,
+      "sha256": "678e73edecd7cc6300f1435f47e99e7ffb7e67766ffb158cb7b77257933fa376",
+      "git_blob_sha": "2dd1c8e3c0583923068848e0e38b1bf55c4f71c5",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/verify.py",
+      "size": 2973,
+      "sha256": "b9e72e83692acc06da56921ad92aee2aacd3d61d730f70ddd3983ece33c06643",
+      "git_blob_sha": "2178ac60c636e3871febb5f1582cfcba2d25fa12",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0278/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M0261-M0278.zip"
+    },
+    {
+      "path": "CMIE-M0281/analytic.py",
+      "size": 3450,
+      "sha256": "29a273b3ad280b915560bd09a8fed13c2ff2777a42a85da4d25a13b2e8348020",
+      "git_blob_sha": "b68eaa6c94d111aa0765e854af7beb82acf715ce",
+      "origin": "CMIE-M0279-M0281.zip"
+    },
+    {
+      "path": "CMIE-M0281/strengthened.py",
+      "size": 2691,
+      "sha256": "ae49ff9f1d594b1ee59dfc5ffefa43da4a8ad17cf4bd9eb5dc6f595e6b2df41a",
+      "git_blob_sha": "cd17d686f00f5cf5d4d92b9f7a5b73df3081db6a",
+      "origin": "CMIE-M0279-M0281.zip"
+    },
+    {
+      "path": "CMIE-M0281/tests/test_strengthened.py",
+      "size": 1688,
+      "sha256": "7646c13703c8319b01d88695f151491e0c38b4e44ad527f9acf6a103bd5c0e22",
+      "git_blob_sha": "f2f08f072d27144874dd0d3b85d14a83c02434d2",
+      "origin": "CMIE-M0279-M0281.zip"
+    },
+    {
+      "path": "CMIE-M0281/verify.py",
+      "size": 2973,
+      "sha256": "b9e72e83692acc06da56921ad92aee2aacd3d61d730f70ddd3983ece33c06643",
+      "git_blob_sha": "2178ac60c636e3871febb5f1582cfcba2d25fa12",
+      "origin": "CMIE-M0279-M0281.zip"
+    },
+    {
+      "path": "CMIE-M0282/advance.py",
+      "size": 3613,
+      "sha256": "95292bf231c236dfc89f42391364f212994fbfd8e456ba9fbf2ec83893ba01a6",
+      "git_blob_sha": "f771be32598ae9ccd47e98114a282ef0fde859a6",
+      "origin": "CMIE-M0282.zip"
+    },
+    {
+      "path": "CMIE-M0282/analytic.py",
+      "size": 3450,
+      "sha256": "29a273b3ad280b915560bd09a8fed13c2ff2777a42a85da4d25a13b2e8348020",
+      "git_blob_sha": "b68eaa6c94d111aa0765e854af7beb82acf715ce",
+      "origin": "CMIE-M0282.zip"
+    },
+    {
+      "path": "CMIE-M0282/strengthened.py",
+      "size": 2691,
+      "sha256": "ae49ff9f1d594b1ee59dfc5ffefa43da4a8ad17cf4bd9eb5dc6f595e6b2df41a",
+      "git_blob_sha": "cd17d686f00f5cf5d4d92b9f7a5b73df3081db6a",
+      "origin": "CMIE-M0282.zip"
+    },
+    {
+      "path": "CMIE-M0282/tests/test_advance.py",
+      "size": 1421,
+      "sha256": "b38544628f08eb5de2d676049ce52c49c0f941478deebe7e2a11bf170f082d60",
+      "git_blob_sha": "abb65f0347bf21227bc523a21250b33a47c657b0",
+      "origin": "CMIE-M0282.zip"
+    },
+    {
+      "path": "CMIE-M0282/verify.py",
+      "size": 2973,
+      "sha256": "b9e72e83692acc06da56921ad92aee2aacd3d61d730f70ddd3983ece33c06643",
+      "git_blob_sha": "2178ac60c636e3871febb5f1582cfcba2d25fa12",
+      "origin": "CMIE-M0282.zip"
+    },
+    {
+      "path": "CMIE-M0290/advance.py",
+      "size": 3613,
+      "sha256": "95292bf231c236dfc89f42391364f212994fbfd8e456ba9fbf2ec83893ba01a6",
+      "git_blob_sha": "f771be32598ae9ccd47e98114a282ef0fde859a6",
+      "origin": "CMIE-M0283-M0290.zip"
+    },
+    {
+      "path": "CMIE-M0290/analytic.py",
+      "size": 3450,
+      "sha256": "29a273b3ad280b915560bd09a8fed13c2ff2777a42a85da4d25a13b2e8348020",
+      "git_blob_sha": "b68eaa6c94d111aa0765e854af7beb82acf715ce",
+      "origin": "CMIE-M0283-M0290.zip"
+    },
+    {
+      "path": "CMIE-M0290/joint.py",
+      "size": 3555,
+      "sha256": "f3d7000c2bbc7fc7e50395264faacc263ce9f446091f6f1cfb4396b1a7ff52ed",
+      "git_blob_sha": "c6ad7e1a4d963e77a626886b46b70485df14d002",
+      "origin": "CMIE-M0283-M0290.zip"
+    },
+    {
+      "path": "CMIE-M0290/strengthened.py",
+      "size": 2691,
+      "sha256": "ae49ff9f1d594b1ee59dfc5ffefa43da4a8ad17cf4bd9eb5dc6f595e6b2df41a",
+      "git_blob_sha": "cd17d686f00f5cf5d4d92b9f7a5b73df3081db6a",
+      "origin": "CMIE-M0283-M0290.zip"
+    },
+    {
+      "path": "CMIE-M0290/tests/test_joint.py",
+      "size": 1289,
+      "sha256": "8a3cbe8b8703eb324ea23f0235cbb965f8b1ab0b0a44b284d8704a678bea99e0",
+      "git_blob_sha": "64dcabc252c1326cd9ec8e1b0e563cfea7209297",
+      "origin": "CMIE-M0283-M0290.zip"
+    },
+    {
+      "path": "CMIE-M0290/verify.py",
+      "size": 2973,
+      "sha256": "b9e72e83692acc06da56921ad92aee2aacd3d61d730f70ddd3983ece33c06643",
+      "git_blob_sha": "2178ac60c636e3871febb5f1582cfcba2d25fa12",
+      "origin": "CMIE-M0283-M0290.zip"
+    },
+    {
+      "path": "CMIE-M0291/tests/test_verify.py",
+      "size": 1261,
+      "sha256": "07893cb0c61bbd80f1e76aa72a8e005b8d37ab6834582ae6d2ed2481af2bf4c9",
+      "git_blob_sha": "6eb254195940f99efadeb1e10a6adaf64eea34bf",
+      "origin": "CMIE-M0291.zip"
+    },
+    {
+      "path": "CMIE-M0291/verify.py",
+      "size": 3005,
+      "sha256": "01265264b5a0179d3e27bc9685b23bc60aac7efc08778ee34f5846b22b3de3eb",
+      "git_blob_sha": "93a525f7fbcc77bee842174c3b40a5bc654d464b",
+      "origin": "CMIE-M0291.zip"
+    },
+    {
+      "path": "CMIE-M0305/arithmetic_center.py",
+      "size": 2543,
+      "sha256": "069baa44b68aa7cbaeb8bbff04bb81d7468e90960849da75154ba6110fe73faf",
+      "git_blob_sha": "cb203e2c8dd5f65c796013193861d275ce390cf3",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0305/cayley.py",
+      "size": 3130,
+      "sha256": "e40a9d86b5da630717dd70466ceb1f6e30effda022c29f81c7765034a839ae04",
+      "git_blob_sha": "5b93eb5124ba9afc9419dd14a1a027fe4605075a",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0305/contour.py",
+      "size": 3872,
+      "sha256": "89214adb2009eedc81d02a864093f624dae720b2f6df8a89f2b57f7f413e1840",
+      "git_blob_sha": "8bc1e1b1a96cb11f2989066f09564b4a9cc6d2d1",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0305/parent_verify.py",
+      "size": 3005,
+      "sha256": "01265264b5a0179d3e27bc9685b23bc60aac7efc08778ee34f5846b22b3de3eb",
+      "git_blob_sha": "93a525f7fbcc77bee842174c3b40a5bc654d464b",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0305/recordcheck.py",
+      "size": 2041,
+      "sha256": "9febf4378e6c069cbd0955613d7a249c29dbc66c67fe35fbf8de58a5c4dbc466",
+      "git_blob_sha": "71d58d74da64ac118328986b207d9fd7940a0f87",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0305/refine.py",
+      "size": 2464,
+      "sha256": "f24bf4250e73d58f69b30c355bfa035bdcb7ae0360de2c22dd91e669df86c7a5",
+      "git_blob_sha": "e4da2177c7982f9da203d98bbce3ca83b867e76f",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0305/run_contour.py",
+      "size": 787,
+      "sha256": "3c21575e8b1a692bf0a3dd4ceeee81accd673db159ef0d422eb5916337abbeda",
+      "git_blob_sha": "589a17e6a1470f30c6216c6f4626fe54aeb957dc",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0305/tests/test_checkpoint.py",
+      "size": 1767,
+      "sha256": "e23431c66988270e176a245c806ff17057888b6c61fcdf54ced79ab20e9ffc60",
+      "git_blob_sha": "8363213eb7c06fe551a0c2e047d665ca2dc24201",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0305/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M0292-M0305.zip"
+    },
+    {
+      "path": "CMIE-M0325/contour.py",
+      "size": 3872,
+      "sha256": "d164117336abc73e879213882df213f791749ff90fa77f5793d4b349bd16b00f",
+      "git_blob_sha": "80fe413f0ae4634e4dcc77a65ea3fe5468a15ce2",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/dyadic.py",
+      "size": 2973,
+      "sha256": "b9e72e83692acc06da56921ad92aee2aacd3d61d730f70ddd3983ece33c06643",
+      "git_blob_sha": "2178ac60c636e3871febb5f1582cfcba2d25fa12",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/geometry.py",
+      "size": 1481,
+      "sha256": "e2548bb22ceb938ee16c9195e239588d233649ed62121ff428a97f235a2bd0d1",
+      "git_blob_sha": "84bb4991acbacd7c1eae376ea31dd38453f019cf",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/herglotz.py",
+      "size": 2935,
+      "sha256": "f9b729f99d6eb00cde1a39b953cf35ca440cb364f37aa9092fbb7c777b1254f0",
+      "git_blob_sha": "f55b0efdef8fd61d7675fe55dfd7bacd5c930e82",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/parent_verify.py",
+      "size": 3005,
+      "sha256": "01265264b5a0179d3e27bc9685b23bc60aac7efc08778ee34f5846b22b3de3eb",
+      "git_blob_sha": "93a525f7fbcc77bee842174c3b40a5bc654d464b",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/recordcheck.py",
+      "size": 2041,
+      "sha256": "9febf4378e6c069cbd0955613d7a249c29dbc66c67fe35fbf8de58a5c4dbc466",
+      "git_blob_sha": "71d58d74da64ac118328986b207d9fd7940a0f87",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/refine.py",
+      "size": 2464,
+      "sha256": "f24bf4250e73d58f69b30c355bfa035bdcb7ae0360de2c22dd91e669df86c7a5",
+      "git_blob_sha": "e4da2177c7982f9da203d98bbce3ca83b867e76f",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/run_contour.py",
+      "size": 787,
+      "sha256": "3c21575e8b1a692bf0a3dd4ceeee81accd673db159ef0d422eb5916337abbeda",
+      "git_blob_sha": "589a17e6a1470f30c6216c6f4626fe54aeb957dc",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/tests/test_advance.py",
+      "size": 3396,
+      "sha256": "45366f88be1229d7d71840d7364ca4d93f92fe1c8684ee4ea0d12780de8ed6ab",
+      "git_blob_sha": "4782a7ba864c31ddd44ede3f6e559adc343f6118",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0325/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M0306-M0325.zip"
+    },
+    {
+      "path": "CMIE-M0350/arithmetic_center.py",
+      "size": 2543,
+      "sha256": "069baa44b68aa7cbaeb8bbff04bb81d7468e90960849da75154ba6110fe73faf",
+      "git_blob_sha": "cb203e2c8dd5f65c796013193861d275ce390cf3",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/centered.py",
+      "size": 2207,
+      "sha256": "c370c9a571ea6f54698b1c9c66d472ec3105c73381780f4b0efb591919d8d688",
+      "git_blob_sha": "32fc13d9a6222e422c5cad902c1999e997180045",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/coefficient_bounds.py",
+      "size": 2577,
+      "sha256": "cc3ec6e1a6d52345e4ce301315121032eda8a18de3c3ba9f7b8d17d610d54e67",
+      "git_blob_sha": "2817773629075e8e6c8a7a63b4fd0e3f7450ae66",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/contour.py",
+      "size": 3872,
+      "sha256": "3071a2cf9b875222b0eaf2d7add68f1d356dedbb9fc9aaf4fbefff3103e7b191",
+      "git_blob_sha": "40c291e8327c475e47e2b4b65a9c62525ae844d2",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/dyadic.py",
+      "size": 2973,
+      "sha256": "b9e72e83692acc06da56921ad92aee2aacd3d61d730f70ddd3983ece33c06643",
+      "git_blob_sha": "2178ac60c636e3871febb5f1582cfcba2d25fa12",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/extend_signs.py",
+      "size": 868,
+      "sha256": "53ed5515987709cbad0e4ec6d8cd89267b19d4a61e11e6b7c4f23064c0756c87",
+      "git_blob_sha": "9eb58ab7b0a50df13448fb3a5440c934c9d9b611",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/geometry.py",
+      "size": 1481,
+      "sha256": "e2548bb22ceb938ee16c9195e239588d233649ed62121ff428a97f235a2bd0d1",
+      "git_blob_sha": "84bb4991acbacd7c1eae376ea31dd38453f019cf",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/herglotz.py",
+      "size": 2935,
+      "sha256": "f9b729f99d6eb00cde1a39b953cf35ca440cb364f37aa9092fbb7c777b1254f0",
+      "git_blob_sha": "f55b0efdef8fd61d7675fe55dfd7bacd5c930e82",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/parent_verify.py",
+      "size": 3005,
+      "sha256": "01265264b5a0179d3e27bc9685b23bc60aac7efc08778ee34f5846b22b3de3eb",
+      "git_blob_sha": "93a525f7fbcc77bee842174c3b40a5bc654d464b",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/precondition.py",
+      "size": 2898,
+      "sha256": "ce0f47dc810b72f20013e6408dc6ad33c8c59cfa37a6e32d07ee26a579d15fc8",
+      "git_blob_sha": "a6c442a0fed73a5fcd060e08747021db160d1f8c",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/recordcheck.py",
+      "size": 2041,
+      "sha256": "9febf4378e6c069cbd0955613d7a249c29dbc66c67fe35fbf8de58a5c4dbc466",
+      "git_blob_sha": "71d58d74da64ac118328986b207d9fd7940a0f87",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/refine.py",
+      "size": 2464,
+      "sha256": "f1ff3c5732a1992c710549fe6ca9b3ed4a47a0f576961be2246aa60b39499e85",
+      "git_blob_sha": "e9a4d7abbd6bc313c8e8d772e2d02534882a4b87",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/spectral_operator.py",
+      "size": 1038,
+      "sha256": "7c04d30d5ad5cf4edf157989c99a0bd2e1e1387699158cef546bee64235ad91a",
+      "git_blob_sha": "d310231568255954998e9f2cfd0b5f1f97bbe648",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/tests/test_advance.py",
+      "size": 4151,
+      "sha256": "dcdb57f5c05f4fdc5e392e874af95263e2835da5e0759d03c0e2f68f4143d01c",
+      "git_blob_sha": "a23590a196f6d02ee586e24edde80cbe29085274",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0350/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M0326-M0350.zip"
+    },
+    {
+      "path": "CMIE-M0390/analytic_bounds.py",
+      "size": 1042,
+      "sha256": "06d589ced4a6eea29a43bf8db5929317924344f90594c27525d1511e18434435",
+      "git_blob_sha": "019504f4e48fdaf71496525224c33c8ecebdc0a4",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/centered.py",
+      "size": 2207,
+      "sha256": "c370c9a571ea6f54698b1c9c66d472ec3105c73381780f4b0efb591919d8d688",
+      "git_blob_sha": "32fc13d9a6222e422c5cad902c1999e997180045",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/contour.py",
+      "size": 3872,
+      "sha256": "3071a2cf9b875222b0eaf2d7add68f1d356dedbb9fc9aaf4fbefff3103e7b191",
+      "git_blob_sha": "40c291e8327c475e47e2b4b65a9c62525ae844d2",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/dyadic.py",
+      "size": 2974,
+      "sha256": "c3b8d7ad4e452e2f4c9ca3b3c24a1e22529a7962331321c6164e75f0113b7382",
+      "git_blob_sha": "50abc595f5b781de2fc3edf2d57808a63b5cf50b",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/finite_operator.py",
+      "size": 2636,
+      "sha256": "d662c6ec3176bd9857d9b5acfc20dc57daed31e310131fa6c948df46662b886f",
+      "git_blob_sha": "bc398e242370dc7b06d4e7bd3c2e61f2ace2f806",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/herglotz.py",
+      "size": 2935,
+      "sha256": "f9b729f99d6eb00cde1a39b953cf35ca440cb364f37aa9092fbb7c777b1254f0",
+      "git_blob_sha": "f55b0efdef8fd61d7675fe55dfd7bacd5c930e82",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/obstruction.py",
+      "size": 870,
+      "sha256": "359feb46ae3bc78fc64f20e0df3eb6b1a9954491595357a415c443bebf7cc7d1",
+      "git_blob_sha": "043eb3aee478f3609c92bde361c68004b8853b30",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/parent_verify.py",
+      "size": 3005,
+      "sha256": "01265264b5a0179d3e27bc9685b23bc60aac7efc08778ee34f5846b22b3de3eb",
+      "git_blob_sha": "93a525f7fbcc77bee842174c3b40a5bc654d464b",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/precondition.py",
+      "size": 2898,
+      "sha256": "c1d559f37c612c5b0c5b07f561e09d5bd88d6e5a4cda52db708ed9edafd36e63",
+      "git_blob_sha": "d27496db3c4226043714a96e61095e935f8c3676",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/recordcheck.py",
+      "size": 2041,
+      "sha256": "9febf4378e6c069cbd0955613d7a249c29dbc66c67fe35fbf8de58a5c4dbc466",
+      "git_blob_sha": "71d58d74da64ac118328986b207d9fd7940a0f87",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/refine_brackets.py",
+      "size": 1443,
+      "sha256": "c46617234a3aeb26c0cd56af92c9f0f16313ae548990931d54312b34762e7208",
+      "git_blob_sha": "5be54c100778cb9150da0f4a614e5e0f349a4363",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/run_contour.py",
+      "size": 500,
+      "sha256": "23222c8272614205a317b30f7cad79b5cf110503b118c3d5330d55ab129008f7",
+      "git_blob_sha": "acc2c15fef8d20800343a21242ef9f92a65b7810",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/scalar.py",
+      "size": 2019,
+      "sha256": "b0bc8052648045d6a2bab6b55fa7cfa84cdc62da5b57def03493434c99ecbe9d",
+      "git_blob_sha": "863ab352d3cfc7873b4dfec7c2cfddc72415a6a4",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/tests/test_advance.py",
+      "size": 3456,
+      "sha256": "c03eab0b0c9cb2bdd2b97c9bcd11f1bcb510c348f14d4222500d52b9eb49b523",
+      "git_blob_sha": "bebc2deeaada728412253839677ce72ed6eb9114",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0390/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M0351-M0390.zip"
+    },
+    {
+      "path": "CMIE-M0450/bounds.py",
+      "size": 1767,
+      "sha256": "8066513f12639b3cc1433d65ad61da5c40b8c6469960d88580056e8af9dd81c4",
+      "git_blob_sha": "b80b9feba22f117319b277f95d7b435a605004ea",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/centered.py",
+      "size": 2214,
+      "sha256": "d0f90872f17c6d9409295a9574db26544a4846e2688db3c513d3994988ebf30e",
+      "git_blob_sha": "9bdb32d79f381595f53f46e604bf9a64c256a1a2",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/crosscheck.py",
+      "size": 1748,
+      "sha256": "364951469085122d92c2b8935bb5fc180828272e0f50a1a7fb10ff8e2a43c25c",
+      "git_blob_sha": "6db342b920689e08c6178c581ffb885145c453ad",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/dyadic.py",
+      "size": 2974,
+      "sha256": "defcb34e2429eda590b8830a1a96fbbafd6ecd8d77d08737a364a2185c9bdc12",
+      "git_blob_sha": "7660cfbe13869863c68cf6391196f9e82e11930c",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/finite_operator.py",
+      "size": 2636,
+      "sha256": "d662c6ec3176bd9857d9b5acfc20dc57daed31e310131fa6c948df46662b886f",
+      "git_blob_sha": "bc398e242370dc7b06d4e7bd3c2e61f2ace2f806",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/fresh.py",
+      "size": 2712,
+      "sha256": "1519f2e4c35b266a2e85ecb829cc37646a93912946a116321d1a136358140ba8",
+      "git_blob_sha": "3546f9c7b141c90b15f7b699c0fcb5f18841dfd5",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/herglotz.py",
+      "size": 2935,
+      "sha256": "f9b729f99d6eb00cde1a39b953cf35ca440cb364f37aa9092fbb7c777b1254f0",
+      "git_blob_sha": "f55b0efdef8fd61d7675fe55dfd7bacd5c930e82",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/improved_operator.py",
+      "size": 2752,
+      "sha256": "b8f010dcb024ae84161c5dee44a409d8670be3f6cc138d7e93095263e2588815",
+      "git_blob_sha": "b5b0a81e13413ecdf355aa86eebe373ff63fc0fb",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/matrix_replay.py",
+      "size": 835,
+      "sha256": "fdab86f13536f776c82a4524902367573947d340eb8de2bc93d72c1843b3b372",
+      "git_blob_sha": "121100cddb469bd28a5bec87fdb8167b56061d37",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/parent_verify.py",
+      "size": 3005,
+      "sha256": "01265264b5a0179d3e27bc9685b23bc60aac7efc08778ee34f5846b22b3de3eb",
+      "git_blob_sha": "93a525f7fbcc77bee842174c3b40a5bc654d464b",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/tests/test_m0450.py",
+      "size": 3575,
+      "sha256": "0bbe672ca11312735d0964ca0a1b9ded80dc432535cebe39467d08dc5c6ab604",
+      "git_blob_sha": "49aa1b8227c45230421316d8cd9799f06ac1a4f2",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/toeplitz.py",
+      "size": 2602,
+      "sha256": "dccd1684662b9082f3e51d8cf08d34be77c00517cc0ee699be740972f8735121",
+      "git_blob_sha": "f8f82de100d5a4ef2d0459579475407a08826218",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0450/witness.py",
+      "size": 2833,
+      "sha256": "851e051770fa39da389113b5f8746148f0d993a593c79ede45e2a59e021aecc4",
+      "git_blob_sha": "02b27dd7739bf9efa939d0a3d2cf50ac90d7ce09",
+      "origin": "CMIE-M0391-M0450.zip"
+    },
+    {
+      "path": "CMIE-M0600/band.py",
+      "size": 3876,
+      "sha256": "f254f7186a2afce785842702c098e1b59637440f369eba8ca9efd0b612bd14d9",
+      "git_blob_sha": "e6f1f6f166d01aded7dd1327ccc41c0ff8d97fd4",
+      "origin": "CMIE-M0451-M0600.zip"
+    },
+    {
+      "path": "CMIE-M0600/deflate.py",
+      "size": 1043,
+      "sha256": "963fd9ae0cc4fc53c92f1c15df3881508ce83ee9542df521737d5cf47bc2d7d9",
+      "git_blob_sha": "94e59c9b5b4a702e13d178ea555491a94939e0f0",
+      "origin": "CMIE-M0451-M0600.zip"
+    },
+    {
+      "path": "CMIE-M0600/inertia.py",
+      "size": 1944,
+      "sha256": "fdbf17560cc4aadcc4400ffad89ad36f4a761de5a5b2de140b1e2384c434dfc7",
+      "git_blob_sha": "52ef6438d22962bf940fd65e1f654dbd42198b0c",
+      "origin": "CMIE-M0451-M0600.zip"
+    },
+    {
+      "path": "CMIE-M0600/tests/test_m0600.py",
+      "size": 2710,
+      "sha256": "02259eb35c52dc510d7af049fa3d8c215452cf6626a5772457d5758a263009a7",
+      "git_blob_sha": "eceb3279f0d118121381190d6eddf727c4695bc0",
+      "origin": "CMIE-M0451-M0600.zip"
+    },
+    {
+      "path": "CMIE-M0600/wedges.py",
+      "size": 1026,
+      "sha256": "bfd594f9b990556a97246ed5e0ca3f081e82e6d1163e0aab6fba46b052d2f536",
+      "git_blob_sha": "129b4c259a5a56495f8cae5e84e1cdda2de80a14",
+      "origin": "CMIE-M0451-M0600.zip"
+    },
+    {
+      "path": "CMIE-M0601/centered.py",
+      "size": 2214,
+      "sha256": "d0f90872f17c6d9409295a9574db26544a4846e2688db3c513d3994988ebf30e",
+      "git_blob_sha": "9bdb32d79f381595f53f46e604bf9a64c256a1a2",
+      "origin": "CMIE-M0601.zip"
+    },
+    {
+      "path": "CMIE-M0601/dyadic.py",
+      "size": 2974,
+      "sha256": "defcb34e2429eda590b8830a1a96fbbafd6ecd8d77d08737a364a2185c9bdc12",
+      "git_blob_sha": "7660cfbe13869863c68cf6391196f9e82e11930c",
+      "origin": "CMIE-M0601.zip"
+    },
+    {
+      "path": "CMIE-M0601/herglotz.py",
+      "size": 2935,
+      "sha256": "f9b729f99d6eb00cde1a39b953cf35ca440cb364f37aa9092fbb7c777b1254f0",
+      "git_blob_sha": "f55b0efdef8fd61d7675fe55dfd7bacd5c930e82",
+      "origin": "CMIE-M0601.zip"
+    },
+    {
+      "path": "CMIE-M0601/parent_verify.py",
+      "size": 3005,
+      "sha256": "01265264b5a0179d3e27bc9685b23bc60aac7efc08778ee34f5846b22b3de3eb",
+      "git_blob_sha": "93a525f7fbcc77bee842174c3b40a5bc654d464b",
+      "origin": "CMIE-M0601.zip"
+    },
+    {
+      "path": "CMIE-M0601/tests/test_m0601.py",
+      "size": 1925,
+      "sha256": "d6bc33dd5583a96d8eccb22fd8551fc26de261f3faf3c2ecfba00b69b151e242",
+      "git_blob_sha": "fea3b2e57885b657029936c33f872f530a4bba72",
+      "origin": "CMIE-M0601.zip"
+    },
+    {
+      "path": "CMIE-M0601/tight_centered.py",
+      "size": 2783,
+      "sha256": "9a6f0483b8f831b9f8a1e3622fc8dec05060c86bd0766dd67ff464136dc8bedd",
+      "git_blob_sha": "c8e28cfcd77dcb6037a0af4a3c80d454d44552c0",
+      "origin": "CMIE-M0601.zip"
+    },
+    {
+      "path": "CMIE-M0601/toeplitz.py",
+      "size": 2602,
+      "sha256": "dccd1684662b9082f3e51d8cf08d34be77c00517cc0ee699be740972f8735121",
+      "git_blob_sha": "f8f82de100d5a4ef2d0459579475407a08826218",
+      "origin": "CMIE-M0601.zip"
+    },
+    {
+      "path": "CMIE-M0700/bounds.py",
+      "size": 647,
+      "sha256": "57af4f2d81db31606511ecc7db8037fc10a1b5c096289cc2b37f29efbc6f4eec",
+      "git_blob_sha": "bf5821a44902b2ad8cd9e77bc20c9b53a002168b",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/dyadic.py",
+      "size": 2974,
+      "sha256": "381507b24b5cc92dda90ed401d58500a8b0ef5719d5c8abcc275c0b70b670bce",
+      "git_blob_sha": "88247ed5e07e15190d6a8911bef6ef6b40a23f57",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/fresh.py",
+      "size": 2712,
+      "sha256": "86c9d5630240bfc845c548bd65ff2b6eb88e0cd497ea100ab702b9a8f0847ebe",
+      "git_blob_sha": "0756db96cb6dc571469bad395542029c7faab68e",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/herglotz.py",
+      "size": 2935,
+      "sha256": "f9b729f99d6eb00cde1a39b953cf35ca440cb364f37aa9092fbb7c777b1254f0",
+      "git_blob_sha": "f55b0efdef8fd61d7675fe55dfd7bacd5c930e82",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/improved_operator.py",
+      "size": 2752,
+      "sha256": "c17db75749f676fdba9cbe93381a51b25f586226592d96bac9681efa5dc2ccd1",
+      "git_blob_sha": "e9cb6030a47dc5779eeb49737822f86c88941bfa",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/parent_verify.py",
+      "size": 3005,
+      "sha256": "01265264b5a0179d3e27bc9685b23bc60aac7efc08778ee34f5846b22b3de3eb",
+      "git_blob_sha": "93a525f7fbcc77bee842174c3b40a5bc654d464b",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/reconcile.py",
+      "size": 452,
+      "sha256": "dc6af542db103acf12bdf890c045c7308248f7a3967161eccc0cddef98f511e3",
+      "git_blob_sha": "70340f412ee7cd31ebdac7df466d2bd4760c22c5",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/replay.py",
+      "size": 793,
+      "sha256": "7640f729f889d86b187b2fcddc33356efa1e0c87540883c7fc1644a426c96a55",
+      "git_blob_sha": "464a0f0df791dcac03fde4a6e9f025939c369dd5",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/residual.py",
+      "size": 3240,
+      "sha256": "82066ed9108db008f169c897c2007070a6da9e1ee4de3af43dd8d9c7874ad283",
+      "git_blob_sha": "c0572db8a66182566a110a3350a5039cc0fa8c09",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/residual_cert.py",
+      "size": 764,
+      "sha256": "87d15deefa4077ca132fb5549da8204e62de20a3280a7e0048cfa7b8c8625cba",
+      "git_blob_sha": "9414c2a510bc42c72c4ada3c92eb33a42e00f4fe",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/run_hankel.py",
+      "size": 698,
+      "sha256": "aa6278e7d8506ae22cd09ae07e7d3134746b1478b312847b18d5e97e0c5c67da",
+      "git_blob_sha": "cff372c5b9100a1b1178526ed9ba4b23412c5bf2",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/tests/test_m0700.py",
+      "size": 3207,
+      "sha256": "368198682916d5543d07438e2efb7fb93a4f69ca155d55cbcfc7fa6766a75da7",
+      "git_blob_sha": "3c43d16ca048b39d79af33e4f96a34b315ebed2d",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/tight_centered.py",
+      "size": 2783,
+      "sha256": "9a6f0483b8f831b9f8a1e3622fc8dec05060c86bd0766dd67ff464136dc8bedd",
+      "git_blob_sha": "c8e28cfcd77dcb6037a0af4a3c80d454d44552c0",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0700/toeplitz.py",
+      "size": 2602,
+      "sha256": "42cca83a595a9b93beec5bd6b61aed85daba4e9e3cae4f4cd730ec91ee8a4c74",
+      "git_blob_sha": "63aa07aa8b6e950a49b590c496ec05548636f76d",
+      "origin": "CMIE-M0602-M0700.zip"
+    },
+    {
+      "path": "CMIE-M0725/chebyshev.py",
+      "size": 2140,
+      "sha256": "adb194b96870a580d5468ca615c1e59c576e110e0c969eddc0ea33d10503d040",
+      "git_blob_sha": "fc313bbb0586901742c1abbf62b634a276420fdd",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/dyadic.py",
+      "size": 2974,
+      "sha256": "381507b24b5cc92dda90ed401d58500a8b0ef5719d5c8abcc275c0b70b670bce",
+      "git_blob_sha": "88247ed5e07e15190d6a8911bef6ef6b40a23f57",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/fresh.py",
+      "size": 2712,
+      "sha256": "86c9d5630240bfc845c548bd65ff2b6eb88e0cd497ea100ab702b9a8f0847ebe",
+      "git_blob_sha": "0756db96cb6dc571469bad395542029c7faab68e",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/herglotz.py",
+      "size": 2935,
+      "sha256": "f9b729f99d6eb00cde1a39b953cf35ca440cb364f37aa9092fbb7c777b1254f0",
+      "git_blob_sha": "f55b0efdef8fd61d7675fe55dfd7bacd5c930e82",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/improved_operator.py",
+      "size": 2752,
+      "sha256": "c17db75749f676fdba9cbe93381a51b25f586226592d96bac9681efa5dc2ccd1",
+      "git_blob_sha": "e9cb6030a47dc5779eeb49737822f86c88941bfa",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/refine640.py",
+      "size": 3239,
+      "sha256": "a7461671050e4cdda252bf2f25387c3001a99de47f330f3716a1298b1cb6706b",
+      "git_blob_sha": "bb853fd75b66d1a74f166ffecb9897d0beb2daca",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/residual.py",
+      "size": 3240,
+      "sha256": "82066ed9108db008f169c897c2007070a6da9e1ee4de3af43dd8d9c7874ad283",
+      "git_blob_sha": "c0572db8a66182566a110a3350a5039cc0fa8c09",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/residual_cert.py",
+      "size": 764,
+      "sha256": "87d15deefa4077ca132fb5549da8204e62de20a3280a7e0048cfa7b8c8625cba",
+      "git_blob_sha": "9414c2a510bc42c72c4ada3c92eb33a42e00f4fe",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/tests/test_m0725.py",
+      "size": 3356,
+      "sha256": "9008b91c57a49c3f2528daf2d80a4f6721689c46a9d992972c9f1325dd8fa27f",
+      "git_blob_sha": "93a50c0104c4fb06592912dfcba1a39685e0c54a",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/tight_centered.py",
+      "size": 2783,
+      "sha256": "9a6f0483b8f831b9f8a1e3622fc8dec05060c86bd0766dd67ff464136dc8bedd",
+      "git_blob_sha": "c8e28cfcd77dcb6037a0af4a3c80d454d44552c0",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0725/toeplitz.py",
+      "size": 2602,
+      "sha256": "42cca83a595a9b93beec5bd6b61aed85daba4e9e3cae4f4cd730ec91ee8a4c74",
+      "git_blob_sha": "63aa07aa8b6e950a49b590c496ec05548636f76d",
+      "origin": "CMIE-M0701-M0725.zip"
+    },
+    {
+      "path": "CMIE-M0826/cheb_growth.py",
+      "size": 3483,
+      "sha256": "3aaf03a887f28b8e90e643a9b20e24b19ace310dc52bc1c238c679a22e7ab831",
+      "git_blob_sha": "16597bdbf97c70a07c38b9d4782141db20c4fee7",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/chebyshev.py",
+      "size": 2140,
+      "sha256": "adb194b96870a580d5468ca615c1e59c576e110e0c969eddc0ea33d10503d040",
+      "git_blob_sha": "fc313bbb0586901742c1abbf62b634a276420fdd",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/dyadic.py",
+      "size": 2974,
+      "sha256": "381507b24b5cc92dda90ed401d58500a8b0ef5719d5c8abcc275c0b70b670bce",
+      "git_blob_sha": "88247ed5e07e15190d6a8911bef6ef6b40a23f57",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/fresh.py",
+      "size": 2712,
+      "sha256": "86c9d5630240bfc845c548bd65ff2b6eb88e0cd497ea100ab702b9a8f0847ebe",
+      "git_blob_sha": "0756db96cb6dc571469bad395542029c7faab68e",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/improved_operator.py",
+      "size": 2752,
+      "sha256": "c17db75749f676fdba9cbe93381a51b25f586226592d96bac9681efa5dc2ccd1",
+      "git_blob_sha": "e9cb6030a47dc5779eeb49737822f86c88941bfa",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/refine960.py",
+      "size": 3258,
+      "sha256": "87a9ba94f129df33a06fb20f2a7cd8d0f5d050b7b0c80205ae1081d5fc0279bc",
+      "git_blob_sha": "33e04a25c5421c7f541254fb4025b58678dc475b",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/residual_cert.py",
+      "size": 764,
+      "sha256": "87d15deefa4077ca132fb5549da8204e62de20a3280a7e0048cfa7b8c8625cba",
+      "git_blob_sha": "9414c2a510bc42c72c4ada3c92eb33a42e00f4fe",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/tests/test_m0826.py",
+      "size": 3667,
+      "sha256": "ebf5a8a50f6d8c5e6d7af44c797e6c103a12400ac0310b8993e0288eb651d758",
+      "git_blob_sha": "84366143e5b0708a6420c155bc046c2a81baafb3",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/tight320.py",
+      "size": 2761,
+      "sha256": "6ccc3834e537d642088c2518e643cf7baa903a9ad9f57c74eb9bf6a085c1ac85",
+      "git_blob_sha": "afe650bd0ca0444b2c68628ca3650dd2c65834a8",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/tight_centered.py",
+      "size": 2759,
+      "sha256": "3cf6ec7b77882765585ed6ebb40b07299a021b081712756e5b92e1f8b6a5809b",
+      "git_blob_sha": "75f42c7b7a73d68f3d54d19bffe3a61708fbc909",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/toeplitz.py",
+      "size": 2602,
+      "sha256": "42cca83a595a9b93beec5bd6b61aed85daba4e9e3cae4f4cd730ec91ee8a4c74",
+      "git_blob_sha": "63aa07aa8b6e950a49b590c496ec05548636f76d",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0826/verify_full.py",
+      "size": 518,
+      "sha256": "d7d1a6624d23268be317b23238629a4f0c1c938eff99b2fd47b0200f1a5f969a",
+      "git_blob_sha": "8433b17035b53458ee7676d751f7f0344a6becea",
+      "origin": "CMIE-M0726-M0826.zip"
+    },
+    {
+      "path": "CMIE-M0827/advance.py",
+      "size": 3372,
+      "sha256": "10c13134428df56f6c24b6ef136e0a420aab988bc72f2628c543bef299963591",
+      "git_blob_sha": "3a3284b67b6110761b13271c1a861c87744a75ea",
+      "origin": "CMIE-M0827.zip"
+    },
+    {
+      "path": "CMIE-M0827/cheb_growth.py",
+      "size": 3483,
+      "sha256": "3aaf03a887f28b8e90e643a9b20e24b19ace310dc52bc1c238c679a22e7ab831",
+      "git_blob_sha": "16597bdbf97c70a07c38b9d4782141db20c4fee7",
+      "origin": "CMIE-M0827.zip"
+    },
+    {
+      "path": "CMIE-M0827/dyadic.py",
+      "size": 2974,
+      "sha256": "381507b24b5cc92dda90ed401d58500a8b0ef5719d5c8abcc275c0b70b670bce",
+      "git_blob_sha": "88247ed5e07e15190d6a8911bef6ef6b40a23f57",
+      "origin": "CMIE-M0827.zip"
+    },
+    {
+      "path": "CMIE-M0827/tests/test_m0827.py",
+      "size": 2109,
+      "sha256": "40148fc4b3e8196085f9dd9482b086854f17a9a4e65b5a0a67405f5e32c59d93",
+      "git_blob_sha": "6c1ea3e5a3940efef135fbb8181e16128d03bb6f",
+      "origin": "CMIE-M0827.zip"
+    },
+    {
+      "path": "CMIE-M0900/advance.py",
+      "size": 3372,
+      "sha256": "10c13134428df56f6c24b6ef136e0a420aab988bc72f2628c543bef299963591",
+      "git_blob_sha": "3a3284b67b6110761b13271c1a861c87744a75ea",
+      "origin": "CMIE-M0828-M0900.zip"
+    },
+    {
+      "path": "CMIE-M0900/cheb_growth.py",
+      "size": 3483,
+      "sha256": "3aaf03a887f28b8e90e643a9b20e24b19ace310dc52bc1c238c679a22e7ab831",
+      "git_blob_sha": "16597bdbf97c70a07c38b9d4782141db20c4fee7",
+      "origin": "CMIE-M0828-M0900.zip"
+    },
+    {
+      "path": "CMIE-M0900/cosine.py",
+      "size": 2770,
+      "sha256": "b913ac76ec180399639c9721a727ae1bce19e9d1c50aa06643bb4ef179ea4dbf",
+      "git_blob_sha": "a6fbca623e0cef78c3dd57cfd9f7392294c5ff97",
+      "origin": "CMIE-M0828-M0900.zip"
+    },
+    {
+      "path": "CMIE-M0900/dyadic.py",
+      "size": 2974,
+      "sha256": "381507b24b5cc92dda90ed401d58500a8b0ef5719d5c8abcc275c0b70b670bce",
+      "git_blob_sha": "88247ed5e07e15190d6a8911bef6ef6b40a23f57",
+      "origin": "CMIE-M0828-M0900.zip"
+    },
+    {
+      "path": "CMIE-M0900/fast_sweep.py",
+      "size": 3765,
+      "sha256": "f17e0f60346323f0fc3c7a378d1a506fb95f254d533f467e29cb98d7dd0eafdd",
+      "git_blob_sha": "b29e3cc200938f64118ea5a7511adbac690d538b",
+      "origin": "CMIE-M0828-M0900.zip"
+    },
+    {
+      "path": "CMIE-M0900/synthetic.py",
+      "size": 695,
+      "sha256": "21634c7767318539bfb3571a4347f0ae2d3a9cf30bf6b2a54dd752814afed8c7",
+      "git_blob_sha": "f4959c399104f9da58550cffbb6da2cc6dd8d67d",
+      "origin": "CMIE-M0828-M0900.zip"
+    },
+    {
+      "path": "CMIE-M0900/tests/test_m0900.py",
+      "size": 2699,
+      "sha256": "d4d75d8d377cc58f00b73f6099e979d204d394a7068bb64ae61691a89070ea96",
+      "git_blob_sha": "aef14e35938423958392489c8d53c7c1e47fae5c",
+      "origin": "CMIE-M0828-M0900.zip"
+    },
+    {
+      "path": "CMIE-M1000/arithmetic_audit.py",
+      "size": 2412,
+      "sha256": "77bcec1d7a629f18a29f769f65a85402fd009e771da92bff8d3494b9c986f57a",
+      "git_blob_sha": "6a69533692fef22ed032a2ac4eb8b4fef2730eb8",
+      "origin": "CMIE-M0901-M1000.zip"
+    },
+    {
+      "path": "CMIE-M1000/centered_cosine.py",
+      "size": 1999,
+      "sha256": "1bff6c54be79d43aa6c85c099be66a5e3d9fe026d23c5d185601db8a78e8b8d2",
+      "git_blob_sha": "28464bf4ac51e858197aadbe139be6544c849001",
+      "origin": "CMIE-M0901-M1000.zip"
+    },
+    {
+      "path": "CMIE-M1000/cheb_growth.py",
+      "size": 3483,
+      "sha256": "3aaf03a887f28b8e90e643a9b20e24b19ace310dc52bc1c238c679a22e7ab831",
+      "git_blob_sha": "16597bdbf97c70a07c38b9d4782141db20c4fee7",
+      "origin": "CMIE-M0901-M1000.zip"
+    },
+    {
+      "path": "CMIE-M1000/cosine.py",
+      "size": 2770,
+      "sha256": "b913ac76ec180399639c9721a727ae1bce19e9d1c50aa06643bb4ef179ea4dbf",
+      "git_blob_sha": "a6fbca623e0cef78c3dd57cfd9f7392294c5ff97",
+      "origin": "CMIE-M0901-M1000.zip"
+    },
+    {
+      "path": "CMIE-M1000/extend.py",
+      "size": 1963,
+      "sha256": "0efbd5e82a68c1cd87ed65fdb4959e4c86ce40166af9fef3e04c94da749d4834",
+      "git_blob_sha": "9a606f6eebb1bb666ea74ee86b4886a49a647cbf",
+      "origin": "CMIE-M0901-M1000.zip"
+    },
+    {
+      "path": "CMIE-M1000/fast_sweep.py",
+      "size": 3765,
+      "sha256": "f17e0f60346323f0fc3c7a378d1a506fb95f254d533f467e29cb98d7dd0eafdd",
+      "git_blob_sha": "b29e3cc200938f64118ea5a7511adbac690d538b",
+      "origin": "CMIE-M0901-M1000.zip"
+    },
+    {
+      "path": "CMIE-M1000/tests/test_m1000.py",
+      "size": 2355,
+      "sha256": "319311770f097ea000185df15f590882efca19bda358889d2a9215db315e01fe",
+      "git_blob_sha": "8a075a4d00e587df76c80cd414198962fd92193b",
+      "origin": "CMIE-M0901-M1000.zip"
+    },
+    {
+      "path": "CMIE-M1001/adaptive.py",
+      "size": 2575,
+      "sha256": "81b2ce25a3402d025324974e5eb7c1f558fa5c48d46ed810f2c078c8894a5c7f",
+      "git_blob_sha": "2f5e4ac14d4d3b00273353b37facd288916b4149",
+      "origin": "CMIE-M1001.zip"
+    },
+    {
+      "path": "CMIE-M1001/centered_cosine.py",
+      "size": 1999,
+      "sha256": "1bff6c54be79d43aa6c85c099be66a5e3d9fe026d23c5d185601db8a78e8b8d2",
+      "git_blob_sha": "28464bf4ac51e858197aadbe139be6544c849001",
+      "origin": "CMIE-M1001.zip"
+    },
+    {
+      "path": "CMIE-M1001/cheb_growth.py",
+      "size": 3483,
+      "sha256": "3aaf03a887f28b8e90e643a9b20e24b19ace310dc52bc1c238c679a22e7ab831",
+      "git_blob_sha": "16597bdbf97c70a07c38b9d4782141db20c4fee7",
+      "origin": "CMIE-M1001.zip"
+    },
+    {
+      "path": "CMIE-M1001/cosine.py",
+      "size": 2770,
+      "sha256": "b913ac76ec180399639c9721a727ae1bce19e9d1c50aa06643bb4ef179ea4dbf",
+      "git_blob_sha": "a6fbca623e0cef78c3dd57cfd9f7392294c5ff97",
+      "origin": "CMIE-M1001.zip"
+    },
+    {
+      "path": "CMIE-M1001/fast_sweep.py",
+      "size": 3765,
+      "sha256": "f17e0f60346323f0fc3c7a378d1a506fb95f254d533f467e29cb98d7dd0eafdd",
+      "git_blob_sha": "b29e3cc200938f64118ea5a7511adbac690d538b",
+      "origin": "CMIE-M1001.zip"
+    },
+    {
+      "path": "CMIE-M1001/tests/test_m1001.py",
+      "size": 1671,
+      "sha256": "11cdf974c6de45a6265c5460394ec9b3dd2c24bfd3c7a71ea07088c34cd320dd",
+      "git_blob_sha": "90bce83aac7ecfc1d374a027b5f84570cad4553c",
+      "origin": "CMIE-M1001.zip"
+    },
+    {
+      "path": "CMIE-M1002/adaptive.py",
+      "size": 2575,
+      "sha256": "81b2ce25a3402d025324974e5eb7c1f558fa5c48d46ed810f2c078c8894a5c7f",
+      "git_blob_sha": "2f5e4ac14d4d3b00273353b37facd288916b4149",
+      "origin": "CMIE-M1002.zip"
+    },
+    {
+      "path": "CMIE-M1002/centered_cosine.py",
+      "size": 1999,
+      "sha256": "1bff6c54be79d43aa6c85c099be66a5e3d9fe026d23c5d185601db8a78e8b8d2",
+      "git_blob_sha": "28464bf4ac51e858197aadbe139be6544c849001",
+      "origin": "CMIE-M1002.zip"
+    },
+    {
+      "path": "CMIE-M1002/cheb_growth.py",
+      "size": 3483,
+      "sha256": "3aaf03a887f28b8e90e643a9b20e24b19ace310dc52bc1c238c679a22e7ab831",
+      "git_blob_sha": "16597bdbf97c70a07c38b9d4782141db20c4fee7",
+      "origin": "CMIE-M1002.zip"
+    },
+    {
+      "path": "CMIE-M1002/cosine.py",
+      "size": 2770,
+      "sha256": "b913ac76ec180399639c9721a727ae1bce19e9d1c50aa06643bb4ef179ea4dbf",
+      "git_blob_sha": "a6fbca623e0cef78c3dd57cfd9f7392294c5ff97",
+      "origin": "CMIE-M1002.zip"
+    },
+    {
+      "path": "CMIE-M1002/direct.py",
+      "size": 983,
+      "sha256": "76dc9ccbffb950cb50c1a067d67b761294f774df72199e820dbe92a622235ca7",
+      "git_blob_sha": "c3ca10652d182d2af221c150ce0c60fcaefebe72",
+      "origin": "CMIE-M1002.zip"
+    },
+    {
+      "path": "CMIE-M1002/fast_sweep.py",
+      "size": 3765,
+      "sha256": "f17e0f60346323f0fc3c7a378d1a506fb95f254d533f467e29cb98d7dd0eafdd",
+      "git_blob_sha": "b29e3cc200938f64118ea5a7511adbac690d538b",
+      "origin": "CMIE-M1002.zip"
+    },
+    {
+      "path": "CMIE-M1002/tests/test_m1002.py",
+      "size": 1709,
+      "sha256": "d71aaa129265f566b247c1252f9dd06e4cc4d59707c5513ac261681b6a284758",
+      "git_blob_sha": "900456d5cb645c62d9fea5d7ab9ca9891b693400",
+      "origin": "CMIE-M1002.zip"
+    },
+    {
+      "path": "CMIE-M1002/verify.py",
+      "size": 2716,
+      "sha256": "9395cc5485dc07f66e11d4235672c8ede2a365b3dd77ea1ca58beca232671ac5",
+      "git_blob_sha": "1874d003779628ec60176f9f09744b859923ce3f",
+      "origin": "CMIE-M1002.zip"
+    },
+    {
+      "path": "CMIE-M1015/contour.py",
+      "size": 3917,
+      "sha256": "3adf32c92aa21f158aac1dab0582afaad2b12cc9c07554994f626563025def77",
+      "git_blob_sha": "4229258580f9e259fc0b750c5adfbf9731b92a7b",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1015/high_order.py",
+      "size": 3632,
+      "sha256": "5c482818b51f51fd9aad22416c13a8176b77003376bc5b912e1ed1d0206b5dff",
+      "git_blob_sha": "288be59f3548886d013df1c00d80fb3cee10ea91",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1015/pole.py",
+      "size": 1936,
+      "sha256": "3815cad782bf5bc716e369b1f0efc23dc1bb20cd0c4d96cede904c5c2667f68a",
+      "git_blob_sha": "efd9d08365a4a4704693ec9a0bf555c2a37fa1f5",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1015/recordcheck.py",
+      "size": 2064,
+      "sha256": "9f8580b5c2c4307de1ff9cc3d65e129e371c556afade9d51692b8696d975b9ca",
+      "git_blob_sha": "ea3f787d0fc56fb780e020064e4bd24f673b42ad",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1015/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1015/replay.py",
+      "size": 2281,
+      "sha256": "7151b55f4b109e4cf156f63f9d1a8b315b7608cc46fc4a76506ed9ee8c5fa44b",
+      "git_blob_sha": "849c83decdd3d6f29f7d2ee195bf6c0267be9b41",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1015/run_slab.py",
+      "size": 789,
+      "sha256": "c3fe9fe5294b235258f89a506244dda51a5c35e2c56a35d14e4d078b3c5cd043",
+      "git_blob_sha": "484ecbe66191c483243c21b1830d4225e90bd65a",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1015/tests/test_m1015.py",
+      "size": 2420,
+      "sha256": "12fcd1fc406f172758a4c484397fd433e411d19055d1c8fa11cf88f450640a2f",
+      "git_blob_sha": "01aa51cc6b25e91ff001587bf20fc441dc308d4f",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1015/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M1003-M1015.zip"
+    },
+    {
+      "path": "CMIE-M1046/bounds40.py",
+      "size": 2367,
+      "sha256": "3c0928ae39b602b84f937cdc48875b3e803e467382c0c2c90a52b3076a48e602",
+      "git_blob_sha": "1fb849064198a993eae23d872b8b695bf84c0028",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/contour.py",
+      "size": 3939,
+      "sha256": "6451fcbfac48879d226a4519f7541a8a8792e3e39f5d55d4bed70ac1640384ca",
+      "git_blob_sha": "8bd196b4986fc852698b633ac5bc09501406edd4",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/high_order.py",
+      "size": 3942,
+      "sha256": "8dbbde75e6912c3c82c313261d87a2b503f2d7f02babdd7695ce40d1a502aabb",
+      "git_blob_sha": "3c2161f73e3ee8cfedfb0fd46ca7260774acd92e",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/improved_operator.py",
+      "size": 2752,
+      "sha256": "c17db75749f676fdba9cbe93381a51b25f586226592d96bac9681efa5dc2ccd1",
+      "git_blob_sha": "e9cb6030a47dc5779eeb49737822f86c88941bfa",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/refine_new.py",
+      "size": 1537,
+      "sha256": "b836060638608063540e16f2e833697132eaff712ec1d8516a2dc17f9468fca7",
+      "git_blob_sha": "72ee448c5bcdc328a3b0884f8a2386d0753124f3",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/replay.py",
+      "size": 2263,
+      "sha256": "dbf57dcbc4fa1f280f4266e102732a86116f8d5c5ecf59e2e0c206fb605fde5a",
+      "git_blob_sha": "db11c99b992a9d83114424ed95069d6229c4a253",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/residual40.py",
+      "size": 2008,
+      "sha256": "b38c9eac8b77c0a211ed8f1eae9272421a4d1f497612d30a4f69fbcb16d3cc47",
+      "git_blob_sha": "b79972b7cca74adbf642952a00c8e8168f6bf9cb",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/tests/test_m1046.py",
+      "size": 3829,
+      "sha256": "f93e25667866c8f229a183015a4fa1756a4034a6492d7d96299ce7898262c48c",
+      "git_blob_sha": "713157aaf2704a55a0dfc0b6a52af837189c9998",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1046/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M1016-M1046.zip"
+    },
+    {
+      "path": "CMIE-M1100/analytic_bounds.py",
+      "size": 1072,
+      "sha256": "96fa142c72a3e598109027d9603233e9dd6f10b087e3145bee793ad8a17f2809",
+      "git_blob_sha": "f77ecfb1550e4b44ee48efebc7a31ded1dbdc6e3",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/contour.py",
+      "size": 3939,
+      "sha256": "6451fcbfac48879d226a4519f7541a8a8792e3e39f5d55d4bed70ac1640384ca",
+      "git_blob_sha": "8bd196b4986fc852698b633ac5bc09501406edd4",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/cosine48.py",
+      "size": 2851,
+      "sha256": "60507a2c8aac236971d86aea57cd39174b8eafb9dfea6697492dc15f65940fb9",
+      "git_blob_sha": "b7d4bc09185c774e7531c6661000e0f2067ace84",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/high_order.py",
+      "size": 4014,
+      "sha256": "e2d00d473a33a716d45f7c2ef7c1e6223134a6e3c04fea56436c9a99ea3666d1",
+      "git_blob_sha": "934e3465cda768f3513199767f5135a9016111c3",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/improved_operator.py",
+      "size": 2752,
+      "sha256": "c17db75749f676fdba9cbe93381a51b25f586226592d96bac9681efa5dc2ccd1",
+      "git_blob_sha": "e9cb6030a47dc5779eeb49737822f86c88941bfa",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/refine_roots.py",
+      "size": 2473,
+      "sha256": "ca32793c8290895f50205a27a8bd9623dff744099d14fda020d24f4cec5f0b43",
+      "git_blob_sha": "21895af0bc8aaf25a0e1f6d53c70bc909f960f4e",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/replay.py",
+      "size": 2263,
+      "sha256": "dbf57dcbc4fa1f280f4266e102732a86116f8d5c5ecf59e2e0c206fb605fde5a",
+      "git_blob_sha": "db11c99b992a9d83114424ed95069d6229c4a253",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/residual48.py",
+      "size": 2156,
+      "sha256": "025739b94e2d71ab070f943f871281033b555ee82e853379f8387290cd0069c2",
+      "git_blob_sha": "f72af1a763c50b604aa5231b4e4896c242232e78",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/tests/test_m1100.py",
+      "size": 4527,
+      "sha256": "e5d8c46131e223d5887228f153155f13fab5bc9d505cf0277b03d83ba976846f",
+      "git_blob_sha": "8902abda7b0dd604e3edf8bca118bb5631ef78d7",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1100/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M1047-M1100.zip"
+    },
+    {
+      "path": "CMIE-M1200/alternate_check.py",
+      "size": 1511,
+      "sha256": "eba5c74d38b4f06bae9d25f7544a772cd1ce76a39da6bea2092cd53356491133",
+      "git_blob_sha": "7327888e5aeb9318512ae218af85d9f2a53e3e27",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/alternate_contour.py",
+      "size": 3939,
+      "sha256": "b01eb6eb13a5056d0ef27dab75f182590feab6f138f7e2470e61d439d4034292",
+      "git_blob_sha": "4b3d564b5103da99ac63473e1684b8c9fe14bb72",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/analytic_bounds.py",
+      "size": 1000,
+      "sha256": "ed00afc18a57cb8e224b2527573813a214aaf7addc0f97fe286bd9f39fa50aed",
+      "git_blob_sha": "acc3b3505d4e986c1bee37f590e9fcf72ebc673c",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/band64.py",
+      "size": 1991,
+      "sha256": "1636de518188815e1931bc9f580dffece112eb527ec7df8d4608aa9d96151884",
+      "git_blob_sha": "025a461ab7ac9d77d334ea3c2f0845652db273d5",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/contour.py",
+      "size": 3939,
+      "sha256": "c4411215db67ca5be2f2d45fe62f874b201a919939863bd1aba76c3f4f39e7a7",
+      "git_blob_sha": "61b5e3290ed4cf04477cd58a8527f2dcaaf4696b",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/cosine64.py",
+      "size": 2851,
+      "sha256": "1b1cd9bf0e5a98378d76e7fae6ad09a960ebb2efafdd234c9390dae3bdb7005e",
+      "git_blob_sha": "30cc2824d54a9341f355728060f151011271bb93",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/high_order.py",
+      "size": 4014,
+      "sha256": "b30cd7a3afdbd677da5b00698bc8d7e1a6297c7f4e6f94f2971eea3cc5f06673",
+      "git_blob_sha": "b688d27776bf7316a69191226427fbc77bbb986c",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/improved_operator.py",
+      "size": 2752,
+      "sha256": "c17db75749f676fdba9cbe93381a51b25f586226592d96bac9681efa5dc2ccd1",
+      "git_blob_sha": "e9cb6030a47dc5779eeb49737822f86c88941bfa",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/refine_roots.py",
+      "size": 2567,
+      "sha256": "69e727bab58c8872654d9e0a3153e4b4427ea21eb88ff5fe85b03e5852759516",
+      "git_blob_sha": "370ae6cbf2a8dbfcd669b5b730eb6b70fa85c715",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/replay.py",
+      "size": 2263,
+      "sha256": "5000c2501d392823aead5955bdbb2a0a8f4932f23f7753c1bd7d8d33180b4863",
+      "git_blob_sha": "3bdd1526aac3ab84aab63045acecf5af0d208d45",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/residual64.py",
+      "size": 2217,
+      "sha256": "d452792391d9a334a68c7e745cee7f3db239f395cf8dbc26dd5aa935730e3f8c",
+      "git_blob_sha": "592c679b64be0e2bae362fc9cce2be5695f5a3fe",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/tests/test_m1200.py",
+      "size": 5511,
+      "sha256": "1d7072aef6cf07554df607d328a9b01f30acc89a54d2ef967b6461094c7f34a1",
+      "git_blob_sha": "d1ac9db8671004b95c0aae0b5ad591155ea071fe",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1200/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M1101-M1200.zip"
+    },
+    {
+      "path": "CMIE-M1250/advance.py",
+      "size": 3738,
+      "sha256": "0816d517db2325dd8e08cb7684005251c79ef8e1f406f5aa3238e21782d7ee64",
+      "git_blob_sha": "5381474abbf3d07201ba9659803355e14ad37a24",
+      "origin": "CMIE-M1201-M1250.zip"
+    },
+    {
+      "path": "CMIE-M1250/band64.py",
+      "size": 1991,
+      "sha256": "1636de518188815e1931bc9f580dffece112eb527ec7df8d4608aa9d96151884",
+      "git_blob_sha": "025a461ab7ac9d77d334ea3c2f0845652db273d5",
+      "origin": "CMIE-M1201-M1250.zip"
+    },
+    {
+      "path": "CMIE-M1250/contour.py",
+      "size": 3939,
+      "sha256": "af668bd8184ae71d0e15c53b45f9aaaec04386794cc10e7300b2b96ae00a57bb",
+      "git_blob_sha": "78a09b7c20c64e2f8389754e2193d33b417c670e",
+      "origin": "CMIE-M1201-M1250.zip"
+    },
+    {
+      "path": "CMIE-M1250/high_order.py",
+      "size": 4014,
+      "sha256": "c98f92f7c68f0e1f062b0e308c0e5e62a1ca48b330ea2df05a93a55df2c76618",
+      "git_blob_sha": "ad739bbe9506a044eed85f1f13ff7444203ec88d",
+      "origin": "CMIE-M1201-M1250.zip"
+    },
+    {
+      "path": "CMIE-M1250/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M1201-M1250.zip"
+    },
+    {
+      "path": "CMIE-M1250/replay.py",
+      "size": 2263,
+      "sha256": "f0b3c0a069bb084f1d1ab8fcbba382ef6c80080584a31b86d60779c4a1b67ce3",
+      "git_blob_sha": "cbfacfc3c8db45c7c1fec284fa4bc1ba825d8746",
+      "origin": "CMIE-M1201-M1250.zip"
+    },
+    {
+      "path": "CMIE-M1250/tests/test_m1250.py",
+      "size": 2217,
+      "sha256": "d56201e56fd0e9b5e6b12f4d9f2d3f1156a11fff616f21ad06443bee93047dac",
+      "git_blob_sha": "60afab439675c7cc9e8ef25e8ec56732d19bc0b0",
+      "origin": "CMIE-M1201-M1250.zip"
+    },
+    {
+      "path": "CMIE-M1250/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M1201-M1250.zip"
+    },
+    {
+      "path": "CMIE-M1251/advance.py",
+      "size": 3738,
+      "sha256": "0816d517db2325dd8e08cb7684005251c79ef8e1f406f5aa3238e21782d7ee64",
+      "git_blob_sha": "5381474abbf3d07201ba9659803355e14ad37a24",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1251/band64.py",
+      "size": 1991,
+      "sha256": "1636de518188815e1931bc9f580dffece112eb527ec7df8d4608aa9d96151884",
+      "git_blob_sha": "025a461ab7ac9d77d334ea3c2f0845652db273d5",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1251/contour.py",
+      "size": 3939,
+      "sha256": "af668bd8184ae71d0e15c53b45f9aaaec04386794cc10e7300b2b96ae00a57bb",
+      "git_blob_sha": "78a09b7c20c64e2f8389754e2193d33b417c670e",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1251/high_order.py",
+      "size": 4014,
+      "sha256": "c98f92f7c68f0e1f062b0e308c0e5e62a1ca48b330ea2df05a93a55df2c76618",
+      "git_blob_sha": "ad739bbe9506a044eed85f1f13ff7444203ec88d",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1251/next_band.py",
+      "size": 3631,
+      "sha256": "478fd5eb74a9fcd73e88971c79911b956d574599a563ab95fe73a6af979ff82b",
+      "git_blob_sha": "1b2c55ac399950edd9e4f471710bbb172b357c60",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1251/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1251/replay.py",
+      "size": 2263,
+      "sha256": "f0b3c0a069bb084f1d1ab8fcbba382ef6c80080584a31b86d60779c4a1b67ce3",
+      "git_blob_sha": "cbfacfc3c8db45c7c1fec284fa4bc1ba825d8746",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1251/tests/test_m1251.py",
+      "size": 2221,
+      "sha256": "a055b7cb5bbd5f797fa4193a4122acdec535d1d9f94d98a98d3c67e44913279c",
+      "git_blob_sha": "eba6e86ab116db3e34076f38b3bfea90dab74d2c",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1251/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M1251.zip"
+    },
+    {
+      "path": "CMIE-M1400/advance.py",
+      "size": 3738,
+      "sha256": "0816d517db2325dd8e08cb7684005251c79ef8e1f406f5aa3238e21782d7ee64",
+      "git_blob_sha": "5381474abbf3d07201ba9659803355e14ad37a24",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/band1400.py",
+      "size": 4390,
+      "sha256": "1c7b4572d52a7c4a9ed196e2ae85936ff5090ba17b696c22b916fbc9b3272b16",
+      "git_blob_sha": "53b7a11063e1a411523beb7e8869bebf7b84b225",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/band64.py",
+      "size": 1991,
+      "sha256": "1636de518188815e1931bc9f580dffece112eb527ec7df8d4608aa9d96151884",
+      "git_blob_sha": "025a461ab7ac9d77d334ea3c2f0845652db273d5",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/contour.py",
+      "size": 3993,
+      "sha256": "e99aeceecae7f99bbbb58de6eac8675fa1d5c66202bc9023283adcde4e083312",
+      "git_blob_sha": "7a32c443f1ab408a0a80f81f0ef15e48c3eeb29f",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/contour_legacy.py",
+      "size": 3939,
+      "sha256": "af668bd8184ae71d0e15c53b45f9aaaec04386794cc10e7300b2b96ae00a57bb",
+      "git_blob_sha": "78a09b7c20c64e2f8389754e2193d33b417c670e",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/cosine100.py",
+      "size": 2856,
+      "sha256": "4921997de3df4a34bfae347a35d4407a7874cea65e8bba6c6847bc3db2e4c329",
+      "git_blob_sha": "75cde71a852d675171ecc2296d5828b06b4f41bb",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/high_order.py",
+      "size": 4118,
+      "sha256": "eefcb91b44ffca9aba0f0624e856aa0cfc6ba25d6a07e3a16d110e4b1dded589",
+      "git_blob_sha": "b2c1a82a79a60ba483009fac92d497a9920e9297",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/high_order_legacy.py",
+      "size": 4014,
+      "sha256": "c98f92f7c68f0e1f062b0e308c0e5e62a1ca48b330ea2df05a93a55df2c76618",
+      "git_blob_sha": "ad739bbe9506a044eed85f1f13ff7444203ec88d",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/improved_operator.py",
+      "size": 2752,
+      "sha256": "c17db75749f676fdba9cbe93381a51b25f586226592d96bac9681efa5dc2ccd1",
+      "git_blob_sha": "e9cb6030a47dc5779eeb49737822f86c88941bfa",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/next_band.py",
+      "size": 3631,
+      "sha256": "478fd5eb74a9fcd73e88971c79911b956d574599a563ab95fe73a6af979ff82b",
+      "git_blob_sha": "1b2c55ac399950edd9e4f471710bbb172b357c60",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/refine1400.py",
+      "size": 2713,
+      "sha256": "2ba93968377e6fa7ec5d689cab901f320a82f726cd6cc8090dfca059f03f24d4",
+      "git_blob_sha": "ba019ba5b2a00d2d3fd80ccf4eb9f272ce4797dc",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/replay.py",
+      "size": 2264,
+      "sha256": "a38368c1d8e20dfdb12333bc94bb3472397fd34a7b74228be561e1d8863e2b8e",
+      "git_blob_sha": "a8ba9733acc500e65fafa191434e1f00135c7c6b",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/residual100.py",
+      "size": 2337,
+      "sha256": "e9634951d0eeb0e1d2cc921d934e77eba5a7cb934bdfc63d32ed5e5fca5617ff",
+      "git_blob_sha": "77395035ce7ff5e1da46a72cec24414869037f45",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/tests/test_m1400.py",
+      "size": 5035,
+      "sha256": "8f33ff2366922aeab7eafb22dff0e06d9ba9907a846df2fa4863446e14b5a287",
+      "git_blob_sha": "5310f300b80c71090cae02ea6fd46ec372ac99ba",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/wedges.py",
+      "size": 1221,
+      "sha256": "dc834d0e7e29ff0743be9e303da647dc88eae61e9429cf34ec7961b4bcc206d8",
+      "git_blob_sha": "68add6718da86f537ad48198bae411b6bcda7cea",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1400/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M1252-M1400.zip"
+    },
+    {
+      "path": "CMIE-M1501/advance.py",
+      "size": 3738,
+      "sha256": "0816d517db2325dd8e08cb7684005251c79ef8e1f406f5aa3238e21782d7ee64",
+      "git_blob_sha": "5381474abbf3d07201ba9659803355e14ad37a24",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/advance1501.py",
+      "size": 3679,
+      "sha256": "e1a87d1efd3b560e75dec6a23c6ee03c49815115fc24a98ee6e52848d94d7bea",
+      "git_blob_sha": "908cc7641d30dc15fb924813a5e33e02a0d7d372",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/asymptotic1501.py",
+      "size": 2388,
+      "sha256": "d88206e114c2feb39416d3a41d703b5b144e98d1060949331024167d6cff7c28",
+      "git_blob_sha": "8c37a741ca355976fee546eaa74e03344c1bea0d",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/band1400.py",
+      "size": 4390,
+      "sha256": "1c7b4572d52a7c4a9ed196e2ae85936ff5090ba17b696c22b916fbc9b3272b16",
+      "git_blob_sha": "53b7a11063e1a411523beb7e8869bebf7b84b225",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/band64.py",
+      "size": 1991,
+      "sha256": "1636de518188815e1931bc9f580dffece112eb527ec7df8d4608aa9d96151884",
+      "git_blob_sha": "025a461ab7ac9d77d334ea3c2f0845652db273d5",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/contour.py",
+      "size": 4047,
+      "sha256": "e897d6f2ffd95f713361150e3abe0531ccd32d3dc714c841841b4e3f0c36ea5c",
+      "git_blob_sha": "96737bdc4111f451b9f6f2018e431bdc9056036a",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/contour_legacy.py",
+      "size": 3939,
+      "sha256": "af668bd8184ae71d0e15c53b45f9aaaec04386794cc10e7300b2b96ae00a57bb",
+      "git_blob_sha": "78a09b7c20c64e2f8389754e2193d33b417c670e",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/cosine100.py",
+      "size": 2856,
+      "sha256": "4921997de3df4a34bfae347a35d4407a7874cea65e8bba6c6847bc3db2e4c329",
+      "git_blob_sha": "75cde71a852d675171ecc2296d5828b06b4f41bb",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/high_order.py",
+      "size": 4178,
+      "sha256": "61e18d454b6eef1b219bc138e516d190708a174c2f8b41e4872d68d10c6ee464",
+      "git_blob_sha": "0e08eb8b61782c5b382d982fe974df660ef289dc",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/high_order_legacy.py",
+      "size": 4014,
+      "sha256": "c98f92f7c68f0e1f062b0e308c0e5e62a1ca48b330ea2df05a93a55df2c76618",
+      "git_blob_sha": "ad739bbe9506a044eed85f1f13ff7444203ec88d",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/improved_operator.py",
+      "size": 2752,
+      "sha256": "c17db75749f676fdba9cbe93381a51b25f586226592d96bac9681efa5dc2ccd1",
+      "git_blob_sha": "e9cb6030a47dc5779eeb49737822f86c88941bfa",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/next_band.py",
+      "size": 3631,
+      "sha256": "478fd5eb74a9fcd73e88971c79911b956d574599a563ab95fe73a6af979ff82b",
+      "git_blob_sha": "1b2c55ac399950edd9e4f471710bbb172b357c60",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/refine1400.py",
+      "size": 2713,
+      "sha256": "2ba93968377e6fa7ec5d689cab901f320a82f726cd6cc8090dfca059f03f24d4",
+      "git_blob_sha": "ba019ba5b2a00d2d3fd80ccf4eb9f272ce4797dc",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/replay.py",
+      "size": 2264,
+      "sha256": "cf1bc5f68e78fa9066ddefac3eb22b37e5e86a4ee825a5be3788e0d8e756b4e3",
+      "git_blob_sha": "b049a07de4989164701539bcfcca1f38f3ad8dab",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/residual100.py",
+      "size": 2337,
+      "sha256": "e9634951d0eeb0e1d2cc921d934e77eba5a7cb934bdfc63d32ed5e5fca5617ff",
+      "git_blob_sha": "77395035ce7ff5e1da46a72cec24414869037f45",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/tests/test_m1400.py",
+      "size": 5035,
+      "sha256": "8f33ff2366922aeab7eafb22dff0e06d9ba9907a846df2fa4863446e14b5a287",
+      "git_blob_sha": "5310f300b80c71090cae02ea6fd46ec372ac99ba",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/tests/test_m1501.py",
+      "size": 3475,
+      "sha256": "0eff2af113f1ae5dcf3408a86be07a85c2153ebe4e9145ee099a9d627920d09f",
+      "git_blob_sha": "5f2adcc5efa6011b462f1966a1d55fa93baeb732",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/wedges.py",
+      "size": 1221,
+      "sha256": "dc834d0e7e29ff0743be9e303da647dc88eae61e9429cf34ec7961b4bcc206d8",
+      "git_blob_sha": "68add6718da86f537ad48198bae411b6bcda7cea",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1501/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "CMIE-M1401-M1501.zip"
+    },
+    {
+      "path": "CMIE-M1650/advance1650.py",
+      "size": 2293,
+      "sha256": "a8609fcd7b09708817ba2d331e65d748e59b98080da2c144cd3bebb19c30d7cf",
+      "git_blob_sha": "304b347932d6ad5c388ad7804bff0ad132b538a5",
+      "origin": "M0.1650"
+    },
+    {
+      "path": "CMIE-M1650/contour_attempt/contour.py",
+      "size": 4047,
+      "sha256": "e897d6f2ffd95f713361150e3abe0531ccd32d3dc714c841841b4e3f0c36ea5c",
+      "git_blob_sha": "96737bdc4111f451b9f6f2018e431bdc9056036a",
+      "origin": "M0.1650"
+    },
+    {
+      "path": "CMIE-M1650/contour_attempt/high_order.py",
+      "size": 4178,
+      "sha256": "61e18d454b6eef1b219bc138e516d190708a174c2f8b41e4872d68d10c6ee464",
+      "git_blob_sha": "0e08eb8b61782c5b382d982fe974df660ef289dc",
+      "origin": "M0.1650"
+    },
+    {
+      "path": "CMIE-M1650/contour_attempt/refine.py",
+      "size": 2464,
+      "sha256": "77526aff74bd8a92afa58ecc6af5aefd7fdc8bc199f09d624eba893ec8276682",
+      "git_blob_sha": "364fa1f5765c4db7aeb50bd7465bee9998b33ba9",
+      "origin": "M0.1650"
+    },
+    {
+      "path": "CMIE-M1650/contour_attempt/replay.py",
+      "size": 2264,
+      "sha256": "cf1bc5f68e78fa9066ddefac3eb22b37e5e86a4ee825a5be3788e0d8e756b4e3",
+      "git_blob_sha": "b049a07de4989164701539bcfcca1f38f3ad8dab",
+      "origin": "M0.1650"
+    },
+    {
+      "path": "CMIE-M1650/contour_attempt/zero_replay.py",
+      "size": 1914,
+      "sha256": "07eceece594cf5a19b26648fd2725aeba19d4c9ae328b0a6f88556b6a260be86",
+      "git_blob_sha": "fa622e1e92b7b83f697dfbc1e6de4ee16c32036b",
+      "origin": "M0.1650"
+    },
+    {
+      "path": "CMIE-M1650/far_order1650.py",
+      "size": 2600,
+      "sha256": "2182c97b157c6fa4d2c80296dc17ccc205313b0deb31f60d0589776bea231b79",
+      "git_blob_sha": "3849978d9590fd493a9582696657f53a9d98e16f",
+      "origin": "M0.1650"
+    },
+    {
+      "path": "CMIE-M1650/test_advance1650.py",
+      "size": 1419,
+      "sha256": "1ee090604b1d24db96da98a51bbc371fa3f2263cf2c76cfe8964b1d737ed2a45",
+      "git_blob_sha": "1c34e882e3ba6420aead54b4b31951a5c290827a",
+      "origin": "M0.1650"
+    },
+    {
+      "path": "CMIE-M1650/test_far_order1650.py",
+      "size": 2531,
+      "sha256": "ab0b9a8b504cfe39b2155b38dcfa764ccbc7afd371c99b578698b329ffed081d",
+      "git_blob_sha": "51fa88e3a490e04fc7990064cc426ae7e99872d4",
+      "origin": "M0.1650"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "k": 55,
+    "r": 100000000,
+    "T": 104,
+    "A": 1860,
+    "witness_interval": [
+      3720,
+      7440
+    ],
+    "decay_exponent": 245,
+    "prefactor_exponent": 24,
+    "checks": {
+      "phase": true,
+      "monotone_tail": true,
+      "domination": true
+    },
+    "arithmetic_sufficient": true,
+    "assumed_occupancy_threshold": null,
+    "occupancy_if_assumption_valid": false,
+    "classification": "CONDITIONAL_ON_DYADIC_OCCUPANCY"
+  },
+  {
+    "k": 126,
+    "r": 1000000000,
+    "T": 104,
+    "A": 4004,
+    "witness_interval": [
+      8008,
+      16016
+    ],
+    "decay_exponent": 530,
+    "prefactor_exponent": 26,
+    "checks": {
+      "phase": true,
+      "monotone_tail": true,
+      "domination": true
+    },
+    "arithmetic_sufficient": true,
+    "assumed_occupancy_threshold": null,
+    "occupancy_if_assumption_valid": false,
+    "classification": "CONDITIONAL_ON_DYADIC_OCCUPANCY"
+  },
+  {
+    "k": 1319,
+    "r": 1000000000000,
+    "T": 104,
+    "A": 40004,
+    "witness_interval": [
+      80008,
+      160016
+    ],
+    "decay_exponent": 5311,
+    "prefactor_exponent": 33,
+    "checks": {
+      "phase": true,
+      "monotone_tail": true,
+      "domination": true
+    },
+    "arithmetic_sufficient": true,
+    "assumed_occupancy_threshold": null,
+    "occupancy_if_assumption_valid": false,
+    "classification": "CONDITIONAL_ON_DYADIC_OCCUPANCY"
+  },
+  {
+    "k": 13271,
+    "r": 1000000000000000,
+    "T": 104,
+    "A": 400004,
+    "witness_interval": [
+      800008,
+      1600016
+    ],
+    "decay_exponent": 53123,
+    "prefactor_exponent": 39,
+    "checks": {
+      "phase": true,
+      "monotone_tail": true,
+      "domination": true
+    },
+    "arithmetic_sufficient": true,
+    "assumed_occupancy_threshold": null,
+    "occupancy_if_assumption_valid": false,
+    "classification": "CONDITIONAL_ON_DYADIC_OCCUPANCY"
+  },
+  {
+    "k": 132800,
+    "r": 1000000000000000000,
+    "T": 104,
+    "A": 4000004,
+    "witness_interval": [
+      8000008,
+      16000016
+    ],
+    "decay_exponent": 531248,
+    "prefactor_exponent": 46,
+    "checks": {
+      "phase": true,
+      "monotone_tail": true,
+      "domination": true
+    },
+    "arithmetic_sufficient": true,
+    "assumed_occupancy_threshold": null,
+    "occupancy_if_assumption_valid": false,
+    "classification": "CONDITIONAL_ON_DYADIC_OCCUPANCY"
+  },
+  {
+    "k": 13281234,
+    "r": 1000000000000000000000000,
+    "T": 104,
+    "A": 400000004,
+    "witness_interval": [
+      800000008,
+      1600000016
+    ],
+    "decay_exponent": 53124998,
+    "prefactor_exponent": 59,
+    "checks": {
+      "phase": true,
+      "monotone_tail": true,
+      "domination": true
+    },
+    "arithmetic_sufficient": true,
+    "assumed_occupancy_threshold": null,
+    "occupancy_if_assumption_valid": false,
+    "classification": "CONDITIONAL_ON_DYADIC_OCCUPANCY"
+  }
+]
