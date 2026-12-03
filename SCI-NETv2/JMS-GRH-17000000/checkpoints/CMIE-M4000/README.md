@@ -1,0 +1,5 @@
+# CMIE-01 / M0.4000 (3202–4000)
+Producer-side conditional research. Originator: James Marcelle Shackelford / TrillionGDP.
+Run python -m unittest -v energy (5 tests).
+Define E_N=sum_{j>=0} 2^(-j-1)|P_N(z_j)|^2 and B=sup_{j,l}|1-x_l+x_l z_j|>=1. With S=sum_l |x_l|, E_N<=S^2 B^(2N); the omitted j>=J contribution is at most S^2 B^(2N) 2^(-J). If B>1, the fixed-probe genuine-pole argument yields limsup E_N^(1/(2N))>=B, by taking probes with maximal modulus arbitrarily close to B. Thus equality holds. If all nodes are real in [0,1], E_N<=h_0^2, hence the power series G(w)=sum E_N w^N has radius at least one. Conversely a nonreal node forces B>1 by M3201, hence radius B^(-2)<1. Under the spectral premises, GRH is equivalent to G being holomorphic in the unit disk. Nonnegative coefficients prevent cancellation between probes. The implementation evaluates exact finite synthetic spectra, not the actual infinite Hecke spectrum.
+Height 104, 112 positive zeros and order 110889 inherited. Universal bound, fresh contour, Lean replay and independent qualification OPEN. Gates 0/8; certified artifacts 0/17000000. Milestone ranges are research dispositions.
