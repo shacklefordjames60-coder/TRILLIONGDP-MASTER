@@ -1,0 +1,999 @@
+{
+  "degrees": 160,
+  "energy_interval_sha256": "21cf030e8a63c5115bf2196271bc1586b23cfd61943ce51cc7e1ccb1ae9b7e84",
+  "scale_bits": 8192,
+  "positive_energy": 160,
+  "decreasing": 159,
+  "all_differences_positive": 12880,
+  "all_differences_negative": 0,
+  "inconclusive": 0,
+  "by_order": [
+    {
+      "order": 0,
+      "positive": 160,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 1,
+      "positive": 159,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 2,
+      "positive": 158,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 3,
+      "positive": 157,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 4,
+      "positive": 156,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 5,
+      "positive": 155,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 6,
+      "positive": 154,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 7,
+      "positive": 153,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 8,
+      "positive": 152,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 9,
+      "positive": 151,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 10,
+      "positive": 150,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 11,
+      "positive": 149,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 12,
+      "positive": 148,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 13,
+      "positive": 147,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 14,
+      "positive": 146,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 15,
+      "positive": 145,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 16,
+      "positive": 144,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 17,
+      "positive": 143,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 18,
+      "positive": 142,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 19,
+      "positive": 141,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 20,
+      "positive": 140,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 21,
+      "positive": 139,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 22,
+      "positive": 138,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 23,
+      "positive": 137,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 24,
+      "positive": 136,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 25,
+      "positive": 135,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 26,
+      "positive": 134,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 27,
+      "positive": 133,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 28,
+      "positive": 132,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 29,
+      "positive": 131,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 30,
+      "positive": 130,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 31,
+      "positive": 129,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 32,
+      "positive": 128,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 33,
+      "positive": 127,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 34,
+      "positive": 126,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 35,
+      "positive": 125,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 36,
+      "positive": 124,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 37,
+      "positive": 123,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 38,
+      "positive": 122,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 39,
+      "positive": 121,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 40,
+      "positive": 120,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 41,
+      "positive": 119,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 42,
+      "positive": 118,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 43,
+      "positive": 117,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 44,
+      "positive": 116,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 45,
+      "positive": 115,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 46,
+      "positive": 114,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 47,
+      "positive": 113,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 48,
+      "positive": 112,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 49,
+      "positive": 111,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 50,
+      "positive": 110,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 51,
+      "positive": 109,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 52,
+      "positive": 108,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 53,
+      "positive": 107,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 54,
+      "positive": 106,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 55,
+      "positive": 105,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 56,
+      "positive": 104,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 57,
+      "positive": 103,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 58,
+      "positive": 102,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 59,
+      "positive": 101,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 60,
+      "positive": 100,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 61,
+      "positive": 99,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 62,
+      "positive": 98,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 63,
+      "positive": 97,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 64,
+      "positive": 96,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 65,
+      "positive": 95,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 66,
+      "positive": 94,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 67,
+      "positive": 93,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 68,
+      "positive": 92,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 69,
+      "positive": 91,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 70,
+      "positive": 90,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 71,
+      "positive": 89,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 72,
+      "positive": 88,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 73,
+      "positive": 87,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 74,
+      "positive": 86,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 75,
+      "positive": 85,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 76,
+      "positive": 84,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 77,
+      "positive": 83,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 78,
+      "positive": 82,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 79,
+      "positive": 81,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 80,
+      "positive": 80,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 81,
+      "positive": 79,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 82,
+      "positive": 78,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 83,
+      "positive": 77,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 84,
+      "positive": 76,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 85,
+      "positive": 75,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 86,
+      "positive": 74,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 87,
+      "positive": 73,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 88,
+      "positive": 72,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 89,
+      "positive": 71,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 90,
+      "positive": 70,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 91,
+      "positive": 69,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 92,
+      "positive": 68,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 93,
+      "positive": 67,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 94,
+      "positive": 66,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 95,
+      "positive": 65,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 96,
+      "positive": 64,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 97,
+      "positive": 63,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 98,
+      "positive": 62,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 99,
+      "positive": 61,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 100,
+      "positive": 60,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 101,
+      "positive": 59,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 102,
+      "positive": 58,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 103,
+      "positive": 57,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 104,
+      "positive": 56,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 105,
+      "positive": 55,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 106,
+      "positive": 54,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 107,
+      "positive": 53,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 108,
+      "positive": 52,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 109,
+      "positive": 51,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 110,
+      "positive": 50,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 111,
+      "positive": 49,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 112,
+      "positive": 48,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 113,
+      "positive": 47,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 114,
+      "positive": 46,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 115,
+      "positive": 45,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 116,
+      "positive": 44,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 117,
+      "positive": 43,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 118,
+      "positive": 42,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 119,
+      "positive": 41,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 120,
+      "positive": 40,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 121,
+      "positive": 39,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 122,
+      "positive": 38,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 123,
+      "positive": 37,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 124,
+      "positive": 36,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 125,
+      "positive": 35,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 126,
+      "positive": 34,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 127,
+      "positive": 33,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 128,
+      "positive": 32,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 129,
+      "positive": 31,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 130,
+      "positive": 30,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 131,
+      "positive": 29,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 132,
+      "positive": 28,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 133,
+      "positive": 27,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 134,
+      "positive": 26,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 135,
+      "positive": 25,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 136,
+      "positive": 24,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 137,
+      "positive": 23,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 138,
+      "positive": 22,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 139,
+      "positive": 21,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 140,
+      "positive": 20,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 141,
+      "positive": 19,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 142,
+      "positive": 18,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 143,
+      "positive": 17,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 144,
+      "positive": 16,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 145,
+      "positive": 15,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 146,
+      "positive": 14,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 147,
+      "positive": 13,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 148,
+      "positive": 12,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 149,
+      "positive": 11,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 150,
+      "positive": 10,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 151,
+      "positive": 9,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 152,
+      "positive": 8,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 153,
+      "positive": 7,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 154,
+      "positive": 6,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 155,
+      "positive": 5,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 156,
+      "positive": 4,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 157,
+      "positive": 3,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 158,
+      "positive": 2,
+      "negative": 0,
+      "inconclusive": 0
+    },
+    {
+      "order": 159,
+      "positive": 1,
+      "negative": 0,
+      "inconclusive": 0
+    }
+  ],
+  "energy_samples": [
+    {
+      "n": 0,
+      "lower": 7.4234286610289555,
+      "upper": 7.4234286610289555
+    },
+    {
+      "n": 40,
+      "lower": 0.6990756078202116,
+      "upper": 0.6990756078202116
+    },
+    {
+      "n": 80,
+      "lower": 0.44125189457533787,
+      "upper": 0.44125189457533787
+    },
+    {
+      "n": 120,
+      "lower": 0.3347375610547174,
+      "upper": 0.3347375610547174
+    },
+    {
+      "n": 159,
+      "lower": 0.27564201393872045,
+      "upper": 0.27564201393872045
+    }
+  ]
+}

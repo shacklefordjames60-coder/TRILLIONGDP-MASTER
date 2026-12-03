@@ -1,0 +1,10 @@
+test_complete_monotonicity (test_quadratic.Tests.test_complete_monotonicity) ... ok
+test_difference_bounds (test_quadratic.Tests.test_difference_bounds) ... ok
+test_one_node (test_quadratic.Tests.test_one_node) ... ok
+test_reversed (test_quadratic.Tests.test_reversed) ... ok
+test_square_crossing (test_quadratic.Tests.test_square_crossing) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
