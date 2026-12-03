@@ -23,14 +23,20 @@ def is_hash(x):
 
 def validate(x, depth=0):
     require(depth <= 40, 'JSON nesting limit')
-    if x is None or type(x) in (bool,str): return
+    if x is None or type(x) is bool: return
+    if type(x) is str:
+        require(not any(0xD800 <= ord(c) <= 0xDFFF for c in x),
+                'non-scalar Unicode code point')
+        return
     if type(x) is int:
         require(-(2**63)<=x<2**63, 'integer outside signed 64-bit range'); return
     if type(x) is list:
         for y in x: validate(y,depth+1)
     elif type(x) is dict:
         for k,y in x.items():
-            require(type(k) is str,'non-string key'); validate(y,depth+1)
+            require(type(k) is str,'non-string key')
+            validate(k,depth)
+            validate(y,depth+1)
     else: raise RegistryError('unsupported persisted type')
 
 def canonical_bytes(x):

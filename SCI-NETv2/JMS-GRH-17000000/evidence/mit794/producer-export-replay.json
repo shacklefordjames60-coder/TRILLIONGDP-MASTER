@@ -1,0 +1,41 @@
+{
+  "certified_project_artifacts": 0,
+  "challenge_declarations_accepted": 52173,
+  "classification": "PRODUCER_OBSERVATION_NOT_CERTIFICATION",
+  "comparator_exit": 0,
+  "comparator_output_sha256": "86dd7d6b8c1ed441e30d2802a607c4efd468879a375623bc8c5fcdd68e6050cb",
+  "independent_jms_grh_decision": null,
+  "linked_external_proof": {
+    "axiom_inventory": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checker_commit": "3f22699b8fd370f97fa9a784f7df7c5decf8e100",
+    "export_sha256": [
+      "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694",
+      "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b"
+    ],
+    "local_clean_source_build": false,
+    "pinned_binary_sha256": "43545e912d757bf6c081817980561bacddf89ad3f0c9a03c3c640aa6d6a4b82a",
+    "proven_formal_targets": [
+      "riemannHypothesis",
+      "riemannZeta_eq_zero_re",
+      "LFunction_ne_zero_of_half_lt_re",
+      "LFunction_eq_zero_re",
+      "LFunction_eq_zero_re_of_isPrimitive"
+    ],
+    "upstream_commit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  "local_build_of_794_modules": false,
+  "negative_controls": {
+    "axiom_only": "DECLINED",
+    "invalid_term": "REJECTED",
+    "wrong_export_digest": "REJECTED_BEFORE_EXECUTION",
+    "wrong_statement": "REJECTED"
+  },
+  "performed_utc": "2026-12-03",
+  "project_authorization": "NOT_GRANTED",
+  "schema": "jms-grh-local-export-replay-summary-v1",
+  "solution_declarations_accepted": 204583
+}

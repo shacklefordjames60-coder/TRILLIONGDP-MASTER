@@ -1,0 +1,23 @@
+{
+  "certified_project_artifacts": 0,
+  "classification": "EXTERNAL_MIT_REPLAY_RECORDS_MATCHED",
+  "edition": "compact",
+  "input_sha256": {
+    "compact-modules.txt": "e05c99fe2fab65f0530c11478344dbd071e7d7ce7ef5558c3a70612a192d200b",
+    "compact-replay-leanchecker.results.txt": "afda4b95fb0c64a06d3b4935398836470a7840009fc4a154f00db29ae78838c5",
+    "compact-replay-timeline.txt": "f6b6d641bdb8afdf7c385a0b22cb11a0419e8a1734f67fea24ddd896edf9b66f"
+  },
+  "lean": "4.35.0",
+  "local_module_build_or_replay": false,
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "normalized_module_set_sha256": "f43a1c684bb94852809c8c3d315b8d388d283ec161ab699b50604d39600539ca",
+  "per_module_lean4lean_attempt": "NOT_A_PASS_IN_THIS_TIMELINE",
+  "project_authorization": "NOT_GRANTED",
+  "project_certification": "NOT_CERTIFIED",
+  "replay_tool": "leanchecker",
+  "reported_modules_accepted": 794,
+  "reported_modules_failed": 0,
+  "schema": "jms-grh-external-replay-reference-v1",
+  "source_url": "https://math.mit.edu/~drew/shortgrh/",
+  "upstream_commit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

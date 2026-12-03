@@ -24,3 +24,7 @@ The eligibility reference accepts caller-supplied values and is not a security o
 ## Open work
 
 Recover M0.162, historical tests and manifests; verify dependency provenance; independently reproduce formal statements and builds; establish external evaluator and authorization. No production workload or gate opening is authorized.
+
+## External Lean baseline
+
+[MIT 794-module compact checkpoint](spec/MIT794_CHECKPOINT.md), with a pinned metadata validator and separate local export replay summary.
