@@ -1,0 +1,13 @@
+{
+  "checkpoint": "M0.110001",
+  "parent": "M0.110000",
+  "moment_count_per_grid": 32772,
+  "overlaps": 32772,
+  "quartic_pass_per_grid": 32768,
+  "new_quartic": 27169,
+  "distinct_finite": 83397,
+  "tail_threshold": 32768,
+  "tail_constant_checks": 10,
+  "tests_pass": 9,
+  "independent_certification": false
+}
