@@ -1,0 +1,16 @@
+test_accumulator_exact (test_bridge.Tests.test_accumulator_exact) ... ok
+test_bad_moment (test_bridge.Tests.test_bad_moment) ... ok
+test_bad_witness (test_bridge.Tests.test_bad_witness) ... ok
+test_bridge_boundary (test_bridge.Tests.test_bridge_boundary) ... ok
+test_constant_checks (test_bridge.Tests.test_constant_checks) ... ok
+test_cubic_alternate (test_bridge.Tests.test_cubic_alternate) ... ok
+test_cubic_primary (test_bridge.Tests.test_cubic_primary) ... ok
+test_overlap (test_bridge.Tests.test_overlap) ... ok
+test_quartic_alternate (test_bridge.Tests.test_quartic_alternate) ... ok
+test_quartic_primary (test_bridge.Tests.test_quartic_primary) ... ok
+test_scope (test_bridge.Tests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 9.943s
+
+OK
