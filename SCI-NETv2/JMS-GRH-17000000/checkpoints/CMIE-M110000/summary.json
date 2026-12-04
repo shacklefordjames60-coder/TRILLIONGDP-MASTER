@@ -1,0 +1,21 @@
+{
+  "checkpoint": "M0.110000",
+  "parent": "M0.10000",
+  "cases_per_grid": 44756,
+  "passes_per_grid": {
+    "256": 44756,
+    "320": 44756
+  },
+  "new_distinct": 43656,
+  "cumulative_direct_finite": 56228,
+  "quartic_tail_threshold": 65536,
+  "quartic_gap": [
+    5599,
+    65535
+  ],
+  "quartic_gap_count": 59937,
+  "tail_checks_pass": 22,
+  "new_tests": 9,
+  "parent_tests": 11,
+  "independent_certification": false
+}
