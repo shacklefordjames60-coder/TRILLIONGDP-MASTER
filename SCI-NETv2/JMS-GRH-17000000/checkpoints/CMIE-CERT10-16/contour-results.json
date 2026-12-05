@@ -1,0 +1,705 @@
+[
+  {
+    "T": 6,
+    "imaginary_bound": "1/2",
+    "polynomial_degree": 192,
+    "uniform_error_bound_approx": 1.4031880869553091e-89,
+    "segments": 10,
+    "winding": 1,
+    "real_sign_brackets": [
+      [
+        "5",
+        "21/4"
+      ]
+    ],
+    "regional_completeness_conditional": true,
+    "edge_certificates": [
+      {
+        "edge": 0,
+        "segments": [
+          {
+            "dyadic_path": "0",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "10",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "110",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "111",
+            "axis": "real",
+            "sign": -1
+          }
+        ],
+        "minimum_margin_approx": 0.00038463692506660377
+      },
+      {
+        "edge": 1,
+        "segments": [
+          {
+            "dyadic_path": "",
+            "axis": "real",
+            "sign": -1
+          }
+        ],
+        "minimum_margin_approx": 0.00035950219960110543
+      },
+      {
+        "edge": 2,
+        "segments": [
+          {
+            "dyadic_path": "000",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "001",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "01",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "1",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 0.00038463692506660377
+      },
+      {
+        "edge": 3,
+        "segments": [
+          {
+            "dyadic_path": "",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 0.2694387716868176
+      }
+    ],
+    "real_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  {
+    "T": 8,
+    "imaginary_bound": "1/2",
+    "polynomial_degree": 192,
+    "uniform_error_bound_approx": 9.740358064000678e-72,
+    "segments": 12,
+    "winding": 2,
+    "real_sign_brackets": [
+      [
+        "5",
+        "21/4"
+      ],
+      [
+        "7",
+        "29/4"
+      ]
+    ],
+    "regional_completeness_conditional": true,
+    "edge_certificates": [
+      {
+        "edge": 0,
+        "segments": [
+          {
+            "dyadic_path": "0",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "100",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "101",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "110",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "111",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 1.358851830641006e-05
+      },
+      {
+        "edge": 1,
+        "segments": [
+          {
+            "dyadic_path": "",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 1.3034511807971568e-05
+      },
+      {
+        "edge": 2,
+        "segments": [
+          {
+            "dyadic_path": "000",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "001",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "010",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "011",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "1",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 1.358851830641006e-05
+      },
+      {
+        "edge": 3,
+        "segments": [
+          {
+            "dyadic_path": "",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 0.2694387716868176
+      }
+    ],
+    "real_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "T": 10,
+    "imaginary_bound": "1/2",
+    "polynomial_degree": 192,
+    "uniform_error_bound_approx": 8.614251614555968e-55,
+    "segments": 21,
+    "winding": 3,
+    "real_sign_brackets": [
+      [
+        "5",
+        "21/4"
+      ],
+      [
+        "7",
+        "29/4"
+      ],
+      [
+        "35/4",
+        "9"
+      ]
+    ],
+    "regional_completeness_conditional": true,
+    "edge_certificates": [
+      {
+        "edge": 0,
+        "segments": [
+          {
+            "dyadic_path": "00",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "01",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "100",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "1010",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "1011",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "110",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "1110",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "1111",
+            "axis": "imag",
+            "sign": -1
+          }
+        ],
+        "minimum_margin_approx": 3.2031224120336924e-07
+      },
+      {
+        "edge": 1,
+        "segments": [
+          {
+            "dyadic_path": "00",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "01",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "10",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "11",
+            "axis": "imag",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 1.7955954262911647e-07
+      },
+      {
+        "edge": 2,
+        "segments": [
+          {
+            "dyadic_path": "0000",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "0001",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "001",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "0100",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "0101",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "011",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "10",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "11",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 3.2031224120336924e-07
+      },
+      {
+        "edge": 3,
+        "segments": [
+          {
+            "dyadic_path": "",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 0.2694387716868176
+      }
+    ],
+    "real_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  {
+    "T": 12,
+    "imaginary_bound": "1/2",
+    "polynomial_degree": 192,
+    "uniform_error_bound_approx": 1.1311303974836084e-40,
+    "segments": 28,
+    "winding": 5,
+    "real_sign_brackets": [
+      [
+        "5",
+        "21/4"
+      ],
+      [
+        "7",
+        "29/4"
+      ],
+      [
+        "35/4",
+        "9"
+      ],
+      [
+        "41/4",
+        "21/2"
+      ],
+      [
+        "45/4",
+        "23/2"
+      ]
+    ],
+    "regional_completeness_conditional": true,
+    "edge_certificates": [
+      {
+        "edge": 0,
+        "segments": [
+          {
+            "dyadic_path": "00",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "010",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "0110",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "0111",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "1000",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "10010",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "10011",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "101",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "1100",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "1101",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "11100",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "11101",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "1111",
+            "axis": "real",
+            "sign": -1
+          }
+        ],
+        "minimum_margin_approx": 1.7931244058018902e-09
+      },
+      {
+        "edge": 1,
+        "segments": [
+          {
+            "dyadic_path": "",
+            "axis": "real",
+            "sign": -1
+          }
+        ],
+        "minimum_margin_approx": 2.9984367258522847e-08
+      },
+      {
+        "edge": 2,
+        "segments": [
+          {
+            "dyadic_path": "0000",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "00010",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "00011",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "0010",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "0011",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "010",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "01100",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "01101",
+            "axis": "imag",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "0111",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "1000",
+            "axis": "real",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "1001",
+            "axis": "imag",
+            "sign": -1
+          },
+          {
+            "dyadic_path": "101",
+            "axis": "real",
+            "sign": 1
+          },
+          {
+            "dyadic_path": "11",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 1.7931244058018902e-09
+      },
+      {
+        "edge": 3,
+        "segments": [
+          {
+            "dyadic_path": "",
+            "axis": "real",
+            "sign": 1
+          }
+        ],
+        "minimum_margin_approx": 0.2694387716868176
+      }
+    ],
+    "real_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ]
+  }
+]

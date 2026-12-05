@@ -1,0 +1,440 @@
+{
+  "schema_version": "1.6.0",
+  "project": "JMS-GRH-17000000",
+  "checkpoint": "CERT09",
+  "register_date": "2026-12-05",
+  "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
+  "source_commit": "752c85112a74223db558922c9414b0ef490aa880",
+  "totals": {
+    "attempted_distinct": 17199761,
+    "passing_distinct": 17199761,
+    "inconclusive_distinct": 0,
+    "duplicate_identities": 0,
+    "previous_passing": 17199761,
+    "new_passing": 0,
+    "milestone_target": 17000000,
+    "milestone_delta": 199761,
+    "project_artifact_target": 17000000,
+    "remaining_by_count": 0,
+    "project_count_percent": 101.17506470588235,
+    "attempt_acceptance_percent": 100.0,
+    "reclassified_previous_inconclusive": 0,
+    "new_distinct_attempts": 0
+  },
+  "moment_coverage": {
+    "min_index": 0,
+    "max_index": 1137922,
+    "continuous": true,
+    "cross_grid_overlaps": 1138356,
+    "boundary_comparisons": 1732,
+    "refinement_comparisons_cert02": 321847,
+    "gap_bridge_comparisons_cert06": 72405,
+    "note": "Historical forward-window totals retained; extra refinement comparisons reported separately."
+  },
+  "batches": [
+    {
+      "batch": "CMIE-M1000000",
+      "moment_start": 0,
+      "moment_end": 65542,
+      "passing": 1114061,
+      "inconclusive": 0,
+      "cumulative_passing": 1114061,
+      "cross_grid_overlaps": 65543,
+      "boundary_comparisons": 0,
+      "original_passing": 1015518,
+      "original_inconclusive": 98543,
+      "reclassified_by": "CERT-02"
+    },
+    {
+      "batch": "CMIE-M1125000",
+      "moment_start": 65530,
+      "moment_end": 80000,
+      "passing": 115664,
+      "inconclusive": 0,
+      "cumulative_passing": 1229725,
+      "cross_grid_overlaps": 14471,
+      "boundary_comparisons": 52
+    },
+    {
+      "batch": "CMIE-M2000000",
+      "moment_start": 79980,
+      "moment_end": 140000,
+      "passing": 900000,
+      "inconclusive": 0,
+      "cumulative_passing": 2129725,
+      "cross_grid_overlaps": 60021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M3000000",
+      "moment_start": 139980,
+      "moment_end": 205000,
+      "passing": 975000,
+      "inconclusive": 0,
+      "cumulative_passing": 3104725,
+      "cross_grid_overlaps": 65021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M4100000",
+      "moment_start": 204980,
+      "moment_end": 278000,
+      "passing": 1095000,
+      "inconclusive": 0,
+      "cumulative_passing": 4199725,
+      "cross_grid_overlaps": 73021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M4250000",
+      "moment_start": 277980,
+      "moment_end": 287922,
+      "passing": 148830,
+      "inconclusive": 0,
+      "cumulative_passing": 4348555,
+      "cross_grid_overlaps": 9943,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "initial",
+      "moment_start": 287902,
+      "moment_end": 307922,
+      "passing": 300000,
+      "inconclusive": 0,
+      "cumulative_passing": 4648555,
+      "cross_grid_overlaps": 20021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "batch01",
+      "moment_start": 307902,
+      "moment_end": 356255,
+      "passing": 724995,
+      "inconclusive": 0,
+      "cumulative_passing": 5373550,
+      "cross_grid_overlaps": 48354,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "batch02",
+      "moment_start": 356235,
+      "moment_end": 404588,
+      "passing": 724995,
+      "inconclusive": 0,
+      "cumulative_passing": 6098545,
+      "cross_grid_overlaps": 48354,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch01",
+      "moment_start": 404568,
+      "moment_end": 449032,
+      "passing": 666660,
+      "inconclusive": 0,
+      "cumulative_passing": 6765205,
+      "cross_grid_overlaps": 44465,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch02-fine",
+      "moment_start": 449012,
+      "moment_end": 493477,
+      "passing": 666675,
+      "inconclusive": 0,
+      "cumulative_passing": 7431880,
+      "cross_grid_overlaps": 44466,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch03-fine",
+      "moment_start": 493457,
+      "moment_end": 537922,
+      "passing": 666675,
+      "inconclusive": 0,
+      "cumulative_passing": 8098555,
+      "cross_grid_overlaps": 44466,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M12000000/batch01",
+      "moment_start": 537902,
+      "moment_end": 604589,
+      "passing": 1000005,
+      "inconclusive": 0,
+      "cumulative_passing": 9098560,
+      "cross_grid_overlaps": 66688,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M12000000/batch02",
+      "moment_start": 604569,
+      "moment_end": 671256,
+      "passing": 1000005,
+      "inconclusive": 0,
+      "cumulative_passing": 10098565,
+      "cross_grid_overlaps": 66688,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M12000000/batch03",
+      "moment_start": 671236,
+      "moment_end": 737923,
+      "passing": 1000005,
+      "inconclusive": 0,
+      "cumulative_passing": 11098570,
+      "cross_grid_overlaps": 66688,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M12000000/batch04",
+      "moment_start": 737903,
+      "moment_end": 804589,
+      "passing": 999990,
+      "inconclusive": 0,
+      "cumulative_passing": 12098560,
+      "cross_grid_overlaps": 66687,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M15000000/batch01",
+      "moment_start": 804569,
+      "moment_end": 824589,
+      "passing": 300000,
+      "inconclusive": 0,
+      "cumulative_passing": 12398560,
+      "cross_grid_overlaps": 20021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M15000000/batch02",
+      "moment_start": 824569,
+      "moment_end": 884589,
+      "passing": 900000,
+      "inconclusive": 0,
+      "cumulative_passing": 13298560,
+      "cross_grid_overlaps": 60021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M15000000/batch03",
+      "moment_start": 884569,
+      "moment_end": 944589,
+      "passing": 900000,
+      "inconclusive": 0,
+      "cumulative_passing": 14198560,
+      "cross_grid_overlaps": 60021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M15000000/batch04",
+      "moment_start": 944569,
+      "moment_end": 1004588,
+      "passing": 899985,
+      "inconclusive": 0,
+      "cumulative_passing": 15098545,
+      "cross_grid_overlaps": 60020,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M17000000/batch01",
+      "moment_start": 1004568,
+      "moment_end": 1071255,
+      "passing": 1000005,
+      "inconclusive": 0,
+      "cumulative_passing": 16098550,
+      "cross_grid_overlaps": 66688,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M17000000/batch02",
+      "moment_start": 1071235,
+      "moment_end": 1137922,
+      "passing": 1000005,
+      "inconclusive": 0,
+      "cumulative_passing": 17098555,
+      "cross_grid_overlaps": 66688,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CERT-06/gap-fill-d10-16",
+      "moment_start": 65522,
+      "moment_end": 80000,
+      "passing": 101206,
+      "inconclusive": 0,
+      "cumulative_passing": 17199761,
+      "cross_grid_overlaps": 14479,
+      "boundary_comparisons": 42,
+      "scope": "d=10..16, n=65543-d..80000-d; fills historical unattempted gap; not a new forward moment window"
+    }
+  ],
+  "per_degree": {
+    "2": {
+      "passed": 1137921,
+      "inconclusive": 0
+    },
+    "3": {
+      "passed": 1137920,
+      "inconclusive": 0
+    },
+    "4": {
+      "passed": 1137919,
+      "inconclusive": 0
+    },
+    "5": {
+      "passed": 1137918,
+      "inconclusive": 0
+    },
+    "6": {
+      "passed": 1137917,
+      "inconclusive": 0
+    },
+    "7": {
+      "passed": 1137916,
+      "inconclusive": 0
+    },
+    "8": {
+      "passed": 1137915,
+      "inconclusive": 0
+    },
+    "9": {
+      "passed": 1137914,
+      "inconclusive": 0
+    },
+    "10": {
+      "passed": 1137913,
+      "inconclusive": 0
+    },
+    "11": {
+      "passed": 1137912,
+      "inconclusive": 0
+    },
+    "12": {
+      "passed": 1137911,
+      "inconclusive": 0
+    },
+    "13": {
+      "passed": 1137910,
+      "inconclusive": 0
+    },
+    "14": {
+      "passed": 1137909,
+      "inconclusive": 0
+    },
+    "15": {
+      "passed": 1137908,
+      "inconclusive": 0
+    },
+    "16": {
+      "passed": 1137907,
+      "inconclusive": 0
+    },
+    "17": {
+      "passed": 65526,
+      "inconclusive": 0
+    },
+    "18": {
+      "passed": 65525,
+      "inconclusive": 0
+    }
+  },
+  "unattempted_scope": {
+    "degrees_2_through_16": "n > 1137922-d",
+    "degrees_17_through_18": "n > 65542-d",
+    "degrees_above_18": "all shifts outside direct aggregate"
+  },
+  "validation": {
+    "historical_manifest_checks_recorded": 585,
+    "checkpoint_manifest_checks_reverified": 317,
+    "recovered_batch_fraction_sample_evaluations_recorded": 2160,
+    "recovered_batch_full_replay_recorded": true,
+    "fresh_full_replay_this_update": false,
+    "fresh_integration_this_update": true,
+    "register_reconciliation_passed": true,
+    "parent_checkpoint_manifest_checks_reverified": 160,
+    "new_fraction_sample_evaluations": 0,
+    "new_regression_tests_passed": 8,
+    "fresh_full_historical_replay": false,
+    "final_historical_record_recount": true,
+    "historical_archive_manifest_entries_verified": 2132,
+    "final_duplicate_identities": 0,
+    "full_alternative_sign_replay_passed": 17199761,
+    "alternative_grid_evaluations": 34399522,
+    "alternative_replay_errors": 0,
+    "archive_count_verified": 30,
+    "archive_manifest_entries_verified": 2622,
+    "required_archive_manifest_entries_verified": 2372,
+    "recovered_inconclusive": 98543,
+    "adversarial_tests_passed": 11,
+    "decimal_sample_moments": 6,
+    "decimal_archived_enclosures_contained": 12,
+    "degree13_tail_exact_replay": "PASS_CONDITIONAL_ON_INHERITED_PREMISES",
+    "lean_kernel_build": "NOT_RUN_EXECUTABLE_ABSENT",
+    "external_independent_replay": false,
+    "cert09_narrow_decimal_sample_moments": 4,
+    "cert09_narrow_decimal_overlaps": 8
+  },
+  "certification": {
+    "independent_gates_approved": 0,
+    "independent_gates_total": 8,
+    "independently_certified_artifacts": 0,
+    "universal_hyperbolicity": "UNPROVED",
+    "hecke_23_grh": "UNPROVED",
+    "classical_rh": "UNPROVED",
+    "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
+    "external_peer_review": "NOT_OBTAINED",
+    "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED"
+  },
+  "evidence": {
+    "archive": "CMIE-CERT01-08.zip",
+    "archive_sha256": "59b2ef90e4ba5a5da2776b56ac42d5d0e27568e23e28d90258ab5925f79db55a",
+    "historical_consolidation": "CMIE-historical-evidence-consolidated.zip",
+    "numerical_archive_remote_status": "NOT_UPLOADED",
+    "historical_consolidation_sha256": "460cd072fd24535e9245d19adb30452ff0fd1c4501e38337e9820f8420b3cd6e",
+    "manifest_sha256": "6ae2936021744bbd28205865b2da7c3b51e1b4d984a12fc2ccabe03d9e6f1529",
+    "archive_index_sha256": "590b1e83579c29477d75910a698dfc21a4845ba5bde067e6e654de12e8178f17",
+    "full_alternative_replay_sha256": "e231f17b91190499c8ac46bab1bda5b30f4bf999dd3c656f3d0c6eaf71338e33",
+    "recovery_results_sha256": "9f14ffb3991304fc08bd4d86dec1d71b2aa3d49c5abe8eb9868d52a48e8d3148",
+    "gate_assessment_sha256": "af78a14cc109c829dc5acac175ababaf83c2203c65454f53980ee45dbb5b9983",
+    "cert09_archive": {
+      "file": "CMIE-CERT09.zip",
+      "sha256": "ce8e35ece867c2f3cc7162ce5ab930b670dc22ce0a59d3b51c164aa1ee35cefe",
+      "manifest_sha256": "f5001b6550dc85535b4ea2d27ea37a63c1404322e5bd277fa9ccc8caad37bce4",
+      "manifest_entries": 15,
+      "archive_entries": 16
+    }
+  },
+  "limitations": [
+    "All signs are conditional on arithmetic moment enclosures; the original and alternative sign verifiers share GMP and moment inputs.",
+    "CERT01-08 Decimal check was broad; CERT09 adds four narrow separate-backend sample enclosures. No full independently qualified arithmetic reproduction.",
+    "All historical inconclusive identities were reclassified by verified witnesses; 101206 new bridge identities are disjoint. Unattempted degrees and shifts remain.",
+    "Lean draft is not kernel checked; no external review or signed gate decision.",
+    "No universal all-degree hyperbolicity, Hecke-23 GRH or classical RH proof. Numerical count is not independent certification progress.",
+    "CERT09 is qualification-only: no new distinct configurations. Full arithmetic reproduction, formal proof build and external decisions remain outstanding."
+  ],
+  "source_commit_role": "Verified parent review commit; CERT09 source commit recorded separately",
+  "qualification_extension": {
+    "checkpoint": "CERT09",
+    "classification": "PRODUCER_QUALIFICATION_EXTENSION_NOT_CERTIFIED",
+    "parent_commit": "752c85112a74223db558922c9414b0ef490aa880",
+    "parent_archive_sha256": "59b2ef90e4ba5a5da2776b56ac42d5d0e27568e23e28d90258ab5925f79db55a",
+    "parent_manifest_checks": 160,
+    "distinct_passing_unchanged": 17199761,
+    "new_distinct_configurations": 0,
+    "coefficient_comparisons": 100001,
+    "character_multiplicativity_checks": 23592,
+    "prime_moduli": 8,
+    "dedekind_comparisons": 100000,
+    "euler_recurrence_comparisons": 99999,
+    "prime_classifications": 9592,
+    "narrow_decimal_samples": 4,
+    "archived_interval_overlaps": 8,
+    "max_relative_width_upper": 8.7e-89,
+    "local_regression_tests_passed": 8,
+    "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS",
+    "lean_kernel_build": "BLOCKED_TOOLCHAIN_ABSENT_NETWORK_DNS_FAILURE",
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  }
+}

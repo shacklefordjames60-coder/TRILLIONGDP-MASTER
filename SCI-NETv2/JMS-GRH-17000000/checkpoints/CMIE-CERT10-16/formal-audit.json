@@ -1,0 +1,20 @@
+{
+  "lexical_scan": {
+    "FiniteCertificate.lean": {
+      "sha256": "da3955a537424aa24079954ee35ff26ecd0c17395459d244f0c567906b8dfbe9",
+      "explicit_admission_tokens": []
+    },
+    "FiniteRootTheorem.lean": {
+      "sha256": "ff086141631677e91af607fde4991b0a66d40fe7543fdb1bee7cee7e789eeae6",
+      "explicit_admission_tokens": []
+    },
+    "AxiomAudit.lean": {
+      "sha256": "fd1c714763318d67d15de4466f7e8583664a22810f1efb02f603fd52ab16f1f1",
+      "explicit_admission_tokens": []
+    }
+  },
+  "transitive_axiom_audit": "NOT_RUN",
+  "lean_kernel": "NOT_RUN_TOOLCHAIN_ABSENT",
+  "expected_dependencies": 9,
+  "actual_dependency_closure_verified": false
+}

@@ -1,10 +1,10 @@
 {
-  "schema_version": "1.6.0",
+  "schema_version": "1.7.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT09",
+  "checkpoint": "CERT10-16",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
-  "source_commit": "752c85112a74223db558922c9414b0ef490aa880",
+  "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
   "totals": {
     "attempted_distinct": 17199761,
     "passing_distinct": 17199761,
@@ -368,10 +368,20 @@
     "decimal_sample_moments": 6,
     "decimal_archived_enclosures_contained": 12,
     "degree13_tail_exact_replay": "PASS_CONDITIONAL_ON_INHERITED_PREMISES",
-    "lean_kernel_build": "NOT_RUN_EXECUTABLE_ABSENT",
+    "lean_kernel_build": "NOT_RUN_TOOLCHAIN_ABSENT",
     "external_independent_replay": false,
     "cert09_narrow_decimal_sample_moments": 4,
-    "cert09_narrow_decimal_overlaps": 8
+    "cert09_narrow_decimal_overlaps": 8,
+    "cert10_fresh_moment_enclosures": 194,
+    "cert10_archive_overlaps": 388,
+    "cert11_regional_counts": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "cert11_distinct_zero_brackets": 5,
+    "cert10_16_local_tests_passed": 26
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -382,7 +392,8 @@
     "classical_rh": "UNPROVED",
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
     "external_peer_review": "NOT_OBTAINED",
-    "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED"
+    "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED",
+    "hecke23_regional_completeness": "CONDITIONAL_T12_FIVE_SIMPLE_REAL_ZEROS"
   },
   "evidence": {
     "archive": "CMIE-CERT01-08.zip",
@@ -401,6 +412,13 @@
       "manifest_sha256": "f5001b6550dc85535b4ea2d27ea37a63c1404322e5bd277fa9ccc8caad37bce4",
       "manifest_entries": 15,
       "archive_entries": 16
+    },
+    "cert10_16_archive": {
+      "file": "CMIE-CERT10-16.zip",
+      "sha256": "9b96ffe37adb0be65b9d776191cfbf3255637de5d09c2873daa42b3904ee1d3d",
+      "manifest_sha256": "b2adccc1275079e594cbda5b1d1918b1b32d4c151e941aa12ae070b799f9ce9b",
+      "manifest_entries": 30,
+      "archive_entries": 31
     }
   },
   "limitations": [
@@ -409,9 +427,10 @@
     "All historical inconclusive identities were reclassified by verified witnesses; 101206 new bridge identities are disjoint. Unattempted degrees and shifts remain.",
     "Lean draft is not kernel checked; no external review or signed gate decision.",
     "No universal all-degree hyperbolicity, Hecke-23 GRH or classical RH proof. Numerical count is not independent certification progress.",
-    "CERT09 is qualification-only: no new distinct configurations. Full arithmetic reproduction, formal proof build and external decisions remain outstanding."
+    "CERT09 is qualification-only: no new distinct configurations. Full arithmetic reproduction, formal proof build and external decisions remain outstanding.",
+    "CERT10-16 verifies a low-order moment block, finite Hecke-23 contours, and simulation-only receipt checks. No full independent arithmetic replay, kernel build or external decisions. No new Jensen identities."
   ],
-  "source_commit_role": "Verified parent review commit; CERT09 source commit recorded separately",
+  "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
     "checkpoint": "CERT09",
     "classification": "PRODUCER_QUALIFICATION_EXTENSION_NOT_CERTIFIED",
@@ -436,5 +455,47 @@
     "independently_certified_artifacts": 0,
     "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
     "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "qualification_extension_CERT10_16": {
+    "checkpoint": "CERT10-16",
+    "parent_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
+    "classification": "PRODUCER_QUALIFICATION_EXTENSION_NOT_CERTIFIED",
+    "parent_manifest_checks": 15,
+    "distinct_passing_unchanged": 17199761,
+    "new_distinct_configurations": 0,
+    "moment_indices": [
+      0,
+      96
+    ],
+    "new_moment_enclosures": 194,
+    "archived_overlap_comparisons": 388,
+    "fresh_cross_grid_overlaps": 97,
+    "contour_region_heights": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "regional_zero_counts": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "total_distinct_region_zeros": 5,
+    "final_bracket_width": "1/4611686018427387904",
+    "contour_segments": 71,
+    "contour_regression_tests_passed": 7,
+    "receipt_simulation_tests_passed": 19,
+    "lean_kernel_build": "NOT_RUN_TOOLCHAIN_ABSENT",
+    "lean_dependency_revisions_recorded": 9,
+    "formal_axiom_audit": "NOT_RUN",
+    "universal_hyperbolicity": "UNPROVED",
+    "external_acceptance": "NOT_OBTAINED",
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cryptography": "46.0.4"
   }
 }

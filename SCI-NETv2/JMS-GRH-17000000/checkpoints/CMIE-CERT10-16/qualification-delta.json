@@ -1,0 +1,42 @@
+{
+  "checkpoint": "CERT10-16",
+  "parent_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
+  "classification": "PRODUCER_QUALIFICATION_EXTENSION_NOT_CERTIFIED",
+  "parent_manifest_checks": 15,
+  "distinct_passing_unchanged": 17199761,
+  "new_distinct_configurations": 0,
+  "moment_indices": [
+    0,
+    96
+  ],
+  "new_moment_enclosures": 194,
+  "archived_overlap_comparisons": 388,
+  "fresh_cross_grid_overlaps": 97,
+  "contour_region_heights": [
+    6,
+    8,
+    10,
+    12
+  ],
+  "regional_zero_counts": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "total_distinct_region_zeros": 5,
+  "final_bracket_width": "1/4611686018427387904",
+  "contour_segments": 71,
+  "contour_regression_tests_passed": 7,
+  "receipt_simulation_tests_passed": 19,
+  "lean_kernel_build": "NOT_RUN_TOOLCHAIN_ABSENT",
+  "lean_dependency_revisions_recorded": 9,
+  "formal_axiom_audit": "NOT_RUN",
+  "universal_hyperbolicity": "UNPROVED",
+  "external_acceptance": "NOT_OBTAINED",
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cryptography": "46.0.4"
+}
