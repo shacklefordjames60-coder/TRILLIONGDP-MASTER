@@ -1,0 +1,47 @@
+{
+  "checkpoint": "M0.110120",
+  "parent": "M0.110100",
+  "moments_per_grid": 65543,
+  "fresh_grids": [
+    512,
+    640
+  ],
+  "overlap": 65543,
+  "parent_overlap_each_pair": 33005,
+  "max_relative_width_approx": [
+    8.786276460474614e-35,
+    8.780533622033136e-35
+  ],
+  "finite_new_per_degree": 32538,
+  "new_distinct": 65076,
+  "cumulative_direct_finite": 258081,
+  "septic_finite": [
+    0,
+    65535
+  ],
+  "septic_tail_threshold": 65536,
+  "septic_gap": 0,
+  "octic_finite": [
+    0,
+    65534
+  ],
+  "octic_tail_threshold": 450000,
+  "octic_gap": [
+    65535,
+    449999
+  ],
+  "octic_gap_count": 384465,
+  "constant_checks": [
+    8,
+    14
+  ],
+  "sign_checks": [
+    8,
+    9
+  ],
+  "tests_pass": 13,
+  "independent_certification": false,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "mpmath": "1.3.0"
+}

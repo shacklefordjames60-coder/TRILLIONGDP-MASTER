@@ -1,0 +1,18 @@
+test_alternate (test_checkpoint.Tests.test_alternate) ... ok
+test_counts (test_checkpoint.Tests.test_counts) ... ok
+test_eighth (test_checkpoint.Tests.test_eighth) ... ok
+test_grouped_expansion (test_checkpoint.Tests.test_grouped_expansion) ... ok
+test_interval_sample (test_checkpoint.Tests.test_interval_sample) ... ok
+test_invalid_scope (test_checkpoint.Tests.test_invalid_scope) ... ok
+test_missing (test_checkpoint.Tests.test_missing) ... ok
+test_octic (test_checkpoint.Tests.test_octic) ... ok
+test_overlap (test_checkpoint.Tests.test_overlap) ... ok
+test_primary (test_checkpoint.Tests.test_primary) ... ok
+test_scope (test_checkpoint.Tests.test_scope) ... ok
+test_septic (test_checkpoint.Tests.test_septic) ... ok
+test_truncated_expansion (test_checkpoint.Tests.test_truncated_expansion) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 23.257s
+
+OK
