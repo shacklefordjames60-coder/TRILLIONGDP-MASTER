@@ -48,6 +48,10 @@ jobs:
           lint: 'false'
           use-mathlib-cache: ${{ matrix.mode == 'separate-checker' && 'true' || 'false' }}
           use-github-cache: 'false'
+      - name: Materialize pinned dependencies and compile without Mathlib cache
+        if: matrix.mode == 'clean-source'
+        working-directory: cert17-lean-work
+        run: lake build FiniteCertificate FiniteRootTheorem
       - name: Compile and audit
         run: bash cert17-lean-work/verify_lean_locked.sh
       - name: Separate Lean checker
