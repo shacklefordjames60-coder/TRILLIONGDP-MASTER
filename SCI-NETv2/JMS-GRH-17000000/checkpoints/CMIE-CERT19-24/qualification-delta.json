@@ -1,0 +1,84 @@
+{
+  "checkpoint": "CERT19-24",
+  "parent_commit": "72178896556af4dd81650dbf60dd6f50c8219d07",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "distinct_passing_unchanged": 17199761,
+  "new_distinct_configurations": 0,
+  "moment_indices": [
+    0,
+    512
+  ],
+  "decimal_precision": 160,
+  "fresh_moment_enclosures": 1026,
+  "archived_overlap_comparisons": 2052,
+  "parent_overlap_comparisons": 514,
+  "fresh_cross_grid_overlaps": 513,
+  "maximum_relative_width_upper": {
+    "512": "2.7046492230073496e-156",
+    "1024": "5.3399971496722854e-156"
+  },
+  "regions": [
+    {
+      "T": 48,
+      "degree": 640,
+      "segments": 172,
+      "winding": 40,
+      "conditional": true,
+      "error": 1.772081785449503e-52
+    },
+    {
+      "T": 56,
+      "degree": 768,
+      "segments": 200,
+      "winding": 49,
+      "conditional": true,
+      "error": 4.1408806061877036e-61
+    },
+    {
+      "T": 64,
+      "degree": 896,
+      "segments": 242,
+      "winding": 59,
+      "conditional": true,
+      "error": 1.9725326013488143e-68
+    },
+    {
+      "T": 100,
+      "degree": 1024,
+      "status": "INCONCLUSIVE_UNIFORM_ERROR_TOO_LARGE",
+      "error": 7.758416254636373e+70
+    }
+  ],
+  "new_distinct_regional_zero_brackets": 26,
+  "formal": {
+    "run": 47583565511,
+    "separate_checker_job": 145873319456,
+    "separate_checker": "PASS",
+    "clean_source_job": 145873319282,
+    "clean_source": "IN_PROGRESS_NOT_CONFIRMED",
+    "log_excerpt": [
+      "2026-12-05T23:39:31.0637088Z Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "2026-12-05T23:40:35.4076087Z Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "2026-12-05T23:40:44.8596770Z Build completed successfully (9050 jobs).",
+      "2026-12-05T23:40:49.4378256Z 'CMIE.negative_horner_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2026-12-05T23:40:49.4383040Z 'CMIE.exact_horner_scale' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2026-12-05T23:40:49.4383871Z 'CMIE.positive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2026-12-05T23:40:49.4384662Z 'CMIE.negative_witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2026-12-05T23:40:49.4385449Z 'CMIE.separated_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2026-12-05T23:40:49.4386225Z 'CMIE.sign_change_open' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2026-12-05T23:40:49.4387000Z 'CMIE.finite_negative_roots' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "2026-12-05T23:40:49.7196978Z Seven declaration axiom allowlist checks passed; producer CI only.",
+      "2026-12-05T23:40:49.7278016Z ##[group]Run lake env leanchecker FiniteCertificate FiniteRootTheorem"
+    ]
+  },
+  "quadratic_replay": 511,
+  "cubic_replay": 510,
+  "regression_tests_passed": 17,
+  "registry_simulation_tests_passed": 11,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "local_archive_sha256": "5dabd6d56efba080ecf04b5683a0d2e2d0e30d86c3a670384e4213786d685b73",
+  "local_archive_manifest_entries": 31,
+  "local_archive_zip_entries": 32,
+  "numerical_archive_remote_status": "NOT_UPLOADED"
+}
