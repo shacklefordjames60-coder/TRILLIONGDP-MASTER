@@ -1,0 +1,83 @@
+{
+  "checkpoint": "CERT25-30",
+  "parent_commit": "5e79cb550e268b46c75c2915937cfcd29187f996",
+  "classification": "PRODUCER_CONDITIONAL_REGIONAL_EXTENSION_NOT_CERTIFIED",
+  "distinct_passing_unchanged": 17199761,
+  "new_distinct_configurations": 0,
+  "parent_manifest_entries_verified": 31,
+  "parent_zip_entries_verified": 32,
+  "moment_indices": [
+    0,
+    800
+  ],
+  "decimal_precision": 320,
+  "fresh_enclosures": 1602,
+  "archived_overlap_comparisons": 3204,
+  "parent_overlap_comparisons": 2052,
+  "cross_grid_overlaps": 801,
+  "relative_width_upper_approx": {
+    "1024": "6.325404623691811e-316",
+    "2048": "1.2572963955601733e-315"
+  },
+  "regions": [
+    {
+      "T": 64,
+      "degree": 1024,
+      "interpolation_degree": 95,
+      "blocks": 130,
+      "segments": 248,
+      "winding": 59,
+      "conditional": true
+    },
+    {
+      "T": 80,
+      "degree": 1600,
+      "interpolation_degree": 95,
+      "blocks": 162,
+      "segments": 328,
+      "winding": 79,
+      "conditional": true
+    },
+    {
+      "T": 100,
+      "degree": 1600,
+      "interpolation_degree": 95,
+      "blocks": 202,
+      "segments": 436,
+      "winding": 106,
+      "conditional": true,
+      "global_taylor_error_approx": 1.6881442009774927e-144,
+      "total_component_error_approx": 1.4593325766141862e-81,
+      "min_margin_approx": 2.2070964885891345e-68
+    }
+  ],
+  "single_grid_T100_winding": 106,
+  "new_distinct_regional_zero_brackets": 47,
+  "formal": {
+    "workflow_run": 47583565511,
+    "separate_checker": "PASS_PRODUCER_CI",
+    "clean_source": "IN_PROGRESS_NOT_CONFIRMED"
+  },
+  "algebra": {
+    "quadratic_passed": 799,
+    "cubic_passed": 798,
+    "PF2_adjacent_passed": 799,
+    "finite_prefix_zero_extended_PF2_conditional": true,
+    "unrestricted_PF_infinity": "UNPROVED"
+  },
+  "numeric_tests_passed": 6,
+  "registry_tests_passed": 16,
+  "new_regression_tests_passed": 22,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "universal_hyperbolicity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "hecke_23_grh": "UNPROVED",
+  "production_authorization": false,
+  "external_acceptance": "NOT_OBTAINED",
+  "local_archive_sha256": "0a34d28caa41d2294939747900e0694d145e19901bc22b87f08b5f23ad6c8577",
+  "local_archive_manifest_entries": 35,
+  "local_archive_zip_entries": 36,
+  "numerical_archive_remote_status": "NOT_UPLOADED",
+  "source_package_remote_status": "LOCAL_ONLY"
+}
