@@ -1,0 +1,118 @@
+{
+  "parent_grid_hashes": {
+    "grid512.json": "6af6704c3d4ece1fc077338f7989f63c8e7e0613e365b798365744f67b530a03",
+    "grid640.json": "fd93de7ea413126dd0a5391eb54c964d01f3fa55e64020eb37f6492eff8c1b85"
+  },
+  "parent_grid_overlaps": 65543,
+  "counts": [
+    {
+      "degree": 2,
+      "attempted": 65541,
+      "passed_both": 65541,
+      "inconclusive": 0
+    },
+    {
+      "degree": 3,
+      "attempted": 65540,
+      "passed_both": 65540,
+      "inconclusive": 0
+    },
+    {
+      "degree": 4,
+      "attempted": 65539,
+      "passed_both": 65536,
+      "inconclusive": 3
+    },
+    {
+      "degree": 5,
+      "attempted": 65538,
+      "passed_both": 65528,
+      "inconclusive": 10
+    },
+    {
+      "degree": 6,
+      "attempted": 65537,
+      "passed_both": 65508,
+      "inconclusive": 29
+    },
+    {
+      "degree": 7,
+      "attempted": 65536,
+      "passed_both": 65479,
+      "inconclusive": 57
+    },
+    {
+      "degree": 8,
+      "attempted": 65535,
+      "passed_both": 65438,
+      "inconclusive": 97
+    },
+    {
+      "degree": 9,
+      "attempted": 65534,
+      "passed_both": 65383,
+      "inconclusive": 151
+    },
+    {
+      "degree": 10,
+      "attempted": 65533,
+      "passed_both": 65313,
+      "inconclusive": 220
+    },
+    {
+      "degree": 11,
+      "attempted": 65532,
+      "passed_both": 65227,
+      "inconclusive": 305
+    },
+    {
+      "degree": 12,
+      "attempted": 65531,
+      "passed_both": 65124,
+      "inconclusive": 407
+    },
+    {
+      "degree": 13,
+      "attempted": 65530,
+      "passed_both": 65002,
+      "inconclusive": 528
+    },
+    {
+      "degree": 14,
+      "attempted": 65529,
+      "passed_both": 64861,
+      "inconclusive": 668
+    },
+    {
+      "degree": 15,
+      "attempted": 65528,
+      "passed_both": 64699,
+      "inconclusive": 829
+    },
+    {
+      "degree": 16,
+      "attempted": 65527,
+      "passed_both": 52564,
+      "inconclusive": 12963
+    },
+    {
+      "degree": 17,
+      "attempted": 65526,
+      "passed_both": 30416,
+      "inconclusive": 35110
+    },
+    {
+      "degree": 18,
+      "attempted": 65525,
+      "passed_both": 18359,
+      "inconclusive": 47166
+    }
+  ],
+  "attempted": 1114061,
+  "passed_both": 1015518,
+  "inconclusive": 98543,
+  "fraction_sample_evaluations": 442,
+  "full_saved_witness_replay": true,
+  "fresh_integration": false,
+  "independent_certification": false
+}

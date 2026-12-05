@@ -1,0 +1,8 @@
+# CMIE one-million finite certificate milestone
+
+Parent M0.111000, commit 4a343b91f4db7ad6fe1844b9e0f9c4311882c7c6.
+Direct sweep of degrees 2–18, shifts 0..65542-d: 1,114,061 attempted, 1,015,518 passed both inherited grids, 98,543 inconclusive. Full saved-witness replay passed for every accepted configuration, with 442 separate exact Fraction sampled grid evaluations. Fresh count, not added to prior 571,563; no derivative-closure cases counted. No new quadrature or all-shift theorem. Shared enclosure premises; independent gates 0/8, independent artifacts 0/17000000.
+
+Reproduce with parent grid512.json, grid640.json and parent-grid-hashes.json from the sibling CMIE-M110259 directory. Install numpy and GMP development libraries. Run python prep.py; compile g++ -O3 -std=c++17 -Wall -Wextra direct.cpp -lgmpxx -lgmp -o direct. For each d=2..18, run ./direct grid512.txt grid640.txt $d 0 $((65542-d)) < points$d.txt > direct$d.txt. Replay by running ./direct grid512.txt grid640.txt $d 0 $((65542-d)) direct$d.txt > replay$d.log. Run python audit.py. The positive pivot is chosen from each grid's lower endpoints, coefficient bounds are directed to denominator 2^256, rational witness signs use denominator 2^32. Floating-point proposals are not evidence.
+
+Source-only remote checkpoint, full local archive CMIE-M1000000.zip SHA256 309786ef044582bf8214bc38288aea754630c563236e45d83952b6e5904e3c18, 34,790,957 bytes. Local archive contains all successful witnesses and inconclusive records, 59-entry manifest and complete mathematical documentation. Large witness records are not uploaded. No RH/GRH proof or independent certification.
