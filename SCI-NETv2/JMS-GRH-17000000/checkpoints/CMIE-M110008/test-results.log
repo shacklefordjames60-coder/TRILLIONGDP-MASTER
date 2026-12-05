@@ -1,0 +1,18 @@
+test_alternate (test_checkpoint.Tests.test_alternate) ... ok
+test_count (test_checkpoint.Tests.test_count) ... ok
+test_general_fail_closed (test_checkpoint.Tests.test_general_fail_closed) ... ok
+test_general_plan (test_checkpoint.Tests.test_general_plan) ... ok
+test_general_points (test_checkpoint.Tests.test_general_points) ... ok
+test_hermite (test_checkpoint.Tests.test_hermite) ... ok
+test_leading_general (test_checkpoint.Tests.test_leading_general) ... ok
+test_overlap (test_checkpoint.Tests.test_overlap) ... ok
+test_primary (test_checkpoint.Tests.test_primary) ... ok
+test_quintic (test_checkpoint.Tests.test_quintic) ... ok
+test_scope (test_checkpoint.Tests.test_scope) ... ok
+test_scope_failure (test_checkpoint.Tests.test_scope_failure) ... ok
+test_sextic (test_checkpoint.Tests.test_sextic) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 9.895s
+
+OK

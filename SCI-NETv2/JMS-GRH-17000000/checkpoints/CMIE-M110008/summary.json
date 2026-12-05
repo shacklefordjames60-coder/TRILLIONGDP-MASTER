@@ -1,0 +1,20 @@
+{
+  "checkpoint": "M0.110008",
+  "parent": "M0.110002",
+  "fresh_moments_per_grid": 33005,
+  "moment_overlaps": 33005,
+  "parent_overlaps_each_pair": 32772,
+  "quintic_pass_per_grid": 33000,
+  "sextic_pass_per_grid": 32999,
+  "new_distinct_finite": 466,
+  "cumulative_direct_finite": 138201,
+  "quintic_tail_threshold": 32767,
+  "quintic_coverage_gap": 0,
+  "sextic_tail_threshold": 131072,
+  "sextic_gap": [32999, 131071],
+  "sextic_gap_count": 98073,
+  "constant_checks": 33,
+  "analytical_sign_checks": 13,
+  "tests_pass": 13,
+  "independent_certification": false
+}
