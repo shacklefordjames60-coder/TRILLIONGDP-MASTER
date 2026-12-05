@@ -1,0 +1,57 @@
+name: CMIE CERT21 separate checker and clean source build
+on:
+  push:
+    branches: ['cmie/cert19-24-qualification']
+    paths: ['.github/workflows/cmie-cert21-lean.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [separate-checker, clean-source]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare isolated pinned Lake workspace
+        run: |
+          set -euo pipefail
+          base='SCI-NETv2/JMS-GRH-17000000'
+          mkdir -p cert17-lean-work
+          cp "$base/checkpoints/CMIE-CERT10-16/"{FiniteCertificate.lean,FiniteRootTheorem.lean,AxiomAudit.lean,lakefile.toml,lean-toolchain,expected-lean-dependencies.json} cert17-lean-work/
+          cp "$base/checkpoints/CMIE-CERT17/verify_lean_locked.sh" cert17-lean-work/
+          cp "$base/upstream_m0225/grh-compact/lake-manifest.json" cert17-lean-work/
+          cd cert17-lean-work
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('lake-manifest.json')
+          m=json.loads(p.read_text())
+          m['name']='CMIEFiniteRoots'
+          expected=json.loads(Path('expected-lean-dependencies.json').read_text())['packages']
+          if {x['name']:x['rev'] for x in m['packages']} != expected:
+              raise SystemExit('manifest mismatch')
+          p.write_text(json.dumps(m,indent=2)+'\n')
+          PY
+          printf '\n[[lean_lib]]\nname = "FiniteCertificate"\n[[lean_lib]]\nname = "FiniteRootTheorem"\n' >> lakefile.toml
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: cert17-lean-work
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: ${{ matrix.mode == 'separate-checker' && 'true' || 'false' }}
+          use-github-cache: 'false'
+      - name: Compile and audit
+        run: bash cert17-lean-work/verify_lean_locked.sh
+      - name: Separate Lean checker
+        if: matrix.mode == 'separate-checker'
+        working-directory: cert17-lean-work
+        run: lake env leanchecker FiniteCertificate FiniteRootTheorem
+
