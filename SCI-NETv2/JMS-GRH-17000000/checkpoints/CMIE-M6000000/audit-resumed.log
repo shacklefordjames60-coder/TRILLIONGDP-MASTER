@@ -1,0 +1,15 @@
+CMIE-M6000000 300000 720
+batch01 724995 720
+batch02 724995 720
+{
+  "parent_direct_count": 4250012,
+  "new_direct_count": 1749990,
+  "cumulative_direct_count": 6000002,
+  "target": 6000000,
+  "target_delta": 2,
+  "historical_inconclusive": 98543,
+  "new_inconclusive": 0,
+  "new_full_replay": true,
+  "fresh_integration": true,
+  "independent_certification": false
+}

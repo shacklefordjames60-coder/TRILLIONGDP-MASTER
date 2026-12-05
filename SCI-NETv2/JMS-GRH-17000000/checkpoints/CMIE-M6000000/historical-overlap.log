@@ -1,0 +1,29 @@
+unique record audit {'batch': 'CMIE-M1000000', 'passed': 1015518, 'inconclusive': 98543}
+unique record audit {'batch': 'CMIE-M1125000', 'passed': 115664, 'inconclusive': 0}
+unique record audit {'batch': 'CMIE-M2000000', 'passed': 900000, 'inconclusive': 0}
+unique record audit {'batch': 'CMIE-M3000000', 'passed': 975000, 'inconclusive': 0}
+unique record audit {'batch': 'CMIE-M4100000', 'passed': 1095000, 'inconclusive': 0}
+unique record audit {'batch': 'CMIE-M4250000', 'passed': 148830, 'inconclusive': 0}
+unique record audit {'batch': 'initial', 'passed': 300000, 'inconclusive': 0}
+unique record audit {'batch': 'batch01', 'passed': 724995, 'inconclusive': 0}
+unique record audit {'batch': 'batch02', 'passed': 724995, 'inconclusive': 0}
+{
+  "manifest_checks": {
+    "CMIE-M1000000": 59,
+    "CMIE-M1125000": 50,
+    "CMIE-M2000000": 108,
+    "CMIE-M3000000": 116,
+    "CMIE-M4100000": 113,
+    "CMIE-M4250000": 109,
+    "CMIE-M110259.zip": 30
+  },
+  "manifest_checks_total": 585,
+  "cross_grid_overlaps_total": 404749,
+  "boundary_comparisons_total": 640,
+  "unique_passing": 6000002,
+  "unique_inconclusive": 98543,
+  "duplicates": 0,
+  "record_count": 6098545,
+  "fresh_full_replay": false,
+  "independent_certification": false
+}
