@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.7.0",
+  "schema_version": "1.8.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT10-16",
+  "checkpoint": "CERT17",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -17,7 +17,7 @@
     "project_artifact_target": 17000000,
     "remaining_by_count": 0,
     "project_count_percent": 101.17506470588235,
-    "attempt_acceptance_percent": 100.0,
+    "attempt_acceptance_percent": 100,
     "reclassified_previous_inconclusive": 0,
     "new_distinct_attempts": 0
   },
@@ -381,7 +381,16 @@
       5
     ],
     "cert11_distinct_zero_brackets": 5,
-    "cert10_16_local_tests_passed": 26
+    "cert10_16_local_tests_passed": 26,
+    "cert17_fresh_moment_enclosures": 514,
+    "cert17_archive_overlaps": 1028,
+    "cert17_regional_counts": [
+      7,
+      11,
+      15,
+      22
+    ],
+    "cert17_local_tests_passed": 33
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -393,7 +402,7 @@
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
     "external_peer_review": "NOT_OBTAINED",
     "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED",
-    "hecke23_regional_completeness": "CONDITIONAL_T12_FIVE_SIMPLE_REAL_ZEROS"
+    "hecke23_regional_completeness": "CONDITIONAL_T32_22_SIMPLE_REAL_ZEROS"
   },
   "evidence": {
     "archive": "CMIE-CERT01-08.zip",
@@ -428,7 +437,8 @@
     "Lean draft is not kernel checked; no external review or signed gate decision.",
     "No universal all-degree hyperbolicity, Hecke-23 GRH or classical RH proof. Numerical count is not independent certification progress.",
     "CERT09 is qualification-only: no new distinct configurations. Full arithmetic reproduction, formal proof build and external decisions remain outstanding.",
-    "CERT10-16 verifies a low-order moment block, finite Hecke-23 contours, and simulation-only receipt checks. No full independent arithmetic replay, kernel build or external decisions. No new Jensen identities."
+    "CERT10-16 verifies a low-order moment block, finite Hecke-23 contours, and simulation-only receipt checks. No full independent arithmetic replay, kernel build or external decisions. No new Jensen identities.",
+    "CERT17 extended conditional regional completeness through T=32 and moments through index 256; full independent reproduction and universal proof remain absent. New numerical evidence ZIP is local; remediation source and summary on GitHub."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -497,5 +507,42 @@
     "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
     "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
     "cryptography": "46.0.4"
+  },
+  "qualification_extension_CERT17": {
+    "checkpoint": "CERT17",
+    "parent_commit": "9c8f3a57b8aca6a11d64440b1c4917fda7dddf23",
+    "classification": "CONDITIONAL_REGIONAL_EXTENSION_NOT_CERTIFIED",
+    "distinct_passing_unchanged": 17199761,
+    "new_distinct_configurations": 0,
+    "moment_indices": [
+      0,
+      256
+    ],
+    "fresh_moment_enclosures": 514,
+    "archived_grid_overlaps": 1028,
+    "fresh_cross_grid_overlaps": 257,
+    "regional_heights": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "regional_zero_counts": [
+      7,
+      11,
+      15,
+      22
+    ],
+    "contour_segments": 252,
+    "local_regression_tests_passed": 33,
+    "archive_hashes_verified": 3,
+    "parent_manifest_entries_verified": 30,
+    "lean_workflow_run_id": 47582796045,
+    "lean_kernel_build": "CI_STARTED_NOT_CONFIRMED",
+    "formal_axiom_audit": "NOT_CONFIRMED",
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "local_remediation_zip_sha256": "e59b499182a5cfb2ee3bf6b5d23e14dfa3fd74c5899acbc754275d70ff36bc24",
+    "numerical_archive_remote_status": "NOT_UPLOADED"
   }
 }
