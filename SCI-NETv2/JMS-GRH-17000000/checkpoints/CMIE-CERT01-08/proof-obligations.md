@@ -1,0 +1,12 @@
+# Mathematical obligations for CERT-05/06
+
+## Claim boundary
+The direct finite dataset concerns the Hecke-23 eta-product coefficient sequence, not the classical zeta sequence and not arbitrary Hecke L-functions. Let J_k be the positive kernel moment integral, gamma_k=16^k k! J_k/((2k)! J_0), and P_(d,n)(z)=sum_{k=0}^d binom(d,k) gamma_(n+k) z^k. The positive pivot is r=8 J_(n+1,lower)/((2n+1) J_(n,lower)). Division by gamma_n and scaling z by 1/r preserve reality and negativity of roots.
+
+## Proof of finite sign certificate, conditional on interval inputs
+If d+1 rational points z_0<...<z_d<=0 have strict alternating signs for a degree-d polynomial with positive leading coefficient, continuity yields one root in each open interval (z_i,z_(i+1)). The intervals are disjoint, so the d roots are distinct and strictly negative. Degree d bounds the total complex-root multiplicity by d, so all roots are simple and real. For negative z, if l<=v<=u and a<=c<=b, then u*z+a<=v*z+c<=l*z+b. This proves the interval Horner step by induction. The implementation-diverse replay uses exact integer common denominators rather than the old shifted-coordinate interval evaluation. The Lean draft captures the elementary interval/scaling steps; it does NOT yet formalize the full sign-to-root theorem or the arithmetic enclosure premises. No Lean executable or Mathlib build was available in this session.
+
+## Universal scope and remaining theorem
+Differentiation gives P'_(d,n)=d P_(d-1,n+1). Pascal's identity gives P_(d-1,n)=P_(d,n)-(z/d)P'_(d,n), which is the reciprocal-derivative reduction (for a nonzero constant coefficient). These preserve real negative roots by Rolle's theorem and reciprocation. They do not propagate evidence to larger degrees. Fixed-degree eventual hyperbolicity, for each d with some threshold N(d), is not uniform all-degree hyperbolicity. A proof would require controlling every finite exceptional range for all unbounded degrees or obtaining a genuinely universal structural theorem (e.g. the relevant entire function lies in Laguerre–Pólya type I). No such proof is supplied. A finite number of tested degrees and shifts cannot discharge the universal quantifier.
+
+Reference: Griffin, Ono, Rolen & Zagier (2019), Jensen polynomials for the Riemann zeta function and other sequences, https://arxiv.org/abs/1902.07321 ; fixed-degree eventual hyperbolicity is not a proof of RH. For this project's Hecke-23 reduction, separately review modular symmetry, the entire-function order and Jensen criterion.

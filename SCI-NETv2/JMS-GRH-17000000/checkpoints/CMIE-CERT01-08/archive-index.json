@@ -1,0 +1,280 @@
+{
+  "archives": [
+    {
+      "checkpoint": 10000,
+      "file": "CMIE-M10000.zip",
+      "bytes": 925386,
+      "sha256": "9601eb89c1d21d526b4589ce345744eb7c0a28bda13fba4e73cfaba274ec0aef",
+      "manifest_entries_verified": 15,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 1000000,
+      "file": "CMIE-M1000000.zip",
+      "bytes": 34790957,
+      "sha256": "309786ef044582bf8214bc38288aea754630c563236e45d83952b6e5904e3c18",
+      "manifest_entries_verified": 59,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 110000,
+      "file": "CMIE-M110000.zip",
+      "bytes": 2460221,
+      "sha256": "a8e63bf97af9f1c2263e96aa2586b0cdb7e41ae3922be125d37fca298796b647",
+      "manifest_entries_verified": 13,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 110001,
+      "file": "CMIE-M110001.zip",
+      "bytes": 3301832,
+      "sha256": "0b8c6487316dd90a7014b24431777fae2e5826c404d8e8a649f4eab345b7dff6",
+      "manifest_entries_verified": 16,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 110002,
+      "file": "CMIE-M110002.zip",
+      "bytes": 4059468,
+      "sha256": "3b6cc62b0f91e0aed50efe41a9eb1a74bea8a3323f598403394a2abbd16950b8",
+      "manifest_entries_verified": 14,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 110008,
+      "file": "CMIE-M110008.zip",
+      "bytes": 4105565,
+      "sha256": "0f18b8b2930086e35c0d6e0f90051ef04f0490861b7681cd7ec592f698d5fb0f",
+      "manifest_entries_verified": 22,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 110100,
+      "file": "CMIE-M110100.zip",
+      "bytes": 4519442,
+      "sha256": "6c3c795c1acf897e20e7bb668f014469cd6fed70bc95de8658680db2f9b7aa47",
+      "manifest_entries_verified": 21,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 110120,
+      "file": "CMIE-M110120.zip",
+      "bytes": 7315201,
+      "sha256": "7263e05ba2efc2f3980d539c6b9394b06117f2d74c87468807a3ad04f45366e1",
+      "manifest_entries_verified": 33,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 110150,
+      "file": "CMIE-M110150.zip",
+      "bytes": 10735833,
+      "sha256": "a1f61ad69e17bbc9c50a36c91526940a0acc4cf61184716c236f8c4571666e96",
+      "manifest_entries_verified": 28,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 110259,
+      "file": "CMIE-M110259.zip",
+      "bytes": 10003012,
+      "sha256": "26d916dbd70142f33cd3d4c69f2a0c77734c48c672a196b269d63212db3966ff",
+      "manifest_entries_verified": 30,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 111000,
+      "file": "CMIE-M111000.zip",
+      "bytes": 3200260,
+      "sha256": "26a8b83415adbf66763837fe4c4dcf6001fca273b1b460fa7f2ed69e02752fe8",
+      "manifest_entries_verified": 27,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 1125000,
+      "file": "CMIE-M1125000.zip",
+      "bytes": 3447421,
+      "sha256": "9f3967230759a2dc5af1ce5d35082ad6800ad37e010c6401466ea8659442aed8",
+      "manifest_entries_verified": 50,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 12000000,
+      "file": "CMIE-M12000000.zip",
+      "bytes": 161497282,
+      "sha256": "5e5d5b812769469538ac9b4c8ad24e337fd955edecfd367e4845f762ad757038",
+      "manifest_entries_verified": 429,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 15000000,
+      "file": "CMIE-M15000000.zip",
+      "bytes": 119571769,
+      "sha256": "873f3a3d69149b0e228d02486db95224bbb2ad34bf3f86a25782b2c62da6ac21",
+      "manifest_entries_verified": 429,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 17000000,
+      "file": "CMIE-M17000000.zip",
+      "bytes": 79321967,
+      "sha256": "979839fbb342e02f94a412c2348d4a547dec547b9ada6cd06bdd16f78637dd93",
+      "manifest_entries_verified": 240,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 2000000,
+      "file": "CMIE-M2000000.zip",
+      "bytes": 33259265,
+      "sha256": "6d0c126da038cdc869ec5ac0fbc3c5c0fdd46445c6452fb15a04cae21772268c",
+      "manifest_entries_verified": 108,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 3000000,
+      "file": "CMIE-M3000000.zip",
+      "bytes": 35539748,
+      "sha256": "13215e29a9eb7d085af3186e06926090ec8a67ffc96ed9187bce770fc99f64e4",
+      "manifest_entries_verified": 116,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 4100000,
+      "file": "CMIE-M4100000.zip",
+      "bytes": 39382389,
+      "sha256": "4aa85aef7b221cd6534a1c9f4707e25329ce45d3ae976e6baa8f589fcfa02f8d",
+      "manifest_entries_verified": 113,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 4250000,
+      "file": "CMIE-M4250000.zip",
+      "bytes": 5338577,
+      "sha256": "ad09aab9c59e085302a3737f9e7205fa3c8b806bfbe2c23091efd8671f9d34b6",
+      "manifest_entries_verified": 109,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 6000000,
+      "file": "CMIE-M6000000.zip",
+      "bytes": 62024484,
+      "sha256": "269e38c0f4bd5095cf3d9537a0b159c920c67c754b3a7a9896a1839d9664aa3c",
+      "manifest_entries_verified": 317,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 6001,
+      "file": "CMIE-M6001.zip",
+      "bytes": 4755,
+      "sha256": "4df25667832d0aba83d11af46d7588fe51c77909f15caba6b73d87231e0283c6",
+      "manifest_entries_verified": 5,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 6006,
+      "file": "CMIE-M6006.zip",
+      "bytes": 4862,
+      "sha256": "d805579bb51a4f0403e3572a1b2b6b05e4b9003cca0bf31c0ab3903578995440",
+      "manifest_entries_verified": 5,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 6670,
+      "file": "CMIE-M6670.zip",
+      "bytes": 11463,
+      "sha256": "ea650290fe1bc034ea21e36e56ce92d77e01956dccb0badae2d463a1f6d6cdf3",
+      "manifest_entries_verified": 5,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 7670,
+      "file": "CMIE-M7670.zip",
+      "bytes": 103279,
+      "sha256": "8712d982314ea69ddfbd7655f0a00e5590016a1b5c1a179847fc91606cb2fb89",
+      "manifest_entries_verified": 8,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 7671,
+      "file": "CMIE-M7671.zip",
+      "bytes": 5442,
+      "sha256": "f2440997d2acef0834836d8d703be7d552ded2db498e6f61fceecf3698e43fe4",
+      "manifest_entries_verified": 5,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 7672,
+      "file": "CMIE-M7672.zip",
+      "bytes": 344087,
+      "sha256": "3784cb4f7be6bed0805cbc375ebb54e8f446ea953522319213e66f57f456be17",
+      "manifest_entries_verified": 7,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 7673,
+      "file": "CMIE-M7673.zip",
+      "bytes": 18392,
+      "sha256": "aa0a4752c1e80390d3f052970852b911e3d88147b97e322e4135dfe2f644c651",
+      "manifest_entries_verified": 5,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 8000,
+      "file": "CMIE-M8000.zip",
+      "bytes": 252565,
+      "sha256": "bbf9e8efa8e9504ca4ef6076f030c3f039f6af77b02aff8757491dcad6ef65cc",
+      "manifest_entries_verified": 16,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 8000000,
+      "file": "CMIE-M8000000.zip",
+      "bytes": 70640485,
+      "sha256": "dade9b2781be5b202aad61b6da51d82568089c4fe4c4d1e7b5397aa0a3c8c7b4",
+      "manifest_entries_verified": 372,
+      "required_for_direct_replay": true,
+      "status": "MANIFEST_PASS"
+    },
+    {
+      "checkpoint": 8001,
+      "file": "CMIE-M8001.zip",
+      "bytes": 5763,
+      "sha256": "73498600941eb4fe09059ecd88c455ad9fc46fc62c1f5c4de62f5623b7eaf86a",
+      "manifest_entries_verified": 5,
+      "required_for_direct_replay": false,
+      "status": "MANIFEST_PASS"
+    }
+  ],
+  "archive_count": 30,
+  "required_archive_count": 12,
+  "manifest_entries_verified": 2622,
+  "required_manifest_entries_verified": 2372,
+  "bytes": 696191172,
+  "classification": "PRODUCER_VERIFIED_ARCHIVE_INTEGRITY_ONLY"
+}

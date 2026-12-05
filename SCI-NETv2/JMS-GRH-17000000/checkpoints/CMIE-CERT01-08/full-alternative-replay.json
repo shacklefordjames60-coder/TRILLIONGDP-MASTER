@@ -1,0 +1,167 @@
+{
+  "historical_windows": 22,
+  "previous_passing_replayed": 17000012,
+  "recovered_replayed": 98543,
+  "total_passing_replayed": 17098555,
+  "two_grid_sign_evaluations": 34197110,
+  "errors": 0,
+  "alternative_algorithm": "exact common-denominator original-coordinate Horner, integer arithmetic GMP",
+  "shared_moment_enclosures": true,
+  "independent_evaluator_authority": false,
+  "windows": [
+    {
+      "window": "M1000000",
+      "status": "PASS",
+      "passing": 1015518,
+      "inconclusive_skipped": 98543,
+      "records": 17
+    },
+    {
+      "window": "M1125000",
+      "status": "PASS",
+      "passing": 115664,
+      "inconclusive_skipped": 0,
+      "records": 8
+    },
+    {
+      "window": "M12000000-batch01",
+      "status": "PASS",
+      "passing": 1000005,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M12000000-batch02",
+      "status": "PASS",
+      "passing": 1000005,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M12000000-batch03",
+      "status": "PASS",
+      "passing": 1000005,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M12000000-batch04",
+      "status": "PASS",
+      "passing": 999990,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M15000000-batch01",
+      "status": "PASS",
+      "passing": 300000,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M15000000-batch02",
+      "status": "PASS",
+      "passing": 900000,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M15000000-batch03",
+      "status": "PASS",
+      "passing": 900000,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M15000000-batch04",
+      "status": "PASS",
+      "passing": 899985,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M17000000-batch01",
+      "status": "PASS",
+      "passing": 1000005,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M17000000-batch02",
+      "status": "PASS",
+      "passing": 1000005,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M2000000",
+      "status": "PASS",
+      "passing": 900000,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M3000000",
+      "status": "PASS",
+      "passing": 975000,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M4100000",
+      "status": "PASS",
+      "passing": 1095000,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M4250000",
+      "status": "PASS",
+      "passing": 148830,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M6000000",
+      "status": "PASS",
+      "passing": 300000,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M6000000-batch01",
+      "status": "PASS",
+      "passing": 724995,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M6000000-batch02",
+      "status": "PASS",
+      "passing": 724995,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M8000000-batch01",
+      "status": "PASS",
+      "passing": 666660,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M8000000-batch02-fine",
+      "status": "PASS",
+      "passing": 666675,
+      "inconclusive_skipped": 0,
+      "records": 60
+    },
+    {
+      "window": "M8000000-batch03-fine",
+      "status": "PASS",
+      "passing": 666675,
+      "inconclusive_skipped": 0,
+      "records": 60
+    }
+  ]
+}

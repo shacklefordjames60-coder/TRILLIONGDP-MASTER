@@ -1,0 +1,69 @@
+{
+  "previous_inconclusive": 98543,
+  "recovered_passed_both": 98543,
+  "remaining_inconclusive": 0,
+  "new_distinct_identities": 0,
+  "alternative_replay_passed": 98543,
+  "per_degree": [
+    {
+      "degree": 4,
+      "recovered": 3
+    },
+    {
+      "degree": 5,
+      "recovered": 10
+    },
+    {
+      "degree": 6,
+      "recovered": 29
+    },
+    {
+      "degree": 7,
+      "recovered": 57
+    },
+    {
+      "degree": 8,
+      "recovered": 97
+    },
+    {
+      "degree": 9,
+      "recovered": 151
+    },
+    {
+      "degree": 10,
+      "recovered": 220
+    },
+    {
+      "degree": 11,
+      "recovered": 305
+    },
+    {
+      "degree": 12,
+      "recovered": 407
+    },
+    {
+      "degree": 13,
+      "recovered": 528
+    },
+    {
+      "degree": 14,
+      "recovered": 668
+    },
+    {
+      "degree": 15,
+      "recovered": 829
+    },
+    {
+      "degree": 16,
+      "recovered": 12963
+    },
+    {
+      "degree": 17,
+      "recovered": 35110
+    },
+    {
+      "degree": 18,
+      "recovered": 47166
+    }
+  ]
+}
