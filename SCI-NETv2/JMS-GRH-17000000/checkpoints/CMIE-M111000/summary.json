@@ -1,0 +1,36 @@
+{
+  "checkpoint": "M0.111000",
+  "parent": "M0.110259",
+  "fresh_integration": false,
+  "moments_per_grid": 65543,
+  "overlap": 65543,
+  "finite": [
+    {
+      "degree": 13,
+      "start": 0,
+      "end": 65529,
+      "passes_per_grid": 65530
+    },
+    {
+      "degree": 14,
+      "start": 0,
+      "end": 8191,
+      "passes_per_grid": 8192
+    }
+  ],
+  "new_distinct": 73722,
+  "cumulative_reported_direct_finite": 571563,
+  "tail12_threshold": 65531,
+  "tail12_gap": 0,
+  "tail13_threshold": 262144,
+  "tail13_gap": [
+    65530,
+    262143
+  ],
+  "tail13_gap_count": 196614,
+  "tail14_threshold": null,
+  "constant_checks_pass": 28,
+  "sign_checks_pass": 27,
+  "tests_pass": 10,
+  "independent_certification": false
+}

@@ -1,0 +1,15 @@
+test_counts (test_next.Tests.test_counts) ... ok
+test_cumulants (test_next.Tests.test_cumulants) ... ok
+test_degree12 (test_next.Tests.test_degree12) ... ok
+test_degree13_saved (test_next.Tests.test_degree13_saved) ... ok
+test_finite_and_fraction_replay (test_next.Tests.test_finite_and_fraction_replay) ... ok
+test_overlap (test_next.Tests.test_overlap) ... ok
+test_parent_hash (test_next.Tests.test_parent_hash) ... ok
+test_premises (test_next.Tests.test_premises) ... ok
+test_rejected (test_next.Tests.test_rejected) ... ok
+test_sharper_caps (test_next.Tests.test_sharper_caps) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 15.627s
+
+OK
