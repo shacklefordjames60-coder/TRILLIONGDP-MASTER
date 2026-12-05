@@ -1,0 +1,143 @@
+{
+  "parent_direct_count": 2031182,
+  "new_direct_count": 975000,
+  "cumulative_direct_count": 3006182,
+  "target": 3000000,
+  "target_excess": 6182,
+  "new_inconclusive": 0,
+  "new_full_replay": true,
+  "fraction_sample_evaluations": 720,
+  "fresh_integration": true,
+  "independent_certification": false,
+  "degree_counts": [
+    {
+      "degree": 2,
+      "start": 139999,
+      "end": 204998,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 3,
+      "start": 139998,
+      "end": 204997,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 4,
+      "start": 139997,
+      "end": 204996,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 5,
+      "start": 139996,
+      "end": 204995,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 6,
+      "start": 139995,
+      "end": 204994,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 7,
+      "start": 139994,
+      "end": 204993,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 8,
+      "start": 139993,
+      "end": 204992,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 9,
+      "start": 139992,
+      "end": 204991,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 10,
+      "start": 139991,
+      "end": 204990,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 11,
+      "start": 139990,
+      "end": 204989,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 12,
+      "start": 139989,
+      "end": 204988,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 13,
+      "start": 139988,
+      "end": 204987,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 14,
+      "start": 139987,
+      "end": 204986,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 15,
+      "start": 139986,
+      "end": 204985,
+      "passed_both": 65000,
+      "inconclusive": 0
+    },
+    {
+      "degree": 16,
+      "start": 139985,
+      "end": 204984,
+      "passed_both": 65000,
+      "inconclusive": 0
+    }
+  ],
+  "moment_audit": {
+    "start": 139980,
+    "end": 205000,
+    "cross_grid_overlap": 65021,
+    "parent_overlap_each_pair": 21,
+    "widths": [
+      2.7148330053860193e-68,
+      2.0811204853849255e-67
+    ],
+    "pruned": [
+      {
+        "pruned_real": 11522,
+        "pruned_boundary": 2881
+      },
+      {
+        "pruned_real": 14403,
+        "pruned_boundary": 2881
+      }
+    ],
+    "hashes": {
+      "window1024.json": "ce2e91c0a1358d950f27412494a0f091babde9e5523ae69c62e8377041101bef",
+      "window1280.json": "a97eff6ea6f0eca11c7542e485bceba90a8b4e80059bf27433f32302bc967f40"
+    }
+  }
+}
