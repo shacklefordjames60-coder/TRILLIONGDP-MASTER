@@ -1,0 +1,11 @@
+test_bad_start (test_window.TestWindow.test_bad_start) ... ok
+test_exact_nonzero_start (test_window.TestWindow.test_exact_nonzero_start) ... ok
+test_zero_node (test_window.TestWindow.test_zero_node) ... ok
+test_invalid_scope (test_prune.Tests.test_invalid_scope) ... ok
+test_late_dominant_not_pruned (test_prune.Tests.test_late_dominant_not_pruned) ... ok
+test_reference_endpoint_bound (test_prune.Tests.test_reference_endpoint_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.033s
+
+OK
