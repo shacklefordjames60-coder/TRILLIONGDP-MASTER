@@ -1,30 +1,30 @@
 {
-  "schema_version": "1.3.0",
+  "schema_version": "1.4.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "M15000000",
+  "checkpoint": "M17000000",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
-  "source_commit": "9148da393cdc78adeb4aae06c16f059efa7e0bab",
+  "source_commit": "c0b956e2365b316b8b4d65358abb849fa256f6fd",
   "totals": {
-    "attempted_distinct": 15098545,
-    "passing_distinct": 15000002,
+    "attempted_distinct": 17098555,
+    "passing_distinct": 17000012,
     "inconclusive_distinct": 98543,
     "duplicate_identities": 0,
-    "previous_passing": 12000017,
-    "new_passing": 2999985,
-    "milestone_target": 15000000,
-    "milestone_delta": 2,
+    "previous_passing": 15000002,
+    "new_passing": 2000010,
+    "milestone_target": 17000000,
+    "milestone_delta": 12,
     "project_artifact_target": 17000000,
-    "remaining_by_count": 1999998,
-    "project_count_percent": 88.23530588235295,
-    "attempt_acceptance_percent": 99.34733446169813
+    "remaining_by_count": 0,
+    "project_count_percent": 100.00007058823529,
+    "attempt_acceptance_percent": 99.42367644517329
   },
   "moment_coverage": {
     "min_index": 0,
-    "max_index": 1004588,
+    "max_index": 1137922,
     "continuous": true,
-    "cross_grid_overlaps": 1004980,
-    "boundary_comparisons": 1564
+    "cross_grid_overlaps": 1138356,
+    "boundary_comparisons": 1732
   },
   "batches": [
     {
@@ -226,67 +226,87 @@
       "cumulative_passing": 15000002,
       "cross_grid_overlaps": 60020,
       "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M17000000/batch01",
+      "moment_start": 1004568,
+      "moment_end": 1071255,
+      "passing": 1000005,
+      "inconclusive": 0,
+      "cumulative_passing": 16000007,
+      "cross_grid_overlaps": 66688,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M17000000/batch02",
+      "moment_start": 1071235,
+      "moment_end": 1137922,
+      "passing": 1000005,
+      "inconclusive": 0,
+      "cumulative_passing": 17000012,
+      "cross_grid_overlaps": 66688,
+      "boundary_comparisons": 84
     }
   ],
   "per_degree": {
     "2": {
-      "passed": 1004587,
+      "passed": 1137921,
       "inconclusive": 0
     },
     "3": {
-      "passed": 1004586,
+      "passed": 1137920,
       "inconclusive": 0
     },
     "4": {
-      "passed": 1004582,
+      "passed": 1137916,
       "inconclusive": 3
     },
     "5": {
-      "passed": 1004574,
+      "passed": 1137908,
       "inconclusive": 10
     },
     "6": {
-      "passed": 1004554,
+      "passed": 1137888,
       "inconclusive": 29
     },
     "7": {
-      "passed": 1004525,
+      "passed": 1137859,
       "inconclusive": 57
     },
     "8": {
-      "passed": 1004484,
+      "passed": 1137818,
       "inconclusive": 97
     },
     "9": {
-      "passed": 1004429,
+      "passed": 1137763,
       "inconclusive": 151
     },
     "10": {
-      "passed": 989901,
+      "passed": 1123235,
       "inconclusive": 220
     },
     "11": {
-      "passed": 989815,
+      "passed": 1123149,
       "inconclusive": 305
     },
     "12": {
-      "passed": 989712,
+      "passed": 1123046,
       "inconclusive": 407
     },
     "13": {
-      "passed": 989590,
+      "passed": 1122924,
       "inconclusive": 528
     },
     "14": {
-      "passed": 989449,
+      "passed": 1122783,
       "inconclusive": 668
     },
     "15": {
-      "passed": 989287,
+      "passed": 1122621,
       "inconclusive": 829
     },
     "16": {
-      "passed": 977152,
+      "passed": 1110486,
       "inconclusive": 12963
     },
     "17": {
@@ -312,9 +332,12 @@
     "fresh_integration_this_update": true,
     "register_reconciliation_passed": true,
     "parent_checkpoint_manifest_checks_reverified": 429,
-    "new_fraction_sample_evaluations": 2880,
-    "new_regression_tests_passed": 6,
-    "fresh_full_historical_replay": false
+    "new_fraction_sample_evaluations": 1440,
+    "new_regression_tests_passed": 8,
+    "fresh_full_historical_replay": false,
+    "final_historical_record_recount": true,
+    "historical_archive_manifest_entries_verified": 2132,
+    "final_duplicate_identities": 0
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -325,11 +348,12 @@
     "classical_rh": "UNPROVED"
   },
   "evidence": {
-    "archive": "CMIE-M15000000.zip",
-    "archive_sha256": "873f3a3d69149b0e228d02486db95224bbb2ad34bf3f86a25782b2c62da6ac21",
-    "summary_sha256": "abfcf7cc8afc57f04185c834e159efa71a684a45c48d70cce44f98535a8af38a",
-    "manifest_sha256": "0b6618e94eb431a6aae7aa029567e23d1ec1cf0cdc38594cfa15a3e6dd6afbc7",
-    "parent_register_sha256": "30baea602112b962daf3727cb0ca6b0a40254c1a229b8297eb967a71b56fccfb",
+    "archive": "CMIE-M17000000.zip",
+    "archive_sha256": "979839fbb342e02f94a412c2348d4a547dec547b9ada6cd06bdd16f78637dd93",
+    "summary_sha256": "95ae5572fb8fa6b4ec75f38950d4db8101874c0a4709fb0a9be55bd3e89d8fb4",
+    "manifest_sha256": "bbcbcecf6dd0790ea25151f4d44379db9059112da8cc594293d86d8223c20c76",
+    "parent_register_sha256": "0c7c16281f57808f2e9431bd3f4a214216dbc834edc0de00e78c3b93465d972f",
+    "final_history_audit_sha256": "514b788b95c2868fc3ec076b94cb2db5af260ba328937261f93e9b297b59d15b",
     "numerical_archive_remote_status": "NOT_UPLOADED"
   },
   "limitations": [
@@ -342,7 +366,9 @@
     "Only completed, audited new windows count.",
     "Historical uniqueness and overlap totals are inherited from the prior audit; the parent manifest was freshly verified, not every historical witness replayed.",
     "Only completed, audited new windows count.",
-    "Historical uniqueness and overlap totals are inherited from the prior audit; the parent manifest was freshly verified, not every historical witness replayed."
+    "Historical uniqueness and overlap totals are inherited from the prior audit; the parent manifest was freshly verified, not every historical witness replayed.",
+    "Only completed, audited new windows count.",
+    "Final historical record recount and archive manifest audit were freshly executed; old moment overlap totals are inherited, and no fresh full historical Horner replay was performed."
   ],
   "source_commit_role": "verified parent register commit; the new checkpoint commit is recorded separately on GitHub"
 }

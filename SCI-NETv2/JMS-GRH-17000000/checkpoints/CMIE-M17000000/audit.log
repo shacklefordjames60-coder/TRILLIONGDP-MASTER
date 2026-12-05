@@ -1,0 +1,17 @@
+batch01 1000005 0 720
+batch02 1000005 0 720
+{
+  "checkpoint": "M17000000",
+  "parent_direct_count": 15000002,
+  "new_direct_count": 2000010,
+  "cumulative_direct_count": 17000012,
+  "target": 17000000,
+  "target_delta": 12,
+  "historical_inconclusive": 98543,
+  "new_inconclusive": 0,
+  "moment_boundary": 1137922,
+  "completed_batches": 2,
+  "fresh_integration": true,
+  "new_full_replay": true,
+  "independent_certification": false
+}
