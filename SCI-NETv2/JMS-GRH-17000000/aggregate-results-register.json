@@ -1,25 +1,25 @@
 {
-  "schema_version": "1.5.0",
+  "schema_version": "1.6.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT-01-08",
+  "checkpoint": "CERT09",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
-  "source_commit": "fe874a3b6aaf8a163559985b07bac2c2eb781638",
+  "source_commit": "752c85112a74223db558922c9414b0ef490aa880",
   "totals": {
     "attempted_distinct": 17199761,
     "passing_distinct": 17199761,
     "inconclusive_distinct": 0,
     "duplicate_identities": 0,
-    "previous_passing": 17000012,
-    "new_passing": 199749,
+    "previous_passing": 17199761,
+    "new_passing": 0,
     "milestone_target": 17000000,
     "milestone_delta": 199761,
     "project_artifact_target": 17000000,
     "remaining_by_count": 0,
     "project_count_percent": 101.17506470588235,
     "attempt_acceptance_percent": 100.0,
-    "reclassified_previous_inconclusive": 98543,
-    "new_distinct_attempts": 101206
+    "reclassified_previous_inconclusive": 0,
+    "new_distinct_attempts": 0
   },
   "moment_coverage": {
     "min_index": 0,
@@ -347,13 +347,13 @@
     "checkpoint_manifest_checks_reverified": 317,
     "recovered_batch_fraction_sample_evaluations_recorded": 2160,
     "recovered_batch_full_replay_recorded": true,
-    "fresh_full_replay_this_update": true,
+    "fresh_full_replay_this_update": false,
     "fresh_integration_this_update": true,
     "register_reconciliation_passed": true,
-    "parent_checkpoint_manifest_checks_reverified": 429,
-    "new_fraction_sample_evaluations": 1440,
+    "parent_checkpoint_manifest_checks_reverified": 160,
+    "new_fraction_sample_evaluations": 0,
     "new_regression_tests_passed": 8,
-    "fresh_full_historical_replay": true,
+    "fresh_full_historical_replay": false,
     "final_historical_record_recount": true,
     "historical_archive_manifest_entries_verified": 2132,
     "final_duplicate_identities": 0,
@@ -369,7 +369,9 @@
     "decimal_archived_enclosures_contained": 12,
     "degree13_tail_exact_replay": "PASS_CONDITIONAL_ON_INHERITED_PREMISES",
     "lean_kernel_build": "NOT_RUN_EXECUTABLE_ABSENT",
-    "external_independent_replay": false
+    "external_independent_replay": false,
+    "cert09_narrow_decimal_sample_moments": 4,
+    "cert09_narrow_decimal_overlaps": 8
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -379,7 +381,8 @@
     "hecke_23_grh": "UNPROVED",
     "classical_rh": "UNPROVED",
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
-    "external_peer_review": "NOT_OBTAINED"
+    "external_peer_review": "NOT_OBTAINED",
+    "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED"
   },
   "evidence": {
     "archive": "CMIE-CERT01-08.zip",
@@ -391,14 +394,47 @@
     "archive_index_sha256": "590b1e83579c29477d75910a698dfc21a4845ba5bde067e6e654de12e8178f17",
     "full_alternative_replay_sha256": "e231f17b91190499c8ac46bab1bda5b30f4bf999dd3c656f3d0c6eaf71338e33",
     "recovery_results_sha256": "9f14ffb3991304fc08bd4d86dec1d71b2aa3d49c5abe8eb9868d52a48e8d3148",
-    "gate_assessment_sha256": "af78a14cc109c829dc5acac175ababaf83c2203c65454f53980ee45dbb5b9983"
+    "gate_assessment_sha256": "af78a14cc109c829dc5acac175ababaf83c2203c65454f53980ee45dbb5b9983",
+    "cert09_archive": {
+      "file": "CMIE-CERT09.zip",
+      "sha256": "ce8e35ece867c2f3cc7162ce5ab930b670dc22ce0a59d3b51c164aa1ee35cefe",
+      "manifest_sha256": "f5001b6550dc85535b4ea2d27ea37a63c1404322e5bd277fa9ccc8caad37bce4",
+      "manifest_entries": 15,
+      "archive_entries": 16
+    }
   },
   "limitations": [
     "All signs are conditional on arithmetic moment enclosures; the original and alternative sign verifiers share GMP and moment inputs.",
-    "The independent-backend Decimal integration is a broad sample check, not a narrow enclosure reproduction or independent evaluator authority.",
+    "CERT01-08 Decimal check was broad; CERT09 adds four narrow separate-backend sample enclosures. No full independently qualified arithmetic reproduction.",
     "All historical inconclusive identities were reclassified by verified witnesses; 101206 new bridge identities are disjoint. Unattempted degrees and shifts remain.",
     "Lean draft is not kernel checked; no external review or signed gate decision.",
-    "No universal all-degree hyperbolicity, Hecke-23 GRH or classical RH proof. Numerical count is not independent certification progress."
+    "No universal all-degree hyperbolicity, Hecke-23 GRH or classical RH proof. Numerical count is not independent certification progress.",
+    "CERT09 is qualification-only: no new distinct configurations. Full arithmetic reproduction, formal proof build and external decisions remain outstanding."
   ],
-  "source_commit_role": "verified parent commit; CERT commit recorded separately"
+  "source_commit_role": "Verified parent review commit; CERT09 source commit recorded separately",
+  "qualification_extension": {
+    "checkpoint": "CERT09",
+    "classification": "PRODUCER_QUALIFICATION_EXTENSION_NOT_CERTIFIED",
+    "parent_commit": "752c85112a74223db558922c9414b0ef490aa880",
+    "parent_archive_sha256": "59b2ef90e4ba5a5da2776b56ac42d5d0e27568e23e28d90258ab5925f79db55a",
+    "parent_manifest_checks": 160,
+    "distinct_passing_unchanged": 17199761,
+    "new_distinct_configurations": 0,
+    "coefficient_comparisons": 100001,
+    "character_multiplicativity_checks": 23592,
+    "prime_moduli": 8,
+    "dedekind_comparisons": 100000,
+    "euler_recurrence_comparisons": 99999,
+    "prime_classifications": 9592,
+    "narrow_decimal_samples": 4,
+    "archived_interval_overlaps": 8,
+    "max_relative_width_upper": 8.7e-89,
+    "local_regression_tests_passed": 8,
+    "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS",
+    "lean_kernel_build": "BLOCKED_TOOLCHAIN_ABSENT_NETWORK_DNS_FAILURE",
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  }
 }

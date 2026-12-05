@@ -1,0 +1,16 @@
+{
+  "field": "Q(sqrt(-23))",
+  "fundamental_discriminant": -23,
+  "class_number": 3,
+  "coefficient_limit": 100000,
+  "dedekind_ideal_count_comparisons": 100000,
+  "hecke_euler_recurrence_comparisons": 99999,
+  "prime_classification": {
+    "split_principal": 1567,
+    "split_nonprincipal": 3201,
+    "inert": 4823,
+    "ramified": 1
+  },
+  "mismatches": 0,
+  "independent_gate_approval": false
+}

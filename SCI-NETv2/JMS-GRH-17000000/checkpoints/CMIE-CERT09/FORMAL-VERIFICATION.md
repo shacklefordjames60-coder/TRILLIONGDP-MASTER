@@ -1,0 +1,7 @@
+# Formal verification boundary
+
+No Lean or Lake executable was found on PATH or under the inspected standard installation directories. A GitHub release-server connectivity probe failed DNS resolution. No kernel build, theorem replay, or #print axioms result is claimed. The inherited FiniteCertificate.lean draft is unchanged and uncompiled. It captures the interval Horner step, positive/negative witness implications, rational scaling, and separation lemma. It does not establish the analytic enclosure theorem or global Jensen criterion.
+
+Proposed reproducible next step: an external reviewer should adopt an explicit Lean toolchain and Mathlib commit lock, run `lake env lean FiniteCertificate.lean`, append #print axioms commands for each declaration to a separate audit module, check the transitive axiom policy, and preserve compiler output and environment hashes. No dependency lock or successful run is fabricated here.
+
+Mathematical finite-root lemma (classical): Let P be a real polynomial of degree d>0. If d+1 strictly increasing nonpositive points have strictly alternating nonzero values, continuity produces one root in each of d disjoint open intervals. Each is strictly negative. Distinct roots exhaust the degree, so all complex roots are real, simple and negative. This implication is valid only when the coefficient enclosures and strict sign bounds are valid. The infinite all-degree/all-shift step is not discharged by any finite test.

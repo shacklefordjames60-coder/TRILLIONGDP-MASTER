@@ -1,0 +1,347 @@
+{
+  "contract_source": "JMS_GRH_17000000_MASTER_G0_G7.py (original proposed design contracts, not approval receipts)",
+  "assessment": "PRODUCER_CANDIDATE_EVIDENCE_ONLY",
+  "approved_gates": 0,
+  "independently_certified_artifacts": 0,
+  "gates": [
+    {
+      "gate": "G0",
+      "title": "Independent baseline and release authorization",
+      "predecessors": [],
+      "status": "CLOSED_PENDING_INDEPENDENT_EVIDENCE",
+      "requirements": [
+        {
+          "id": "G0-01",
+          "summary": "Exact baseline and traceability",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "archive-index.json; original contract identified, no authority adoption"
+        },
+        {
+          "id": "G0-02",
+          "summary": "Family schemas, theorem identities, normalization and scope",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "proof-obligations.md; family-specific external audit required"
+        },
+        {
+          "id": "G0-03",
+          "summary": "Canonical serialization, manifest and digest",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "archive index and SHA256SUMS; independent fixtures absent"
+        },
+        {
+          "id": "G0-04",
+          "summary": "Source/environment inventory and static security review",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "environment.json; no independent security review"
+        },
+        {
+          "id": "G0-05",
+          "summary": "Trust roots, reviewer roles, revocation/epoch",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No independent trust-root qualification"
+        },
+        {
+          "id": "G0-06",
+          "summary": "Signed scoped release and discrepancy dispositions",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No authenticated release"
+        }
+      ],
+      "signed_decision": null
+    },
+    {
+      "gate": "G1",
+      "title": "Dirichlet reference arithmetic and numerical qualification",
+      "predecessors": [
+        "G0"
+      ],
+      "status": "CLOSED_PENDING_INDEPENDENT_EVIDENCE",
+      "requirements": [
+        {
+          "id": "G1-01",
+          "summary": "Exact character tables and conductor witnesses",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "Exact prime-modulus tables for 8 moduli; 23592 multiplicativity checks. Composite conductor and independent qualification pending."
+        },
+        {
+          "id": "G1-02",
+          "summary": "Independent values and rigorous complex enclosures",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No Dirichlet reference qualification"
+        },
+        {
+          "id": "G1-03",
+          "summary": "Pinned reference regressions",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No new Dirichlet reference cases"
+        },
+        {
+          "id": "G1-04",
+          "summary": "Manifest and independent review",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No independent review"
+        }
+      ],
+      "signed_decision": null
+    },
+    {
+      "gate": "G2",
+      "title": "Baseline rigorous zero isolation and regional completeness",
+      "predecessors": [
+        "G0",
+        "G1"
+      ],
+      "status": "CLOSED_PENDING_INDEPENDENT_EVIDENCE",
+      "requirements": [
+        {
+          "id": "G2-01",
+          "summary": "Completed function, domain, contour, pole treatment",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Not a regional L-function zero certificate"
+        },
+        {
+          "id": "G2-02",
+          "summary": "Rigorous complex values and derivative enclosures",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Not assessed here"
+        },
+        {
+          "id": "G2-03",
+          "summary": "Disjoint zero enclosures and multiplicity",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Jensen polynomial roots are not L-function zeros"
+        },
+        {
+          "id": "G2-04",
+          "summary": "Independent total zero count",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Not performed"
+        },
+        {
+          "id": "G2-05",
+          "summary": "Adversarial zero-isolation and replay",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Not performed for L-function zero isolation"
+        }
+      ],
+      "signed_decision": null
+    },
+    {
+      "gate": "G3",
+      "title": "Dedekind zeta and number-field verification",
+      "predecessors": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "status": "CLOSED_PENDING_INDEPENDENT_EVIDENCE",
+      "requirements": [
+        {
+          "id": "G3-01",
+          "summary": "Number-field identity and discriminant",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "Discriminant -23 and reduced forms; class-number and ideal correspondence classical note. External acceptance pending."
+        },
+        {
+          "id": "G3-02",
+          "summary": "Euler factors, ramification and normalization",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "100000 Dedekind ideal-count comparisons, 9592 prime classifications and local factor note."
+        },
+        {
+          "id": "G3-03",
+          "summary": "Abelian factorization or nonabelian obligations",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "Quadratic abelian factorization note for K=-23 only; nonabelian cases untouched."
+        },
+        {
+          "id": "G3-04",
+          "summary": "Family-specific values/counts and reproduction",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No independent reproduction"
+        }
+      ],
+      "signed_decision": null
+    },
+    {
+      "gate": "G4",
+      "title": "Finite-order Hecke arithmetic, spectral and heat-flow verification",
+      "predecessors": [
+        "G0",
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "status": "CLOSED_PENDING_INDEPENDENT_EVIDENCE",
+      "requirements": [
+        {
+          "id": "G4-01",
+          "summary": "Field, character, conductor and local data",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "Ideal-class character correspondence and prime local-factor note for K=-23."
+        },
+        {
+          "id": "G4-02",
+          "summary": "Independent lattice, eta product and recurrence comparison",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "100001 coefficient comparisons and classical modularity/Sturm identity proof note."
+        },
+        {
+          "id": "G4-03",
+          "summary": "Rigorous moment and spectral enclosures",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "Four narrow libmpdec sample moments overlap 8 archived intervals. Shared analytic premises; full independent reproduction pending."
+        },
+        {
+          "id": "G4-04",
+          "summary": "Region-specific complete zero certificates",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No new regional L-function zero count"
+        },
+        {
+          "id": "G4-05",
+          "summary": "Heat-flow estimates and proof-obligation ledger",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "proof-obligations.md; inherited tail candidate, no universal result"
+        },
+        {
+          "id": "G4-06",
+          "summary": "Independent family replay and scope decision",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "implementation-diverse replay; no external decision"
+        }
+      ],
+      "signed_decision": null
+    },
+    {
+      "gate": "G5",
+      "title": "Pinned Lean theorem correspondence and kernel verification",
+      "predecessors": [
+        "G0"
+      ],
+      "status": "CLOSED_PENDING_INDEPENDENT_EVIDENCE",
+      "requirements": [
+        {
+          "id": "G5-01",
+          "summary": "Exact theorem statement and correspondence",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "FiniteCertificate.lean elementary lemma draft"
+        },
+        {
+          "id": "G5-02",
+          "summary": "Pinned Lean/Mathlib/source lock",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Lean and Lake absent; release-server DNS failure; pinned external environment still required."
+        },
+        {
+          "id": "G5-03",
+          "summary": "Clean kernel build and replay",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Lean executable absent"
+        },
+        {
+          "id": "G5-04",
+          "summary": "Axiom/sorry/trusted-extension audit",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No compiled declarations"
+        },
+        {
+          "id": "G5-05",
+          "summary": "Independent checker and signed assessment",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No independent checker"
+        }
+      ],
+      "signed_decision": null
+    },
+    {
+      "gate": "G6",
+      "title": "Independent evaluator and adversarial assurance",
+      "predecessors": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "status": "CLOSED_PENDING_INDEPENDENT_EVIDENCE",
+      "requirements": [
+        {
+          "id": "G6-01",
+          "summary": "Evaluator identity, trust roots and isolation",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Producer-side only"
+        },
+        {
+          "id": "G6-02",
+          "summary": "Signed manifest-bound decisions",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No independent signatures"
+        },
+        {
+          "id": "G6-03",
+          "summary": "Independent replay and adversarial tests",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "8 additional local regression tests passed. No external evaluator."
+        },
+        {
+          "id": "G6-04",
+          "summary": "Classification and discrepancy audit",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "Explicit conditional classifications; no universal proof"
+        },
+        {
+          "id": "G6-05",
+          "summary": "External release assessment",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Absent"
+        }
+      ],
+      "signed_decision": null
+    },
+    {
+      "gate": "G7",
+      "title": "Durable registry qualification and production-scale integrity",
+      "predecessors": [
+        "G0",
+        "G6"
+      ],
+      "status": "CLOSED_PENDING_INDEPENDENT_EVIDENCE",
+      "requirements": [
+        {
+          "id": "G7-01",
+          "summary": "Canonical identity, unique tasks and transaction design",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "Distinct degree-shift scope and recount; transaction qualification pending"
+        },
+        {
+          "id": "G7-02",
+          "summary": "Append-only ledger, signed checkpoints and integrity audit",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "Archive manifests and versioned register, not signed qualified ledger"
+        },
+        {
+          "id": "G7-03",
+          "summary": "Concurrency, epoch fencing and idempotency",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "Not independently tested in this phase"
+        },
+        {
+          "id": "G7-04",
+          "summary": "Capacity, recovery and reconciliation",
+          "candidate_status": "PARTIAL_CANDIDATE_EVIDENCE",
+          "evidence_or_blocker": "17-million direct records and recovered/bridged scope; formal capacity approval absent"
+        },
+        {
+          "id": "G7-05",
+          "summary": "Independent registry qualification and count policy",
+          "candidate_status": "MISSING_OR_NOT_QUALIFIED",
+          "evidence_or_blocker": "No independent decision; certified count remains zero"
+        }
+      ],
+      "signed_decision": null
+    }
+  ],
+  "checkpoint": "CERT09"
+}

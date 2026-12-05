@@ -1,0 +1,13 @@
+test_character_primitive (test_cert09.Cert09.test_character_primitive) ... ok
+test_composite_modulus_rejected (test_cert09.Cert09.test_composite_modulus_rejected) ... ok
+test_constant_bounds (test_cert09.Cert09.test_constant_bounds) ... ok
+test_eta_tail_zero_terms (test_cert09.Cert09.test_eta_tail_zero_terms) ... ok
+test_monotone_envelope (test_cert09.Cert09.test_monotone_envelope) ... ok
+test_narrow_record (test_cert09.Cert09.test_narrow_record) ... ok
+test_sturm_prefix (test_cert09.Cert09.test_sturm_prefix) ... ok
+test_theta_brute (test_cert09.Cert09.test_theta_brute) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
