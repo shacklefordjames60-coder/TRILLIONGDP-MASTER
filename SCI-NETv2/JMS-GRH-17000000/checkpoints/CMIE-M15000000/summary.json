@@ -1,0 +1,497 @@
+{
+  "checkpoint": "M15000000",
+  "parent_direct_count": 12000017,
+  "new_direct_count": 2999985,
+  "cumulative_direct_count": 15000002,
+  "target": 15000000,
+  "target_delta": 2,
+  "historical_inconclusive": 98543,
+  "new_inconclusive": 0,
+  "moment_boundary": 1004588,
+  "completed_batches": 4,
+  "fresh_integration": true,
+  "new_full_replay": true,
+  "independent_certification": false,
+  "batches": [
+    {
+      "batch": "batch01",
+      "boundary": 804589,
+      "end": 824589,
+      "moment_intervals_per_grid": 20021,
+      "cross_grid_overlap": 20021,
+      "parent_overlap_each_pair": 21,
+      "passed": 300000,
+      "inconclusive": 0,
+      "fraction_sample_evaluations": 720,
+      "full_replay": true,
+      "degree_counts": [
+        {
+          "degree": 2,
+          "start": 804588,
+          "end": 824587,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 3,
+          "start": 804587,
+          "end": 824586,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 4,
+          "start": 804586,
+          "end": 824585,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 5,
+          "start": 804585,
+          "end": 824584,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 6,
+          "start": 804584,
+          "end": 824583,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 7,
+          "start": 804583,
+          "end": 824582,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 8,
+          "start": 804582,
+          "end": 824581,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 9,
+          "start": 804581,
+          "end": 824580,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 10,
+          "start": 804580,
+          "end": 824579,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 11,
+          "start": 804579,
+          "end": 824578,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 12,
+          "start": 804578,
+          "end": 824577,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 13,
+          "start": 804577,
+          "end": 824576,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 14,
+          "start": 804576,
+          "end": 824575,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 15,
+          "start": 804575,
+          "end": 824574,
+          "passed_both": 20000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 16,
+          "start": 804574,
+          "end": 824573,
+          "passed_both": 20000,
+          "inconclusive": 0
+        }
+      ],
+      "cumulative_passing": 12300017
+    },
+    {
+      "batch": "batch02",
+      "boundary": 824589,
+      "end": 884589,
+      "moment_intervals_per_grid": 60021,
+      "cross_grid_overlap": 60021,
+      "parent_overlap_each_pair": 21,
+      "passed": 900000,
+      "inconclusive": 0,
+      "fraction_sample_evaluations": 720,
+      "full_replay": true,
+      "degree_counts": [
+        {
+          "degree": 2,
+          "start": 824588,
+          "end": 884587,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 3,
+          "start": 824587,
+          "end": 884586,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 4,
+          "start": 824586,
+          "end": 884585,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 5,
+          "start": 824585,
+          "end": 884584,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 6,
+          "start": 824584,
+          "end": 884583,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 7,
+          "start": 824583,
+          "end": 884582,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 8,
+          "start": 824582,
+          "end": 884581,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 9,
+          "start": 824581,
+          "end": 884580,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 10,
+          "start": 824580,
+          "end": 884579,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 11,
+          "start": 824579,
+          "end": 884578,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 12,
+          "start": 824578,
+          "end": 884577,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 13,
+          "start": 824577,
+          "end": 884576,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 14,
+          "start": 824576,
+          "end": 884575,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 15,
+          "start": 824575,
+          "end": 884574,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 16,
+          "start": 824574,
+          "end": 884573,
+          "passed_both": 60000,
+          "inconclusive": 0
+        }
+      ],
+      "cumulative_passing": 13200017
+    },
+    {
+      "batch": "batch03",
+      "boundary": 884589,
+      "end": 944589,
+      "moment_intervals_per_grid": 60021,
+      "cross_grid_overlap": 60021,
+      "parent_overlap_each_pair": 21,
+      "passed": 900000,
+      "inconclusive": 0,
+      "fraction_sample_evaluations": 720,
+      "full_replay": true,
+      "degree_counts": [
+        {
+          "degree": 2,
+          "start": 884588,
+          "end": 944587,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 3,
+          "start": 884587,
+          "end": 944586,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 4,
+          "start": 884586,
+          "end": 944585,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 5,
+          "start": 884585,
+          "end": 944584,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 6,
+          "start": 884584,
+          "end": 944583,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 7,
+          "start": 884583,
+          "end": 944582,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 8,
+          "start": 884582,
+          "end": 944581,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 9,
+          "start": 884581,
+          "end": 944580,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 10,
+          "start": 884580,
+          "end": 944579,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 11,
+          "start": 884579,
+          "end": 944578,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 12,
+          "start": 884578,
+          "end": 944577,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 13,
+          "start": 884577,
+          "end": 944576,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 14,
+          "start": 884576,
+          "end": 944575,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 15,
+          "start": 884575,
+          "end": 944574,
+          "passed_both": 60000,
+          "inconclusive": 0
+        },
+        {
+          "degree": 16,
+          "start": 884574,
+          "end": 944573,
+          "passed_both": 60000,
+          "inconclusive": 0
+        }
+      ],
+      "cumulative_passing": 14100017
+    },
+    {
+      "batch": "batch04",
+      "boundary": 944589,
+      "end": 1004588,
+      "moment_intervals_per_grid": 60020,
+      "cross_grid_overlap": 60020,
+      "parent_overlap_each_pair": 21,
+      "passed": 899985,
+      "inconclusive": 0,
+      "fraction_sample_evaluations": 720,
+      "full_replay": true,
+      "degree_counts": [
+        {
+          "degree": 2,
+          "start": 944588,
+          "end": 1004586,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 3,
+          "start": 944587,
+          "end": 1004585,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 4,
+          "start": 944586,
+          "end": 1004584,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 5,
+          "start": 944585,
+          "end": 1004583,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 6,
+          "start": 944584,
+          "end": 1004582,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 7,
+          "start": 944583,
+          "end": 1004581,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 8,
+          "start": 944582,
+          "end": 1004580,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 9,
+          "start": 944581,
+          "end": 1004579,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 10,
+          "start": 944580,
+          "end": 1004578,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 11,
+          "start": 944579,
+          "end": 1004577,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 12,
+          "start": 944578,
+          "end": 1004576,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 13,
+          "start": 944577,
+          "end": 1004575,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 14,
+          "start": 944576,
+          "end": 1004574,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 15,
+          "start": 944575,
+          "end": 1004573,
+          "passed_both": 59999,
+          "inconclusive": 0
+        },
+        {
+          "degree": 16,
+          "start": 944574,
+          "end": 1004572,
+          "passed_both": 59999,
+          "inconclusive": 0
+        }
+      ],
+      "cumulative_passing": 15000002
+    }
+  ]
+}

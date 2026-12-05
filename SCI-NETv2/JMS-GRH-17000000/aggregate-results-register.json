@@ -1,30 +1,30 @@
 {
-  "schema_version": "1.2.0",
+  "schema_version": "1.3.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "M12000000",
+  "checkpoint": "M15000000",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
-  "source_commit": "513eb925e572bec44f7efe400d41d57a82233854",
+  "source_commit": "9148da393cdc78adeb4aae06c16f059efa7e0bab",
   "totals": {
-    "attempted_distinct": 12098560,
-    "passing_distinct": 12000017,
+    "attempted_distinct": 15098545,
+    "passing_distinct": 15000002,
     "inconclusive_distinct": 98543,
     "duplicate_identities": 0,
-    "previous_passing": 8000012,
-    "new_passing": 4000005,
-    "milestone_target": 12000000,
-    "milestone_delta": 17,
+    "previous_passing": 12000017,
+    "new_passing": 2999985,
+    "milestone_target": 15000000,
+    "milestone_delta": 2,
     "project_artifact_target": 17000000,
-    "remaining_by_count": 4999983,
-    "project_count_percent": 70.58833529411764,
-    "attempt_acceptance_percent": 99.18549810886584
+    "remaining_by_count": 1999998,
+    "project_count_percent": 88.23530588235295,
+    "attempt_acceptance_percent": 99.34733446169813
   },
   "moment_coverage": {
     "min_index": 0,
-    "max_index": 804589,
+    "max_index": 1004588,
     "continuous": true,
-    "cross_grid_overlaps": 804897,
-    "boundary_comparisons": 1228
+    "cross_grid_overlaps": 1004980,
+    "boundary_comparisons": 1564
   },
   "batches": [
     {
@@ -186,67 +186,107 @@
       "cumulative_passing": 12000017,
       "cross_grid_overlaps": 66687,
       "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M15000000/batch01",
+      "moment_start": 804569,
+      "moment_end": 824589,
+      "passing": 300000,
+      "inconclusive": 0,
+      "cumulative_passing": 12300017,
+      "cross_grid_overlaps": 20021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M15000000/batch02",
+      "moment_start": 824569,
+      "moment_end": 884589,
+      "passing": 900000,
+      "inconclusive": 0,
+      "cumulative_passing": 13200017,
+      "cross_grid_overlaps": 60021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M15000000/batch03",
+      "moment_start": 884569,
+      "moment_end": 944589,
+      "passing": 900000,
+      "inconclusive": 0,
+      "cumulative_passing": 14100017,
+      "cross_grid_overlaps": 60021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M15000000/batch04",
+      "moment_start": 944569,
+      "moment_end": 1004588,
+      "passing": 899985,
+      "inconclusive": 0,
+      "cumulative_passing": 15000002,
+      "cross_grid_overlaps": 60020,
+      "boundary_comparisons": 84
     }
   ],
   "per_degree": {
     "2": {
-      "passed": 804588,
+      "passed": 1004587,
       "inconclusive": 0
     },
     "3": {
-      "passed": 804587,
+      "passed": 1004586,
       "inconclusive": 0
     },
     "4": {
-      "passed": 804583,
+      "passed": 1004582,
       "inconclusive": 3
     },
     "5": {
-      "passed": 804575,
+      "passed": 1004574,
       "inconclusive": 10
     },
     "6": {
-      "passed": 804555,
+      "passed": 1004554,
       "inconclusive": 29
     },
     "7": {
-      "passed": 804526,
+      "passed": 1004525,
       "inconclusive": 57
     },
     "8": {
-      "passed": 804485,
+      "passed": 1004484,
       "inconclusive": 97
     },
     "9": {
-      "passed": 804430,
+      "passed": 1004429,
       "inconclusive": 151
     },
     "10": {
-      "passed": 789902,
+      "passed": 989901,
       "inconclusive": 220
     },
     "11": {
-      "passed": 789816,
+      "passed": 989815,
       "inconclusive": 305
     },
     "12": {
-      "passed": 789713,
+      "passed": 989712,
       "inconclusive": 407
     },
     "13": {
-      "passed": 789591,
+      "passed": 989590,
       "inconclusive": 528
     },
     "14": {
-      "passed": 789450,
+      "passed": 989449,
       "inconclusive": 668
     },
     "15": {
-      "passed": 789288,
+      "passed": 989287,
       "inconclusive": 829
     },
     "16": {
-      "passed": 777153,
+      "passed": 977152,
       "inconclusive": 12963
     },
     "17": {
@@ -271,7 +311,7 @@
     "fresh_full_replay_this_update": true,
     "fresh_integration_this_update": true,
     "register_reconciliation_passed": true,
-    "parent_checkpoint_manifest_checks_reverified": 372,
+    "parent_checkpoint_manifest_checks_reverified": 429,
     "new_fraction_sample_evaluations": 2880,
     "new_regression_tests_passed": 6,
     "fresh_full_historical_replay": false
@@ -285,11 +325,11 @@
     "classical_rh": "UNPROVED"
   },
   "evidence": {
-    "archive": "CMIE-M12000000.zip",
-    "archive_sha256": "5e5d5b812769469538ac9b4c8ad24e337fd955edecfd367e4845f762ad757038",
-    "summary_sha256": "33ef37d887cf2264b2a4032849b4085d0bcc15dfa78fa4da1853e70f50656d27",
-    "manifest_sha256": "026a147dbaa3a3db8f90da25d216b11207ea9050a6ba9d271d228621fbeafc09",
-    "parent_register_sha256": "528ad406626fe4c4ac412522cce6de380b99df66cdd48296efdb327846a64c32",
+    "archive": "CMIE-M15000000.zip",
+    "archive_sha256": "873f3a3d69149b0e228d02486db95224bbb2ad34bf3f86a25782b2c62da6ac21",
+    "summary_sha256": "abfcf7cc8afc57f04185c834e159efa71a684a45c48d70cce44f98535a8af38a",
+    "manifest_sha256": "0b6618e94eb431a6aae7aa029567e23d1ec1cf0cdc38594cfa15a3e6dd6afbc7",
+    "parent_register_sha256": "30baea602112b962daf3727cb0ca6b0a40254c1a229b8297eb967a71b56fccfb",
     "numerical_archive_remote_status": "NOT_UPLOADED"
   },
   "limitations": [
@@ -298,6 +338,8 @@
     "Only direct accepted degree-shift identities are counted; older analytical or derivative-implied claims are not added.",
     "Artifact-count percentage is not proof or independent certification progress.",
     "Only completed new windows count; superseded coarse-grid trials are excluded in their entirety.",
+    "Historical uniqueness and overlap totals are inherited from the prior audit; the parent manifest was freshly verified, not every historical witness replayed.",
+    "Only completed, audited new windows count.",
     "Historical uniqueness and overlap totals are inherited from the prior audit; the parent manifest was freshly verified, not every historical witness replayed.",
     "Only completed, audited new windows count.",
     "Historical uniqueness and overlap totals are inherited from the prior audit; the parent manifest was freshly verified, not every historical witness replayed."
