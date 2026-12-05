@@ -1,0 +1,22 @@
+test_alternate (test_checkpoint.Tests.test_alternate) ... ok
+test_cancellation (test_checkpoint.Tests.test_cancellation) ... ok
+test_counts (test_checkpoint.Tests.test_counts) ... ok
+test_even_bounds (test_checkpoint.Tests.test_even_bounds) ... ok
+test_exact_fraction_witness_sample (test_checkpoint.Tests.test_exact_fraction_witness_sample) ... ok
+test_gaussian_limit (test_checkpoint.Tests.test_gaussian_limit) ... ok
+test_invalid_scope (test_checkpoint.Tests.test_invalid_scope) ... ok
+test_low_order_identity (test_checkpoint.Tests.test_low_order_identity) ... ok
+test_nonic_leading (test_checkpoint.Tests.test_nonic_leading) ... ok
+test_nonic_tail (test_checkpoint.Tests.test_nonic_tail) ... ok
+test_octic_tail (test_checkpoint.Tests.test_octic_tail) ... ok
+test_odd_bounds (test_checkpoint.Tests.test_odd_bounds) ... ok
+test_overlap (test_checkpoint.Tests.test_overlap) ... ok
+test_parent_octic_bridge (test_checkpoint.Tests.test_parent_octic_bridge) ... ok
+test_primary (test_checkpoint.Tests.test_primary) ... ok
+test_residuals (test_checkpoint.Tests.test_residuals) ... ok
+test_scope (test_checkpoint.Tests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 68.019s
+
+OK

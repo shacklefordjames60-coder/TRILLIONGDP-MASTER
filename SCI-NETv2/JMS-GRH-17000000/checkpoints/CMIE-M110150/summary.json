@@ -1,0 +1,70 @@
+{
+  "checkpoint": "M0.110150",
+  "parent": "M0.110120",
+  "fresh_integration": false,
+  "moments_per_grid": 65543,
+  "grid_overlap": 65543,
+  "finite_replay": {
+    "overlap": 65543,
+    "512": {
+      "9": {
+        "start": 5594,
+        "end": 65533,
+        "count": 59940,
+        "pass": 59940,
+        "failures": []
+      },
+      "10": {
+        "start": 5593,
+        "end": 65532,
+        "count": 59940,
+        "pass": 59940,
+        "failures": []
+      }
+    },
+    "640": {
+      "9": {
+        "start": 5594,
+        "end": 65533,
+        "count": 59940,
+        "pass": 59940,
+        "failures": []
+      },
+      "10": {
+        "start": 5593,
+        "end": 65532,
+        "count": 59940,
+        "pass": 59940,
+        "failures": []
+      }
+    }
+  },
+  "new_distinct": 119880,
+  "cumulative_direct_finite": 377961,
+  "octic_finite": [
+    0,
+    65534
+  ],
+  "octic_tail_threshold": 65535,
+  "octic_gap": 0,
+  "nonic_finite": [
+    0,
+    65533
+  ],
+  "nonic_tail_threshold": 65534,
+  "nonic_gap": 0,
+  "degree10_finite": [
+    0,
+    65532
+  ],
+  "constant_checks": [
+    28,
+    33
+  ],
+  "sign_checks": [
+    9,
+    10
+  ],
+  "independent_certification": false,
+  "tests_pass": 17
+}
