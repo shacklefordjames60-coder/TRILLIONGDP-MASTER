@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.8.0",
+  "schema_version": "1.9.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT17",
+  "checkpoint": "CERT18",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -348,11 +348,11 @@
     "recovered_batch_fraction_sample_evaluations_recorded": 2160,
     "recovered_batch_full_replay_recorded": true,
     "fresh_full_replay_this_update": false,
-    "fresh_integration_this_update": true,
+    "fresh_integration_this_update": false,
     "register_reconciliation_passed": true,
     "parent_checkpoint_manifest_checks_reverified": 160,
     "new_fraction_sample_evaluations": 0,
-    "new_regression_tests_passed": 8,
+    "new_regression_tests_passed": 6,
     "fresh_full_historical_replay": false,
     "final_historical_record_recount": true,
     "historical_archive_manifest_entries_verified": 2132,
@@ -368,7 +368,7 @@
     "decimal_sample_moments": 6,
     "decimal_archived_enclosures_contained": 12,
     "degree13_tail_exact_replay": "PASS_CONDITIONAL_ON_INHERITED_PREMISES",
-    "lean_kernel_build": "NOT_RUN_TOOLCHAIN_ABSENT",
+    "lean_kernel_build": "PASS_PRODUCER_CI_FINITE_DECLARATIONS",
     "external_independent_replay": false,
     "cert09_narrow_decimal_sample_moments": 4,
     "cert09_narrow_decimal_overlaps": 8,
@@ -390,7 +390,14 @@
       15,
       22
     ],
-    "cert17_local_tests_passed": 33
+    "cert17_local_tests_passed": 33,
+    "formal_axiom_audit": "PASS_7_DECLARATIONS_CLASSICAL_ALLOWLIST",
+    "cert18_regional_counts": [
+      27,
+      31,
+      33
+    ],
+    "cert18_local_tests_passed": 6
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -402,7 +409,7 @@
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
     "external_peer_review": "NOT_OBTAINED",
     "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED",
-    "hecke23_regional_completeness": "CONDITIONAL_T32_22_SIMPLE_REAL_ZEROS"
+    "hecke23_regional_completeness": "CONDITIONAL_T42_33_SIMPLE_REAL_ZEROS"
   },
   "evidence": {
     "archive": "CMIE-CERT01-08.zip",
@@ -438,7 +445,8 @@
     "No universal all-degree hyperbolicity, Hecke-23 GRH or classical RH proof. Numerical count is not independent certification progress.",
     "CERT09 is qualification-only: no new distinct configurations. Full arithmetic reproduction, formal proof build and external decisions remain outstanding.",
     "CERT10-16 verifies a low-order moment block, finite Hecke-23 contours, and simulation-only receipt checks. No full independent arithmetic replay, kernel build or external decisions. No new Jensen identities.",
-    "CERT17 extended conditional regional completeness through T=32 and moments through index 256; full independent reproduction and universal proof remain absent. New numerical evidence ZIP is local; remediation source and summary on GitHub."
+    "CERT17 extended conditional regional completeness through T=32 and moments through index 256; full independent reproduction and universal proof remain absent. New numerical evidence ZIP is local; remediation source and summary on GitHub.",
+    "CERT18 supersedes previous pending Lean status: producer CI compiled the two finite theorem modules using cached Mathlib and verified seven declaration axiom closures; nonfatal lint warnings remain. No independent checker or full dependency source build. Regional completeness through T=42 conditional on inherited analytic premises. No fresh moment integration or added Jensen identities. Historical and new numerical archives not uploaded."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -543,6 +551,45 @@
     "independent_gates_approved": 0,
     "independently_certified_artifacts": 0,
     "local_remediation_zip_sha256": "e59b499182a5cfb2ee3bf6b5d23e14dfa3fd74c5899acbc754275d70ff36bc24",
+    "numerical_archive_remote_status": "NOT_UPLOADED"
+  },
+  "qualification_extension_CERT18": {
+    "checkpoint": "CERT18",
+    "parent_commit": "47b2c98c2f75b925d1efe6ba761349e7e708241f",
+    "classification": "PRODUCER_KERNEL_PASS_CONDITIONAL_REGIONAL_EXTENSION",
+    "distinct_passing_unchanged": 17199761,
+    "new_distinct_configurations": 0,
+    "new_moment_enclosures": 0,
+    "regional_heights": [
+      36,
+      40,
+      42
+    ],
+    "regional_zero_counts": [
+      27,
+      31,
+      33
+    ],
+    "regional_contour_segments": [
+      116,
+      128,
+      138
+    ],
+    "new_distinct_regional_zero_brackets": 11,
+    "local_regression_tests_passed": 6,
+    "lean_workflow_run_id": 47582796045,
+    "lean_workflow_job_id": 145870898921,
+    "lean_workflow_commit": "9adc7b9235b3d3e6f9c4b392a4d921e118ce34d2",
+    "lean_version": "4.35.0",
+    "lean_kernel_build": "PASS_PRODUCER_CI",
+    "formal_axiom_audit": "PASS_7_DECLARATIONS",
+    "dependency_revisions_verified": 9,
+    "mathlib_cached_files": 9031,
+    "full_clean_dependency_source_build": false,
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "local_qualification_zip_sha256": "60d6c66f7db220e2ed4ffc6837532e215a40bf23fd9d38fccd0a68d115d56037",
+    "local_contour_results_sha256": "4d3af5579e12bfd98a846d67fbc9c171d71f36afdff7cf231454a9ca3c7862ea",
     "numerical_archive_remote_status": "NOT_UPLOADED"
   }
 }
