@@ -1,0 +1,6 @@
+# CMIE-M8000000 — refined high-order windows and eight-million milestone
+
+Parent register commit 1e614f06014a961cdfbb0f6bb6aacbe8f7fb0e56.
+New completed batches: 404588..449032 (666660); 449032..493477 (666675); 493477..537922 (666675). Degrees 2–16; 2000010 distinct new direct passing configurations; cumulative 8000012. Prior 98543 inconclusive remain excluded. Final new inconclusive zero; 2160 Fraction sample evaluations and six regression tests passed. Coarse trials 757 and 360122 inconclusive, superseded entirely by refined 1792/2048 grids. No duplicate counting of trial results. New cross-grid comparisons 133397 and boundary comparisons 252. Full new replay passed, historical full replay not rerun. Parent manifest 317 entries checked.
+
+Compile and run as in M6000000; regenerate windows using batch_driver.py batch01 404588 449032, batch02 449032 493477, batch03 493477 537922; then refine_driver.py batch02 449032 493477 and batch03 493477 537922. Run audit_extension.py with saved final windows and parent archive. Full local archive CMIE-M8000000.zip SHA256 dade9b2781be5b202aad61b6da51d82568089c4fe4c4d1e7b5397aa0a3c8c7b4 (70640485 bytes), 372 manifest entries, 373 ZIP entries. Source and aggregate register uploaded; large numerical evidence and full local README remain local. No independent certification or RH/GRH proof.

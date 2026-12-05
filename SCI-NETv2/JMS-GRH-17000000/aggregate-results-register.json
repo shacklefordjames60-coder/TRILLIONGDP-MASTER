@@ -1,30 +1,30 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "M6000000",
+  "checkpoint": "M8000000",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
-  "source_commit": "fcfc6a17a84569d001cd72ab25bf9090c20d3b27",
+  "source_commit": "1e614f06014a961cdfbb0f6bb6aacbe8f7fb0e56",
   "totals": {
-    "attempted_distinct": 6098545,
-    "passing_distinct": 6000002,
+    "attempted_distinct": 8098555,
+    "passing_distinct": 8000012,
     "inconclusive_distinct": 98543,
     "duplicate_identities": 0,
-    "previous_passing": 4250012,
-    "new_passing": 1749990,
-    "milestone_target": 6000000,
-    "milestone_delta": 2,
+    "previous_passing": 6000002,
+    "new_passing": 2000010,
+    "milestone_target": 8000000,
+    "milestone_delta": 12,
     "project_artifact_target": 17000000,
-    "remaining_by_count": 10999998,
-    "project_count_percent": 35.29412941,
-    "attempt_acceptance_percent": 98.38415556
+    "remaining_by_count": 8999988,
+    "project_count_percent": 47.05889411764706,
+    "attempt_acceptance_percent": 98.78320268245385
   },
   "moment_coverage": {
     "min_index": 0,
-    "max_index": 404588,
+    "max_index": 537922,
     "continuous": true,
-    "cross_grid_overlaps": 404749,
-    "boundary_comparisons": 640
+    "cross_grid_overlaps": 538146,
+    "boundary_comparisons": 892
   },
   "batches": [
     {
@@ -116,67 +116,97 @@
       "cumulative_passing": 6000002,
       "cross_grid_overlaps": 48354,
       "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch01",
+      "moment_start": 404568,
+      "moment_end": 449032,
+      "passing": 666660,
+      "inconclusive": 0,
+      "cumulative_passing": 6666662,
+      "cross_grid_overlaps": 44465,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch02-fine",
+      "moment_start": 449012,
+      "moment_end": 493477,
+      "passing": 666675,
+      "inconclusive": 0,
+      "cumulative_passing": 7333337,
+      "cross_grid_overlaps": 44466,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch03-fine",
+      "moment_start": 493457,
+      "moment_end": 537922,
+      "passing": 666675,
+      "inconclusive": 0,
+      "cumulative_passing": 8000012,
+      "cross_grid_overlaps": 44466,
+      "boundary_comparisons": 84
     }
   ],
   "per_degree": {
     "2": {
-      "passed": 404587,
+      "passed": 537921,
       "inconclusive": 0
     },
     "3": {
-      "passed": 404586,
+      "passed": 537920,
       "inconclusive": 0
     },
     "4": {
-      "passed": 404582,
+      "passed": 537916,
       "inconclusive": 3
     },
     "5": {
-      "passed": 404574,
+      "passed": 537908,
       "inconclusive": 10
     },
     "6": {
-      "passed": 404554,
+      "passed": 537888,
       "inconclusive": 29
     },
     "7": {
-      "passed": 404525,
+      "passed": 537859,
       "inconclusive": 57
     },
     "8": {
-      "passed": 404484,
+      "passed": 537818,
       "inconclusive": 97
     },
     "9": {
-      "passed": 404429,
+      "passed": 537763,
       "inconclusive": 151
     },
     "10": {
-      "passed": 389901,
+      "passed": 523235,
       "inconclusive": 220
     },
     "11": {
-      "passed": 389815,
+      "passed": 523149,
       "inconclusive": 305
     },
     "12": {
-      "passed": 389712,
+      "passed": 523046,
       "inconclusive": 407
     },
     "13": {
-      "passed": 389590,
+      "passed": 522924,
       "inconclusive": 528
     },
     "14": {
-      "passed": 389449,
+      "passed": 522783,
       "inconclusive": 668
     },
     "15": {
-      "passed": 389287,
+      "passed": 522621,
       "inconclusive": 829
     },
     "16": {
-      "passed": 377152,
+      "passed": 510486,
       "inconclusive": 12963
     },
     "17": {
@@ -198,9 +228,13 @@
     "checkpoint_manifest_checks_reverified": 317,
     "recovered_batch_fraction_sample_evaluations_recorded": 2160,
     "recovered_batch_full_replay_recorded": true,
-    "fresh_full_replay_this_update": false,
-    "fresh_integration_this_update": false,
-    "register_reconciliation_passed": true
+    "fresh_full_replay_this_update": true,
+    "fresh_integration_this_update": true,
+    "register_reconciliation_passed": true,
+    "parent_checkpoint_manifest_checks_reverified": 317,
+    "new_fraction_sample_evaluations": 2160,
+    "new_regression_tests_passed": 6,
+    "fresh_full_historical_replay": false
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -211,18 +245,20 @@
     "classical_rh": "UNPROVED"
   },
   "evidence": {
-    "archive": "CMIE-M6000000.zip",
-    "archive_sha256": "269e38c0f4bd5095cf3d9537a0b159c920c67c754b3a7a9896a1839d9664aa3c",
-    "summary_sha256": "6eefb91a28f91613ab9e97fb84d39262ed516097725c75c7183b7d751b8b6738",
-    "historical_overlap_sha256": "ef0dd70d79aa46a9e3767c82aecbf2050d2cd0adf85d9e34165dce8869eed47f",
-    "manifest_sha256": "f88e898a4885b470aa04c39921d860c0520485ab0726cbb8d21a13ee85e83141",
+    "archive": "CMIE-M8000000.zip",
+    "archive_sha256": "dade9b2781be5b202aad61b6da51d82568089c4fe4c4d1e7b5397aa0a3c8c7b4",
+    "summary_sha256": "c6e5d7ad8333c5d4b3b6ec8f90ff55ee621274be06444d4dbfc4c774cfa7b2e4",
+    "manifest_sha256": "98ce8d743db5c0af9cbb8c28ef0e583172b1dba6132b6561d3f72ed3ef79f4bf",
+    "parent_register_sha256": "ff0149cfbf215ccc0e1703fec628619db22bee1c959fefcb999934e73c37cf7a",
     "numerical_archive_remote_status": "NOT_UPLOADED"
   },
   "limitations": [
     "Counts are conditional on shared arithmetic enclosure premises; two grids are not independent implementations.",
     "Inconclusive records are excluded from passing counts and are not counterexamples.",
     "Only direct accepted degree-shift identities are counted; older analytical or derivative-implied claims are not added.",
-    "This register update reconciles existing results; no new integration or full witness replay was performed.",
-    "Artifact-count percentage is not proof or independent certification progress."
-  ]
+    "Artifact-count percentage is not proof or independent certification progress.",
+    "Only completed new windows count; superseded coarse-grid trials are excluded in their entirety.",
+    "Historical uniqueness and overlap totals are inherited from the prior audit; the parent manifest was freshly verified, not every historical witness replayed."
+  ],
+  "source_commit_role": "verified parent register commit; the new checkpoint commit is recorded separately on GitHub"
 }
