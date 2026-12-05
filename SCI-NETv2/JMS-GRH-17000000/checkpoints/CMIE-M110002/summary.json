@@ -1,0 +1,18 @@
+{
+  "checkpoint": "M0.110002",
+  "parent": "M0.110001",
+  "finite_pass_per_grid": 65533,
+  "quintic": 32767,
+  "sextic": 32766,
+  "new_distinct": 54338,
+  "cumulative_direct_finite": 137735,
+  "quintic_tail_threshold": 262144,
+  "quintic_gap": [
+    32767,
+    262143
+  ],
+  "gap_count": 229377,
+  "constant_checks": 28,
+  "tests": 8,
+  "independent_certification": false
+}
