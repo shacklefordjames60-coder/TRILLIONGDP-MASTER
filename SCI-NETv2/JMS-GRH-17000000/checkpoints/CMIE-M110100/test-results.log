@@ -1,0 +1,16 @@
+test_alternate (test_checkpoint.Tests.test_alternate) ... ok
+test_bad_scope (test_checkpoint.Tests.test_bad_scope) ... ok
+test_bad_witness (test_checkpoint.Tests.test_bad_witness) ... ok
+test_constant_count (test_checkpoint.Tests.test_constant_count) ... ok
+test_counts (test_checkpoint.Tests.test_counts) ... ok
+test_fraction_replay_sample (test_checkpoint.Tests.test_fraction_replay_sample) ... ok
+test_overlap (test_checkpoint.Tests.test_overlap) ... ok
+test_primary (test_checkpoint.Tests.test_primary) ... ok
+test_scope (test_checkpoint.Tests.test_scope) ... ok
+test_septic (test_checkpoint.Tests.test_septic) ... ok
+test_sextic (test_checkpoint.Tests.test_sextic) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 30.443s
+
+OK

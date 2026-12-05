@@ -1,0 +1,56 @@
+{
+  "checkpoint": "M0.110100",
+  "parent": "M0.110008",
+  "fresh_integration": false,
+  "moments_per_grid": 33005,
+  "overlaps": 33005,
+  "finite": {
+    "overlap": 33005,
+    "256": {
+      "7": {
+        "cases": 32998,
+        "pass": 32998,
+        "failures": []
+      },
+      "8": {
+        "cases": 32997,
+        "pass": 32997,
+        "failures": []
+      }
+    },
+    "320": {
+      "7": {
+        "cases": 32998,
+        "pass": 32998,
+        "failures": []
+      },
+      "8": {
+        "cases": 32997,
+        "pass": 32997,
+        "failures": []
+      }
+    }
+  },
+  "distinct_new": 54804,
+  "distinct_cumulative": 193005,
+  "sextic_threshold": 32999,
+  "sextic_gap": 0,
+  "septic_threshold": 131072,
+  "septic_gap": [
+    32998,
+    131071
+  ],
+  "septic_gap_count": 98074,
+  "constant_checks": [
+    37,
+    18
+  ],
+  "sign_checks": [
+    7,
+    8
+  ],
+  "independent_certification": false,
+  "tests_pass": 11,
+  "python": "3.13.5",
+  "numpy": "2.3.5"
+}
