@@ -1,0 +1,1 @@
+Source-only checkpoint. Local CMIE-M4250000.zip SHA-256 ad09aab9c59e085302a3737f9e7205fa3c8b806bfbe2c23091efd8671f9d34b6, 5338577 bytes, 109 manifest entries, 110 archive entries. Fresh moments and 148830 witnesses local, not uploaded. Cumulative direct finite count 4250012; independent gates 0/8, no RH/GRH proof. Historical 98543 inconclusive cases not revisited.

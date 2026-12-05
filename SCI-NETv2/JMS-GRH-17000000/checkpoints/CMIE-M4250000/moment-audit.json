@@ -1,0 +1,24 @@
+{
+  "start": 277980,
+  "end": 287922,
+  "cross_grid_overlap": 9943,
+  "parent_overlap_each_pair": 21,
+  "widths": [
+    6.156104314595801e-56,
+    2.8025732501108278e-67
+  ],
+  "pruned": [
+    {
+      "pruned_real": 12098,
+      "pruned_boundary": 3024
+    },
+    {
+      "pruned_real": 15122,
+      "pruned_boundary": 3024
+    }
+  ],
+  "hashes": {
+    "window1024.json": "be6311b907f6dfec27bddfedf0514d394d33ceea67454b54b086a0770e2182e7",
+    "window1280.json": "d87e8f542783e651721e4d650f1b03159ca913cc992eddaa76ec5bf5e498bc7a"
+  }
+}
