@@ -1,0 +1,45 @@
+{
+  "checkpoint": "CERT18",
+  "classification": "PRODUCER_KERNEL_AND_AXIOM_AUDIT_PASS",
+  "workflow_run_id": 47582796045,
+  "workflow_job_id": 145870898921,
+  "workflow_commit": "9adc7b9235b3d3e6f9c4b392a4d921e118ce34d2",
+  "lean_version": "4.35.0",
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "build_jobs": 9050,
+  "dependency_revisions_verified": 9,
+  "axiom_declarations": 7,
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "cached_mathlib_files": 9031,
+  "independent_evaluator": false,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "limitations": [
+    "Mathlib cache used; full clean dependency source build not performed.",
+    "Finite theorem hypotheses are not globally discharged.",
+    "Compiler lint warnings present; external independent replay pending."
+  ],
+  "log_excerpt": [
+    "2026-12-05T23:30:57.2212517Z Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "2026-12-05T23:31:57.8519983Z Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "2026-12-05T23:32:05.3728500Z ⚠ [9047/9050] Built FiniteCertificate (3.6s)",
+    "2026-12-05T23:32:05.3729364Z warning: FiniteCertificate.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+    "2026-12-05T23:32:05.3730169Z warning: FiniteCertificate.lean:28:29: Variable name `a` is not explicitly referenced.",
+    "2026-12-05T23:32:05.3732949Z warning: FiniteCertificate.lean:28:35: Variable name `d` is not explicitly referenced.",
+    "2026-12-05T23:32:05.6729182Z ⚠ [9049/9050] Built FiniteRootTheorem (3.8s)",
+    "2026-12-05T23:32:05.6729889Z warning: FiniteRootTheorem.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+    "2026-12-05T23:32:05.6789470Z Build completed successfully (9050 jobs).",
+    "2026-12-05T23:32:08.8565496Z 'CMIE.negative_horner_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-05T23:32:08.8566107Z 'CMIE.exact_horner_scale' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-05T23:32:08.8566620Z 'CMIE.positive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-05T23:32:08.8567137Z 'CMIE.negative_witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-05T23:32:08.8567688Z 'CMIE.separated_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-05T23:32:08.8568179Z 'CMIE.sign_change_open' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-05T23:32:08.8568749Z 'CMIE.finite_negative_roots' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-05T23:32:09.0570751Z Seven declaration axiom allowlist checks passed; producer CI only."
+  ]
+}
