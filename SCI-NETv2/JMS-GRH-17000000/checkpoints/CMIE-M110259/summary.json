@@ -1,0 +1,72 @@
+{
+  "checkpoint": "M0.110259",
+  "parent": "M0.110150",
+  "fresh_integration": false,
+  "moments_per_grid": 65543,
+  "finite_replay": {
+    "overlap": 65543,
+    "512": {
+      "11": {
+        "start": 5592,
+        "end": 65531,
+        "count": 59940,
+        "pass": 59940,
+        "failures": []
+      },
+      "12": {
+        "start": 5591,
+        "end": 65530,
+        "count": 59940,
+        "pass": 59940,
+        "failures": []
+      }
+    },
+    "640": {
+      "11": {
+        "start": 5592,
+        "end": 65531,
+        "count": 59940,
+        "pass": 59940,
+        "failures": []
+      },
+      "12": {
+        "start": 5591,
+        "end": 65530,
+        "count": 59940,
+        "pass": 59940,
+        "failures": []
+      }
+    }
+  },
+  "new_distinct": 119880,
+  "cumulative_direct_finite": 497841,
+  "tails": {
+    "10": {
+      "threshold": 65533,
+      "constant_checks": 14,
+      "sign_checks": 11,
+      "pass": true
+    },
+    "11": {
+      "threshold": 65532,
+      "constant_checks": 14,
+      "sign_checks": 12,
+      "pass": true
+    },
+    "12": {
+      "threshold": 131072,
+      "constant_checks": 14,
+      "sign_checks": 13,
+      "pass": true
+    }
+  },
+  "degree10_gap": 0,
+  "degree11_gap": 0,
+  "degree12_gap": [
+    65531,
+    131071
+  ],
+  "degree12_gap_count": 65541,
+  "tests_pass": 14,
+  "independent_certification": false
+}

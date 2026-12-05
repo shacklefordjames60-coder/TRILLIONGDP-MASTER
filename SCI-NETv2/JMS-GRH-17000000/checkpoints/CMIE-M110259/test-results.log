@@ -1,0 +1,19 @@
+test_bad_scope (test_checkpoint.Tests.test_bad_scope) ... ok
+test_caps (test_checkpoint.Tests.test_caps) ... ok
+test_consistent_caps (test_checkpoint.Tests.test_consistent_caps) ... ok
+test_counts (test_checkpoint.Tests.test_counts) ... ok
+test_fraction_replay (test_checkpoint.Tests.test_fraction_replay) ... ok
+test_overlap (test_checkpoint.Tests.test_overlap) ... ok
+test_parent_grid_hashes (test_checkpoint.Tests.test_parent_grid_hashes) ... ok
+test_recorded_full_replay (test_checkpoint.Tests.test_recorded_full_replay) ... ok
+test_scope (test_checkpoint.Tests.test_scope) ... ok
+test_small_expansion (test_checkpoint.Tests.test_small_expansion) ... ok
+test_tail10 (test_checkpoint.Tests.test_tail10) ... ok
+test_tail11 (test_checkpoint.Tests.test_tail11) ... ok
+test_tail12 (test_checkpoint.Tests.test_tail12) ... ok
+test_variance (test_checkpoint.Tests.test_variance) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 23.153s
+
+OK

@@ -1,0 +1,1 @@
+Source-only checkpoint. Complete local archive CMIE-M110259.zip SHA256 26d916dbd70142f33cd3d4c69f2a0c77734c48c672a196b269d63212db3966ff. Inherited grids, witnesses and exact tail result JSON remain in local archive. 14 regression tests passed. Conditional degree-ten and eleven coverage reconciliation; degree-twelve gap 65541. No independent certification, RH or GRH proof.
