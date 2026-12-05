@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.1.0",
+  "project": "JMS-GRH-17000000",
+  "checkpoint": "M8000000",
+  "register_date": "2026-12-05",
+  "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
+  "source_commit": "1e614f06014a961cdfbb0f6bb6aacbe8f7fb0e56",
+  "totals": {
+    "attempted_distinct": 8098555,
+    "passing_distinct": 8000012,
+    "inconclusive_distinct": 98543,
+    "duplicate_identities": 0,
+    "previous_passing": 6000002,
+    "new_passing": 2000010,
+    "milestone_target": 8000000,
+    "milestone_delta": 12,
+    "project_artifact_target": 17000000,
+    "remaining_by_count": 8999988,
+    "project_count_percent": 47.05889411764706,
+    "attempt_acceptance_percent": 98.78320268245385
+  },
+  "moment_coverage": {
+    "min_index": 0,
+    "max_index": 537922,
+    "continuous": true,
+    "cross_grid_overlaps": 538146,
+    "boundary_comparisons": 892
+  },
+  "batches": [
+    {
+      "batch": "CMIE-M1000000",
+      "moment_start": 0,
+      "moment_end": 65542,
+      "passing": 1015518,
+      "inconclusive": 98543,
+      "cumulative_passing": 1015518,
+      "cross_grid_overlaps": 65543,
+      "boundary_comparisons": 0
+    },
+    {
+      "batch": "CMIE-M1125000",
+      "moment_start": 65530,
+      "moment_end": 80000,
+      "passing": 115664,
+      "inconclusive": 0,
+      "cumulative_passing": 1131182,
+      "cross_grid_overlaps": 14471,
+      "boundary_comparisons": 52
+    },
+    {
+      "batch": "CMIE-M2000000",
+      "moment_start": 79980,
+      "moment_end": 140000,
+      "passing": 900000,
+      "inconclusive": 0,
+      "cumulative_passing": 2031182,
+      "cross_grid_overlaps": 60021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M3000000",
+      "moment_start": 139980,
+      "moment_end": 205000,
+      "passing": 975000,
+      "inconclusive": 0,
+      "cumulative_passing": 3006182,
+      "cross_grid_overlaps": 65021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M4100000",
+      "moment_start": 204980,
+      "moment_end": 278000,
+      "passing": 1095000,
+      "inconclusive": 0,
+      "cumulative_passing": 4101182,
+      "cross_grid_overlaps": 73021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M4250000",
+      "moment_start": 277980,
+      "moment_end": 287922,
+      "passing": 148830,
+      "inconclusive": 0,
+      "cumulative_passing": 4250012,
+      "cross_grid_overlaps": 9943,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "initial",
+      "moment_start": 287902,
+      "moment_end": 307922,
+      "passing": 300000,
+      "inconclusive": 0,
+      "cumulative_passing": 4550012,
+      "cross_grid_overlaps": 20021,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "batch01",
+      "moment_start": 307902,
+      "moment_end": 356255,
+      "passing": 724995,
+      "inconclusive": 0,
+      "cumulative_passing": 5275007,
+      "cross_grid_overlaps": 48354,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "batch02",
+      "moment_start": 356235,
+      "moment_end": 404588,
+      "passing": 724995,
+      "inconclusive": 0,
+      "cumulative_passing": 6000002,
+      "cross_grid_overlaps": 48354,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch01",
+      "moment_start": 404568,
+      "moment_end": 449032,
+      "passing": 666660,
+      "inconclusive": 0,
+      "cumulative_passing": 6666662,
+      "cross_grid_overlaps": 44465,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch02-fine",
+      "moment_start": 449012,
+      "moment_end": 493477,
+      "passing": 666675,
+      "inconclusive": 0,
+      "cumulative_passing": 7333337,
+      "cross_grid_overlaps": 44466,
+      "boundary_comparisons": 84
+    },
+    {
+      "batch": "CMIE-M8000000/batch03-fine",
+      "moment_start": 493457,
+      "moment_end": 537922,
+      "passing": 666675,
+      "inconclusive": 0,
+      "cumulative_passing": 8000012,
+      "cross_grid_overlaps": 44466,
+      "boundary_comparisons": 84
+    }
+  ],
+  "per_degree": {
+    "2": {
+      "passed": 537921,
+      "inconclusive": 0
+    },
+    "3": {
+      "passed": 537920,
+      "inconclusive": 0
+    },
+    "4": {
+      "passed": 537916,
+      "inconclusive": 3
+    },
+    "5": {
+      "passed": 537908,
+      "inconclusive": 10
+    },
+    "6": {
+      "passed": 537888,
+      "inconclusive": 29
+    },
+    "7": {
+      "passed": 537859,
+      "inconclusive": 57
+    },
+    "8": {
+      "passed": 537818,
+      "inconclusive": 97
+    },
+    "9": {
+      "passed": 537763,
+      "inconclusive": 151
+    },
+    "10": {
+      "passed": 523235,
+      "inconclusive": 220
+    },
+    "11": {
+      "passed": 523149,
+      "inconclusive": 305
+    },
+    "12": {
+      "passed": 523046,
+      "inconclusive": 407
+    },
+    "13": {
+      "passed": 522924,
+      "inconclusive": 528
+    },
+    "14": {
+      "passed": 522783,
+      "inconclusive": 668
+    },
+    "15": {
+      "passed": 522621,
+      "inconclusive": 829
+    },
+    "16": {
+      "passed": 510486,
+      "inconclusive": 12963
+    },
+    "17": {
+      "passed": 30416,
+      "inconclusive": 35110
+    },
+    "18": {
+      "passed": 18359,
+      "inconclusive": 47166
+    }
+  },
+  "unattempted_scope": {
+    "degrees_10_through_16": "65543-d <= n <= 80000-d",
+    "degrees_17_through_18": "n > 65542-d",
+    "degrees_above_18": "not included in direct aggregate"
+  },
+  "validation": {
+    "historical_manifest_checks_recorded": 585,
+    "checkpoint_manifest_checks_reverified": 317,
+    "recovered_batch_fraction_sample_evaluations_recorded": 2160,
+    "recovered_batch_full_replay_recorded": true,
+    "fresh_full_replay_this_update": true,
+    "fresh_integration_this_update": true,
+    "register_reconciliation_passed": true,
+    "parent_checkpoint_manifest_checks_reverified": 317,
+    "new_fraction_sample_evaluations": 2160,
+    "new_regression_tests_passed": 6,
+    "fresh_full_historical_replay": false
+  },
+  "certification": {
+    "independent_gates_approved": 0,
+    "independent_gates_total": 8,
+    "independently_certified_artifacts": 0,
+    "universal_hyperbolicity": "UNPROVED",
+    "hecke_23_grh": "UNPROVED",
+    "classical_rh": "UNPROVED"
+  },
+  "evidence": {
+    "archive": "CMIE-M8000000.zip",
+    "archive_sha256": "dade9b2781be5b202aad61b6da51d82568089c4fe4c4d1e7b5397aa0a3c8c7b4",
+    "summary_sha256": "c6e5d7ad8333c5d4b3b6ec8f90ff55ee621274be06444d4dbfc4c774cfa7b2e4",
+    "manifest_sha256": "98ce8d743db5c0af9cbb8c28ef0e583172b1dba6132b6561d3f72ed3ef79f4bf",
+    "parent_register_sha256": "ff0149cfbf215ccc0e1703fec628619db22bee1c959fefcb999934e73c37cf7a",
+    "numerical_archive_remote_status": "NOT_UPLOADED"
+  },
+  "limitations": [
+    "Counts are conditional on shared arithmetic enclosure premises; two grids are not independent implementations.",
+    "Inconclusive records are excluded from passing counts and are not counterexamples.",
+    "Only direct accepted degree-shift identities are counted; older analytical or derivative-implied claims are not added.",
+    "Artifact-count percentage is not proof or independent certification progress.",
+    "Only completed new windows count; superseded coarse-grid trials are excluded in their entirety.",
+    "Historical uniqueness and overlap totals are inherited from the prior audit; the parent manifest was freshly verified, not every historical witness replayed."
+  ],
+  "source_commit_role": "verified parent register commit; the new checkpoint commit is recorded separately on GitHub"
+}
