@@ -1,0 +1,8 @@
+test_bad_start (test_window.TestWindow.test_bad_start) ... ok
+test_exact_nonzero_start (test_window.TestWindow.test_exact_nonzero_start) ... ok
+test_zero_node (test_window.TestWindow.test_zero_node) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK

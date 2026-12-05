@@ -1,0 +1,19 @@
+{
+  "start": 65530,
+  "end": 80000,
+  "new_window_size": 14471,
+  "cross_grid_overlap": 14471,
+  "parent_overlap_each_pair": 13,
+  "parent_hashes": {
+    "grid512.json": "6af6704c3d4ece1fc077338f7989f63c8e7e0613e365b798365744f67b530a03",
+    "grid640.json": "fd93de7ea413126dd0a5391eb54c964d01f3fa55e64020eb37f6492eff8c1b85"
+  },
+  "new_grid_sha256": {
+    "window640.json": "6954931a1da26534510cf865b69bec133e85c20087db3917194c9b1b38c252ca",
+    "window768.json": "ce6d76e05da6aa4e85f86b7cbb78a7cc253a0bb77c04d7634a5d839e919300c6"
+  },
+  "max_relative_width_approx": [
+    1.0989529204539795e-37,
+    1.0442674121476184e-37
+  ]
+}

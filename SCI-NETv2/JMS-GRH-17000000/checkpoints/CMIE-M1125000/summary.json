@@ -1,0 +1,89 @@
+{
+  "parent_direct_count": 1015518,
+  "new_direct_count": 115664,
+  "cumulative_direct_count": 1131182,
+  "target": 1125000,
+  "target_excess": 6182,
+  "new_inconclusive": 0,
+  "new_full_replay": true,
+  "new_fraction_samples": 208,
+  "fresh_integration": true,
+  "independent_certification": false,
+  "degree_counts": [
+    {
+      "degree": 2,
+      "start": 65541,
+      "end": 79998,
+      "passed_both": 14458,
+      "inconclusive": 0
+    },
+    {
+      "degree": 3,
+      "start": 65540,
+      "end": 79997,
+      "passed_both": 14458,
+      "inconclusive": 0
+    },
+    {
+      "degree": 4,
+      "start": 65539,
+      "end": 79996,
+      "passed_both": 14458,
+      "inconclusive": 0
+    },
+    {
+      "degree": 5,
+      "start": 65538,
+      "end": 79995,
+      "passed_both": 14458,
+      "inconclusive": 0
+    },
+    {
+      "degree": 6,
+      "start": 65537,
+      "end": 79994,
+      "passed_both": 14458,
+      "inconclusive": 0
+    },
+    {
+      "degree": 7,
+      "start": 65536,
+      "end": 79993,
+      "passed_both": 14458,
+      "inconclusive": 0
+    },
+    {
+      "degree": 8,
+      "start": 65535,
+      "end": 79992,
+      "passed_both": 14458,
+      "inconclusive": 0
+    },
+    {
+      "degree": 9,
+      "start": 65534,
+      "end": 79991,
+      "passed_both": 14458,
+      "inconclusive": 0
+    }
+  ],
+  "moment_audit": {
+    "start": 65530,
+    "end": 80000,
+    "new_window_size": 14471,
+    "cross_grid_overlap": 14471,
+    "parent_overlap_each_pair": 13,
+    "parent_hashes": {
+      "grid512.json": "6af6704c3d4ece1fc077338f7989f63c8e7e0613e365b798365744f67b530a03",
+      "grid640.json": "fd93de7ea413126dd0a5391eb54c964d01f3fa55e64020eb37f6492eff8c1b85"
+    },
+    "new_grid_sha256": {
+      "window640.json": "6954931a1da26534510cf865b69bec133e85c20087db3917194c9b1b38c252ca",
+      "window768.json": "ce6d76e05da6aa4e85f86b7cbb78a7cc253a0bb77c04d7634a5d839e919300c6"
+    },
+    "max_relative_width_approx": [
+      1.0989529204539795e-37,
+      1.0442674121476184e-37
+    ]
+  }
+}
