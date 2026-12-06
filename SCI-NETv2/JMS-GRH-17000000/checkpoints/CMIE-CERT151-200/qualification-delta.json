@@ -1,0 +1,144 @@
+{
+  "checkpoint": "CERT151-200",
+  "parent_commit": "cf0ebfa1fab519e52e4772d572fe860eb2498476",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "moment_blocks": [
+    {
+      "indices": [
+        0,
+        8000
+      ],
+      "precision_bits": 2304,
+      "grids": [
+        1024,
+        2048
+      ],
+      "enclosures": 16002,
+      "cross_grid_intersections": 8001,
+      "parent_overlap_comparisons": 20004,
+      "historical_overlap_comparisons": 32004
+    },
+    {
+      "indices": [
+        0,
+        5000
+      ],
+      "precision_bits": 4096,
+      "grid": 4096,
+      "enclosures": 5001,
+      "triple_intersections": 5001,
+      "coarse_grid_comparisons": 10002,
+      "historical_overlap_comparisons": 10002,
+      "width_upper": "6.82082454e-1229"
+    },
+    {
+      "indices": [
+        0,
+        10000
+      ],
+      "precision_bits": 2304,
+      "grids": [
+        1024,
+        2048
+      ],
+      "enclosures": 20002,
+      "cross_grid_intersections": 10001,
+      "parent_overlap_comparisons": 32004,
+      "historical_overlap_comparisons": 40004,
+      "widths": {
+        "1024": "1.13852454e-334",
+        "2048": "5.97030740e-684"
+      }
+    }
+  ],
+  "regions": [
+    {
+      "T": 260,
+      "degree": 6000,
+      "interpolation_degree": 95,
+      "blocks": 522,
+      "segments": 1432,
+      "winding": 355,
+      "brackets": 355,
+      "conditional": true,
+      "uniform_error": "3.446622776e-203",
+      "min_margin": "1.7909628696979923e-177"
+    },
+    {
+      "T": 300,
+      "status": "ORIGINAL_INCONCLUSIVE",
+      "reason": "unresolved contour segment 000100110000111111"
+    },
+    {
+      "T": 400,
+      "degree": 10000,
+      "interpolation_degree": 79,
+      "blocks": 802,
+      "segments": 2420,
+      "winding": 602,
+      "initial_brackets": 600,
+      "refined_brackets": 602,
+      "refinement_grid": 16,
+      "conditional": true,
+      "uniform_error": "1.447926640e-406",
+      "disk_error": "3.759312114e-384",
+      "min_margin": "1.7975211826466577e-273",
+      "real_sign_input": "4096-bit 1/4096 grid"
+    }
+  ],
+  "new_distinct_regional_zeros": 264,
+  "cubic_jensen_replay": 7998,
+  "solid_order3_replay": 7999,
+  "all_index_cubic_reduction": "reciprocal square-root deficit difference strictly less than one; universal inequality unproved",
+  "new_higher_order_solid_minors": 174,
+  "orders": [
+    21,
+    22,
+    23,
+    24
+  ],
+  "cumulative_higher_order_solid_minors": 7875,
+  "new_skew_schur": 7239,
+  "cumulative_skew_schur": 16300,
+  "ordinary_schur_unchanged": 28628,
+  "formal": {
+    "comparison_run": 47592930109,
+    "comparison_job": 145903232544,
+    "initial_integral_run": 47593269726,
+    "initial_integral_status": "FAIL_REWRITE_TACTIC",
+    "corrected_integral_run": 47593615980,
+    "corrected_integral_job": 145905436110,
+    "corrected_commit": "14482d681b07caf239ff08cbc0f1029674ac9086",
+    "new_declarations": 6,
+    "cumulative_audited_declarations": 17,
+    "status": "PASS_PRODUCER_CI_ALGEBRA_AND_NONSTRICT_INTEGRAL_EXPLICIT_PREMISES",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "analytic_kernel_premises_fully_formalized": false,
+    "uncached_source_build": "IN_PROGRESS_NOT_CONFIRMED"
+  },
+  "tests": {
+    "new": 20,
+    "inherited": 16,
+    "total_fresh": 36,
+    "failed": 0
+  },
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "production_authorization": false,
+  "all_index_cubic": "UNPROVED",
+  "PF3": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "local_archive_sha256": "80463f239c540eaed128ff39b02a877e11af8ea804d086058e563c171aa31202",
+  "local_archive_bytes": 34653240,
+  "local_archive_manifest_entries": 71,
+  "local_archive_zip_entries": 72,
+  "archive_remote_status": "NOT_UPLOADED"
+}
