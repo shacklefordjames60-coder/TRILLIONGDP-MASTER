@@ -1,7 +1,7 @@
 {
-  "schema_version": "2.4.0",
+  "schema_version": "2.5.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT51-100",
+  "checkpoint": "CERT110-150",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -352,7 +352,7 @@
     "register_reconciliation_passed": true,
     "parent_checkpoint_manifest_checks_reverified": 160,
     "new_fraction_sample_evaluations": 0,
-    "new_regression_tests_passed": 41,
+    "new_regression_tests_passed": 16,
     "fresh_full_historical_replay": false,
     "final_historical_record_recount": true,
     "historical_archive_manifest_entries_verified": 2132,
@@ -445,7 +445,15 @@
       "positive": 5868,
       "structural_zero": 812
     },
-    "cert59_registry_tests_passed": 21
+    "cert59_registry_tests_passed": 21,
+    "cert110_150_total_fresh_regression_tests": 57,
+    "cert112_fresh_moment_enclosures": 10002,
+    "cert112_archive_overlaps": 20004,
+    "cert110_regional_count": 338,
+    "cert141_142_solid_minors_passed": 958,
+    "cert143_schur_minors_passed": 16897,
+    "cert144_skew_minors_passed": 9061,
+    "cert131_135_new_formal_declarations_passed": 4
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -457,8 +465,9 @@
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
     "external_peer_review": "NOT_OBTAINED",
     "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED",
-    "hecke23_regional_completeness": "CONDITIONAL_T200_257_SIMPLE_REAL_ZEROS_TWO_MPFR_GRIDS",
-    "hecke23_PF2": "CLASSICAL_PRODUCER_DERIVATION_FOR_SPECIFIED_KERNEL_NOT_FORMALIZED_OR_REVIEWED"
+    "hecke23_regional_completeness": "CONDITIONAL_T250_338_SIMPLE_REAL_ZEROS_TWO_MPFR_GRIDS",
+    "hecke23_PF2": "CLASSICAL_PRODUCER_DERIVATION_FOR_SPECIFIED_KERNEL_NOT_FORMALIZED_OR_REVIEWED",
+    "hecke23_all_index_quadratic_Jensen": "CLASSICAL_INTERVAL_ASSISTED_PRODUCER_DERIVATION_NOT_FORMALIZED_OR_REVIEWED"
   },
   "evidence": {
     "archive": "CMIE-CERT01-08.zip",
@@ -500,7 +509,8 @@
     "CERT25–30: producer-side conditional T100 regional completeness and 320-digit moment reproduction through index 800; finite PF2 proof, no PF-infinity. Uncached formal build unconfirmed. Synthetic authenticated snapshots are simulation-only. New source and numerical evidence package local only; external acceptance absent.",
     "CERT31–40: producer conditional contour completeness through T150 uses single fresh 1024 grid; separate 2048 grid overlap passed but intersection contour not rerun. T200 preflight inconclusive. Finite contiguous and Schur minors do not establish PF-infinity. Uncached Lean source build unconfirmed; simulation recovery only, external approval absent. Key new source scripts, gate assessment and summaries committed; full local archive not transferred.",
     "CERT41–50: T150 replay and T170 extension used two parent 480-digit grids; new 640-digit samples cover indices 0–32 and sparse 2001 only. Full 0–2000 integrations stopped incomplete. T200 preflight inconclusive. Generic PF2-to-PF3 propagation refuted, not Hecke GRH. Uncached Lean source build unconfirmed. Process-death and rotation tests are simulation only. Full archive local, no independent approval.",
-    "CERT51–100: native MPFR directed 2304-bit moment blocks through 3000 share inherited kernel/strip premises; T200 conditional contour passed, higher heights 220–300 preflights only. Classical all-index PF2 derivation does not establish PF-infinity or global RH/GRH. Uncached Lean source build unconfirmed. Persistent registry rotation/history is simulation only. Full numerical and source package local; independent acceptance absent."
+    "CERT51–100: native MPFR directed 2304-bit moment blocks through 3000 share inherited kernel/strip premises; T200 conditional contour passed, higher heights 220–300 preflights only. Classical all-index PF2 derivation does not establish PF-infinity or global RH/GRH. Uncached Lean source build unconfirmed. Persistent registry rotation/history is simulation only. Full numerical and source package local; independent acceptance absent.",
+    "CERT110–150: 5000-index native MPFR two-grid arithmetic; T250 regional result used previous 3000-index two-grid intersection and block-specific contour bounds. New all-index quadratic Jensen argument remains unformalized at its analytic premises and externally unreviewed. Four new algebra declarations passed producer Lean CI. Universal PF3/PF-infinity, global RH/GRH, independent acceptance, and clean source build remain unresolved. Full evidence package local only; summaries and selected source files synchronized. CERT101–109 not assigned in this requested cycle."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -1248,5 +1258,162 @@
     "local_archive_zip_entries": 60,
     "archive_remote_status": "NOT_UPLOADED",
     "source_package_remote_status": "LOCAL_ONLY"
+  },
+  "qualification_extension_CERT110_150": {
+    "checkpoint": "CERT110-150",
+    "parent_commit": "d5a7538bc125b6c886339d4d21aee67f0a48ca05",
+    "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+    "requested_checkpoint_count": 41,
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "parent_manifest_entries_verified": 59,
+    "parent_zip_entries_verified": 60,
+    "moment_reproduction": {
+      "indices": [
+        0,
+        5000
+      ],
+      "precision_bits": 2304,
+      "backend": "MPFR 4.2.2",
+      "grids": [
+        1024,
+        2048
+      ],
+      "enclosures": 10002,
+      "cross_grid_intersections": 5001,
+      "historical_overlap_comparisons": 20004,
+      "parent_overlap_comparisons": 12004,
+      "relative_width_upper_approx": {
+        "1024": "2.8934889e-341",
+        "2048": "9.6642939e-690"
+      }
+    },
+    "regions": [
+      {
+        "T": 220,
+        "degree": 6000,
+        "interpolation_degree": 239,
+        "blocks": 442,
+        "segments": 1168,
+        "winding": 289,
+        "real_brackets": 289,
+        "conditional": true,
+        "uniform_error_approx": "3.001e-257",
+        "min_margin_approx": "3.678087831272312e-150"
+      },
+      {
+        "T": 250,
+        "degree": 6000,
+        "interpolation_degree": 111,
+        "blocks": 502,
+        "segments": 1364,
+        "winding": 338,
+        "real_brackets": 338,
+        "conditional": true,
+        "uniform_error_approx": "3.598586496742707e-226",
+        "min_margin_approx": "2.5343645748254605e-170",
+        "local_component_error_scope": "block-specific; no comparison of global max error with global min margin"
+      }
+    ],
+    "contour_inputs": "CERT100 3000 moment two-grid intersection",
+    "new_distinct_regional_zeros": 81,
+    "all_index_quadratic_Jensen": "CLASSICAL_INTERVAL_ASSISTED_PRODUCER_DERIVATION_NOT_FORMALIZED_OR_REVIEWED",
+    "fourth_derivative": {
+      "interval": [
+        "13/10",
+        "18/5"
+      ],
+      "grid": 100,
+      "intervals": 230,
+      "truncation": 24,
+      "max_upper_exact": "-108726926090539294625094496192963071/50000000000000000000000000000000000"
+    },
+    "order_three_solid_replay": {
+      "offsets": [
+        0,
+        4998
+      ],
+      "attempted": 4999,
+      "passed": 4999,
+      "inconclusive": 0,
+      "overlaps_prior_checks": true
+    },
+    "solid_minors": {
+      "orders": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "attempted": 958,
+      "first_positive": 728,
+      "first_inconclusive": 230,
+      "refined_positive": 230,
+      "final_positive": 958,
+      "cumulative_higher_order_reported": 7701
+    },
+    "ordinary_schur": {
+      "weights": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "new_passed": 16897,
+      "cumulative": 28628
+    },
+    "skew_schur": {
+      "outer_weights": [
+        5,
+        16
+      ],
+      "inner_weights": [
+        1,
+        4
+      ],
+      "passed": 9061
+    },
+    "formal": {
+      "workflow_run": 47590577941,
+      "workflow_job": 145895755238,
+      "source_commit": "b210385d5171c8857c9c069b4baded24927b4fc1",
+      "workflow_commit": "65dee5cfc60eef373ce5cdd4b6bf878c9a20ebd6",
+      "new_declarations": 4,
+      "total_declarations": 11,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "PASS_PRODUCER_CI_ALGEBRA_ONLY",
+      "analytic_moment_premises_formalized": false,
+      "uncached_source": "IN_PROGRESS_NOT_CONFIRMED"
+    },
+    "sign_replay": {
+      "T220": 289,
+      "T250": 338,
+      "backend": "pure Python integer Horner",
+      "scope": "sign brackets, structural checks, local bound and reflection checks, not full independent contour replay"
+    },
+    "tests": {
+      "new": 16,
+      "inherited": 41,
+      "total_fresh": 57,
+      "failed": 0
+    },
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "production_authorization": false,
+    "PF3": "UNPROVED",
+    "PF_infinity": "UNPROVED",
+    "classical_rh": "UNPROVED",
+    "global_grh": "UNPROVED",
+    "full_historical_replay": "NOT_RUN",
+    "external_acceptance": "NOT_OBTAINED",
+    "local_archive_sha256": "f33970f59befb5cbff61c73e667cb88e7caa83164ad0963e2fd27eae37f20217",
+    "local_archive_bytes": 51822068,
+    "local_archive_manifest_entries": 64,
+    "local_archive_zip_entries": 65,
+    "numerical_archive_remote_status": "NOT_UPLOADED"
   }
 }
