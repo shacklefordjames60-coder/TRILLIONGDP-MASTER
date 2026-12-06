@@ -1,7 +1,7 @@
 {
-  "schema_version": "3.6.0",
+  "schema_version": "3.7.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CMIE-ANALYTIC-A11-A40_CONDITIONAL_CUBIC_PROOF_CANDIDATE_NOT_CERTIFIED",
+  "checkpoint": "CMIE-ANALYTIC-A41-A60_CONDITIONAL_QUARTIC_PROOF_CANDIDATE_NOT_CERTIFIED",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -509,7 +509,11 @@
     "analytic_a11_a40_cubic_replay_passed": 159998,
     "analytic_a11_a40_tail_start": 150000,
     "analytic_a11_a40_tail_overlap": 9998,
-    "analytic_a11_a40_new_formal_declarations_passed": 2
+    "analytic_a11_a40_new_formal_declarations_passed": 2,
+    "analytic_a41_a60_quartic_replay_passed": 159997,
+    "analytic_a41_a60_tail_start": 150000,
+    "analytic_a41_a60_tail_overlap": 9997,
+    "analytic_a41_a60_new_formal_declarations_passed": 2
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -577,7 +581,8 @@
     "CERT751–1500 remediation 02: contiguous moments through 96000 and sparse target index160000 only; T1064 contiguous conditional count1930, separate T1492–1500 conditional count19, gap remains unverified. New rational Poisson alias bound relies on classical analytical premises. No new Lean declarations, no independent acceptance. Full archive separately downloadable; CERT1001–1500 not individually executed.",
     "CERT751–1500 remediation 03 closes the finite contour T1500 and moment index160000 objectives; inherited bounded order150 target remains passed. All new contour paths replayed with shared coefficients and premises; not independent regeneration. No new Lean declarations; universal positivity, full historical independent replay and independent approval remain open. CERT1001–1500 not individually executed. Full archive separate from GitHub.",
     "Analytical A01–A10: existing moment intervals replayed at all 159998 finite cubic shifts; reciprocal-deficit increments enclosed strictly between 1 and 2 on that domain only. Algebraic sufficient condition and tilted-kernel reduction derived; all-index kernel-specific inequality unproved. Three additional Lean algebra declarations passed producer CI. No new integration, historical distinct configurations, independent approval or RH/GRH proof. Earlier finite numerical objectives inherited.",
-    "Analytical A11–A40: explicit derivative bounds for the specified eta-product kernel yield a producer large-index cubic proof candidate from n=150000. The fresh finite arithmetic replay through n=159997 overlaps 9998 shifts. The combined all-index degree-three claim is conditional on the archived moment enclosures and review of the classical analytical argument. The two new Lean declarations verify only a scaled algebraic inequality and gap-free logical coverage, not the analytical or quadrature premises. The stronger reciprocal increment bound remains unproved and is unnecessary for this route. No new historical configurations or independent approval; RH/GRH and PF-infinity remain unproved."
+    "Analytical A11–A40: explicit derivative bounds for the specified eta-product kernel yield a producer large-index cubic proof candidate from n=150000. The fresh finite arithmetic replay through n=159997 overlaps 9998 shifts. The combined all-index degree-three claim is conditional on the archived moment enclosures and review of the classical analytical argument. The two new Lean declarations verify only a scaled algebraic inequality and gap-free logical coverage, not the analytical or quadrature premises. The stronger reciprocal increment bound remains unproved and is unnecessary for this route. No new historical configurations or independent approval; RH/GRH and PF-infinity remain unproved.",
+    "A41–A60: same-producer cubic audit found no blocking error. Stronger truncated curvature and fourth-cumulant estimates give an explicit quartic tail proof candidate from n=150000. The fresh finite direct sign replay through n=159996 overlaps 9997 shifts; all-index quartic claim remains conditional on archived quadrature enclosures and analytical review. Two Lean declarations verify only algebraic sign implications, not full analysis. No new moment integrations or distinct historical configurations, independent approval or RH/GRH proof. Full evidence archive separate."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -2658,5 +2663,83 @@
     "RH": "UNPROVED",
     "GRH": "UNPROVED",
     "PF_infinity": "UNPROVED"
+  },
+  "qualification_extension_ANALYTIC_A41_A60": {
+    "checkpoint": "CMIE-ANALYTIC-A41-A60",
+    "parent_commit": "19c6bca39c7364ad9463a5e97ecb84aa4a06f684",
+    "classification": "CONDITIONAL_ALL_INDEX_QUARTIC_PROOF_CANDIDATE_NOT_CERTIFIED",
+    "analytical_tail_start": 150000,
+    "finite_replay": {
+      "passed": 159997,
+      "direct_sign_pass": 159997,
+      "hermite_fallback_pass": 0,
+      "shifts": [
+        0,
+        159996
+      ],
+      "tail_overlap": 9997,
+      "scale_digits": 50,
+      "minimum_direct_lower_integer": [
+        "7874157031564010060271295196519291269680",
+        "15749656166971226550137876661946517451653",
+        "2480218104973961536481503986760"
+      ],
+      "source_files": 20,
+      "archives": 5,
+      "intersections": 160010,
+      "joins": [
+        40000,
+        42000,
+        80000,
+        82000,
+        84000,
+        88000,
+        96000,
+        112000,
+        136000
+      ]
+    },
+    "fixed_rational_checks_passed": 23,
+    "inherited_fixed_rational_checks_passed": 22,
+    "parent_archive_manifest_checks": 24,
+    "parent_archive_zip_entries": 25,
+    "tests": {
+      "passed": 8,
+      "failed": 0,
+      "initial_errors": 1,
+      "seeded_interval_cases": 1500
+    },
+    "formal": {
+      "workflow_run": 47673670386,
+      "workflow_job": 146158394148,
+      "workflow_commit": "9d90aae0d231d1f746e91415d68bce2b95e6da43",
+      "source_commit": "590fea8f3aafa88d014ac20c3361fac7dbff93f7",
+      "lean_version": "4.35.0",
+      "new_declarations": 2,
+      "cumulative_producer_audits": 31,
+      "status": "PASS_PRODUCER_CI_ALGEBRA_ONLY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "cubic_audit": "NO_BLOCKING_ERROR_IDENTIFIED_PRODUCER_REVIEW_ONLY",
+    "all_index_cubic": "INHERITED_CONDITIONAL_PROOF_CANDIDATE",
+    "all_index_quartic": "PRODUCER_PROOF_CANDIDATE_CONDITIONAL_ON_ARCHIVED_ENCLOSURES_AND_ANALYTIC_REVIEW",
+    "new_quadrature_regeneration": false,
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "RH": "UNPROVED",
+    "GRH": "UNPROVED",
+    "PF_infinity": "UNPROVED",
+    "checkpoint_scope": "20 grouped identifiers, not 20 distinct executed tests",
+    "local_archive_sha256": "9cdd2952d06a90fbef21362179273fb43e3825788e4e0460bbda900f7091bcc5",
+    "local_archive_bytes": 22009,
+    "local_archive_manifest_entries": 19,
+    "local_archive_zip_entries": 20,
+    "archive_remote_status": "NOT_UPLOADED"
   }
 }
