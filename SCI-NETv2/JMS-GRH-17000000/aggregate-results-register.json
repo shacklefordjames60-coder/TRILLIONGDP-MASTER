@@ -1,7 +1,7 @@
 {
-  "schema_version": "2.8.0",
+  "schema_version": "2.9.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT301-450",
+  "checkpoint": "CERT451-600",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -352,7 +352,7 @@
     "register_reconciliation_passed": true,
     "parent_checkpoint_manifest_checks_reverified": 160,
     "new_fraction_sample_evaluations": 0,
-    "new_regression_tests_passed": 16,
+    "new_regression_tests_passed": 14,
     "fresh_full_historical_replay": false,
     "final_historical_record_recount": true,
     "historical_archive_manifest_entries_verified": 2132,
@@ -473,7 +473,14 @@
     "cert310_regional_count": 1018,
     "cert350_quartic_passed": 39997,
     "cert360_solid_minors_passed": 145,
-    "cert380_new_formal_declarations_passed": 2
+    "cert380_new_formal_declarations_passed": 2,
+    "cert475_contiguous_regional_count": 1020,
+    "cert475_disconnected_regional_count": 1,
+    "cert500_sparse_index": 80000,
+    "cert525_quintic_passed": 39996,
+    "cert525_sextic_passed": 39995,
+    "cert550_solid_minors_passed": 470,
+    "cert575_new_formal_declarations_passed": 0
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -485,7 +492,7 @@
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
     "external_peer_review": "NOT_OBTAINED",
     "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED",
-    "hecke23_regional_completeness": "CONDITIONAL_T620_1018_SIMPLE_REAL_ZEROS_WITH_FULL_ALTERNATE_ARITHMETIC_REPLAY_OF_T600_620_INCREMENT",
+    "hecke23_regional_completeness": "CONDITIONAL_T621_1020_SIMPLE_REAL_ZEROS_PLUS_DISCONNECTED_999_1000_ONE_ZERO_GAP_UNVERIFIED",
     "hecke23_PF2": "CLASSICAL_PRODUCER_DERIVATION_FOR_SPECIFIED_KERNEL_NOT_FORMALIZED_OR_REVIEWED",
     "hecke23_all_index_quadratic_Jensen": "CLASSICAL_INTERVAL_ASSISTED_PRODUCER_DERIVATION_NOT_FORMALIZED_OR_REVIEWED"
   },
@@ -533,7 +540,8 @@
     "CERT110–150: 5000-index native MPFR two-grid arithmetic; T250 regional result used previous 3000-index two-grid intersection and block-specific contour bounds. New all-index quadratic Jensen argument remains unformalized at its analytic premises and externally unreviewed. Four new algebra declarations passed producer Lean CI. Universal PF3/PF-infinity, global RH/GRH, independent acceptance, and clean source build remain unresolved. Full evidence package local only; summaries and selected source files synchronized. CERT101–109 not assigned in this requested cycle.",
     "CERT151–200: native MPFR two-grid 10000-index reproduction, finer 4096-bit grid through 5000. T400 conditional completeness after 1/16 sign refinement, full independent complex replay pending. Six new formal declarations checked in producer Lean CI; analytic kernel premises and strictness remain unformalized. Universal cubic/PF3/PF-infinity, RH/global GRH, uncached source build and independent acceptance remain open. Full local numerical archive not uploaded.",
     "CERT201–300: two-grid MPFR moment reproduction through 20000, new 6144-bit widened-strip grid through 8000. T600 conditional count combines prior T400 and new incremental T400–600 region; independent complex replay pending. Rational cubic sufficient condition passed 19998 shifts but remains unproved universally. Two new formal declarations checked with explicit premises. Full historical independent replay, uncached source build, global RH/GRH, unrestricted positivity and independent acceptance remain open. Full archive not uploaded.",
-    "CERT301–450: 40000-index two-grid MPFR reproduction, 8192-bit sample 0–128 only. T620 extension and full pure-Python arithmetic replay share inherited premises. T1000 remains unverified. 39997 finite quartic checks and 145 bounded order31–40 minors passed; unrestricted positivity unproved. Original uncached source build and separate checker passed, two generic quartic algebra declarations passed; full analytic premises and independent review remain unresolved. Full evidence archive local. Checkpoints grouped, not 150 independently executed tests."
+    "CERT301–450: 40000-index two-grid MPFR reproduction, 8192-bit sample 0–128 only. T620 extension and full pure-Python arithmetic replay share inherited premises. T1000 remains unverified. 39997 finite quartic checks and 145 bounded order31–40 minors passed; unrestricted positivity unproved. Original uncached source build and separate checker passed, two generic quartic algebra declarations passed; full analytic premises and independent review remain unresolved. Full evidence archive local. Checkpoints grouped, not 150 independently executed tests.",
+    "CERT451–600: direct Fourier local Taylor certificates at 620–621 and separately 999–1000; the 621–999 gap is unverified, no cumulative T1000 count. Dense 80000 integrations timed out; sparse 80000 two-grid overlap only, historical local archive ends at 65542. Finite quintic/sextic Hermite and bounded order41–60 solid minors passed; unrestricted positivity remains unproved. No new formal declarations or independent acceptance. Full numerical archive local. Checkpoints grouped, not 150 independent tests."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -1833,5 +1841,123 @@
     "local_archive_zip_entries": 81,
     "archive_remote_status": "NOT_UPLOADED",
     "checkpoint_scope": "150 grouped identifiers, not 150 distinct executed tests"
+  },
+  "qualification_extension_CERT451_600": {
+    "checkpoint": "CERT451-600",
+    "parent_commit": "db87c6a9fe7ab4eae5fe8cb2d2fbca48ff3a0de5",
+    "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "parent_archive_manifest_checks": 80,
+    "parent_archive_zip_entries": 81,
+    "contiguous_moment_coverage": [
+      0,
+      40000
+    ],
+    "dense_80000_attempts": "TIMED_OUT_NO_COMPLETE_OUTPUT",
+    "sparse_moment": {
+      "index": 80000,
+      "precision_bits": 1536,
+      "grids": [
+        512,
+        1024
+      ],
+      "fresh_enclosures": 2,
+      "cross_grid_intersections": 1,
+      "relative_widths_approx": [
+        "4.47251305e-65",
+        "1.44859395e-321"
+      ],
+      "historical_overlap_comparisons": 0,
+      "local_historical_archive_max_index": 65542
+    },
+    "direct_fourier": {
+      "precision_bits": 4096,
+      "grid": 1024,
+      "cutoff": 8,
+      "nonzero_pointwise_samples": 5,
+      "prior_m0_overlaps": 3,
+      "prior_T620_component_overlaps": 4,
+      "conditional": true
+    },
+    "local_contours": [
+      {
+        "L": 620,
+        "T": 621,
+        "degree": 192,
+        "segments": 11,
+        "winding": 2,
+        "real_brackets": 2,
+        "uniform_error_approx": "9.56104707922e-523",
+        "min_margin_approx": "3.79477398898e-423",
+        "conditional": true
+      },
+      {
+        "L": 999,
+        "T": 1000,
+        "degree": 192,
+        "segments": 19,
+        "winding": 1,
+        "real_brackets": 1,
+        "uniform_error_approx": "6.18170989728e-749",
+        "min_margin_approx": "1.96160850903e-684",
+        "conditional": true
+      }
+    ],
+    "contiguous_regional_count": 1020,
+    "contiguous_height": 621,
+    "disconnected_region_count": 1,
+    "new_distinct_regional_zeros": 3,
+    "unverified_gap": [
+      621,
+      999
+    ],
+    "full_T1000": "NOT_VERIFIED",
+    "quintic": {
+      "attempted": 39996,
+      "positive_Hermite": 39996,
+      "inconclusive": 0,
+      "universal": "UNPROVED"
+    },
+    "sextic": {
+      "attempted": 39995,
+      "positive_Hermite": 39995,
+      "inconclusive": 0,
+      "universal": "UNPROVED"
+    },
+    "solid_minors": {
+      "orders": [
+        41,
+        60
+      ],
+      "input_max_index": 72,
+      "new_positive": 470,
+      "cumulative": 8625,
+      "total_replayed_orders_2_60": 2537,
+      "scale_digits": 2200
+    },
+    "formal": {
+      "new_declarations": 0,
+      "cumulative_producer_audits": 21,
+      "original_uncached_source": "INHERITED_PASS"
+    },
+    "tests": {
+      "new": 14,
+      "passed": 14,
+      "failed": 0
+    },
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "production_authorization": false,
+    "PF_infinity": "UNPROVED",
+    "classical_rh": "UNPROVED",
+    "global_grh": "UNPROVED",
+    "full_historical_replay": "NOT_RUN",
+    "local_archive_sha256": "a1eb08e9bc1c0b9987ce1728cacc073be3a8763fc76be931f0d79b8977bf9156",
+    "local_archive_bytes": 488169,
+    "local_archive_manifest_entries": 52,
+    "local_archive_zip_entries": 53,
+    "archive_remote_status": "NOT_UPLOADED",
+    "checkpoint_scope": "150 grouped identifiers, not 150 independently executed tests"
   }
 }
