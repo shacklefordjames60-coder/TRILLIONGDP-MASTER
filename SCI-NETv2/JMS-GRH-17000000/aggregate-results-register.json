@@ -1,7 +1,7 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT31-40",
+  "checkpoint": "CERT41-50",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -352,7 +352,7 @@
     "register_reconciliation_passed": true,
     "parent_checkpoint_manifest_checks_reverified": 160,
     "new_fraction_sample_evaluations": 0,
-    "new_regression_tests_passed": 24,
+    "new_regression_tests_passed": 26,
     "fresh_full_historical_replay": false,
     "final_historical_record_recount": true,
     "historical_archive_manifest_entries_verified": 2132,
@@ -425,7 +425,16 @@
     ],
     "cert34_solid_minors_passed": 4779,
     "cert38_schur_minors_passed": 1596,
-    "cert35_recovery_tests_passed": 8
+    "cert35_recovery_tests_passed": 8,
+    "cert41_fresh_sample_enclosures": 66,
+    "cert42_sparse_moment_index": 2001,
+    "cert43_regional_counts": [
+      179,
+      209
+    ],
+    "cert45_solid_minors_passed": 990,
+    "cert46_schur_minors_passed": 2911,
+    "cert48_crash_rotation_tests_passed": 11
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -437,7 +446,7 @@
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
     "external_peer_review": "NOT_OBTAINED",
     "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED",
-    "hecke23_regional_completeness": "CONDITIONAL_T150_179_SIMPLE_REAL_ZEROS_SINGLE_FRESH_GRID"
+    "hecke23_regional_completeness": "CONDITIONAL_T170_209_SIMPLE_REAL_ZEROS_TWO_GRID_INTERSECTION"
   },
   "evidence": {
     "archive": "CMIE-CERT01-08.zip",
@@ -477,7 +486,8 @@
     "CERT18 supersedes previous pending Lean status: producer CI compiled the two finite theorem modules using cached Mathlib and verified seven declaration axiom closures; nonfatal lint warnings remain. No independent checker or full dependency source build. Regional completeness through T=42 conditional on inherited analytic premises. No fresh moment integration or added Jensen identities. Historical and new numerical archives not uploaded.",
     "CERT19–24: 160-digit directed Decimal moment block through 512 and conditional exact contours through T64; T100 inconclusive at remainder precheck. Separate leanchecker passed in producer CI; clean source build unconfirmed. Finite quadratic/cubic replays already counted. Durable ledger is simulation-only; no external trust anchor or qualified evaluator. Independent gates 0/8; numerical archives not transferred.",
     "CERT25–30: producer-side conditional T100 regional completeness and 320-digit moment reproduction through index 800; finite PF2 proof, no PF-infinity. Uncached formal build unconfirmed. Synthetic authenticated snapshots are simulation-only. New source and numerical evidence package local only; external acceptance absent.",
-    "CERT31–40: producer conditional contour completeness through T150 uses single fresh 1024 grid; separate 2048 grid overlap passed but intersection contour not rerun. T200 preflight inconclusive. Finite contiguous and Schur minors do not establish PF-infinity. Uncached Lean source build unconfirmed; simulation recovery only, external approval absent. Key new source scripts, gate assessment and summaries committed; full local archive not transferred."
+    "CERT31–40: producer conditional contour completeness through T150 uses single fresh 1024 grid; separate 2048 grid overlap passed but intersection contour not rerun. T200 preflight inconclusive. Finite contiguous and Schur minors do not establish PF-infinity. Uncached Lean source build unconfirmed; simulation recovery only, external approval absent. Key new source scripts, gate assessment and summaries committed; full local archive not transferred.",
+    "CERT41–50: T150 replay and T170 extension used two parent 480-digit grids; new 640-digit samples cover indices 0–32 and sparse 2001 only. Full 0–2000 integrations stopped incomplete. T200 preflight inconclusive. Generic PF2-to-PF3 propagation refuted, not Hecke GRH. Uncached Lean source build unconfirmed. Process-death and rotation tests are simulation only. Full archive local, no independent approval."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -923,6 +933,139 @@
     "local_archive_sha256": "8ebe0aeadfe21e8777baa07729c400d51af58dd30006d1c0427dd8d40d837de3",
     "local_archive_manifest_entries": 51,
     "local_archive_zip_entries": 52,
+    "archive_remote_status": "NOT_UPLOADED"
+  },
+  "qualification_extension_CERT41_50": {
+    "checkpoint": "CERT41-50",
+    "parent_commit": "ff7cd493db9ae7c72d9ada9e2aa3bd10ec34c816",
+    "classification": "PRODUCER_CONDITIONAL_REGIONAL_EXTENSION_NOT_CERTIFIED",
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "parent_manifest_entries_verified": 51,
+    "parent_zip_entries_verified": 52,
+    "moment_reproduction": {
+      "precision": 640,
+      "sample_indices": [
+        0,
+        32
+      ],
+      "fresh_sample_enclosures": 66,
+      "sample_historical_overlap_comparisons": 132,
+      "sample_parent_overlap_comparisons": 132,
+      "cross_grid_intersections": 33,
+      "relative_width_upper_approx": {
+        "256": 3.8801362350555287e-87,
+        "512": 1.8567794822943592e-174
+      },
+      "sparse_index": 2001,
+      "sparse_historical_overlaps": 2,
+      "sparse_relative_width_upper_approx": 6.424450664796737e-114,
+      "sparse_retained_nodes": 867,
+      "full_contiguous_0_2000": "STOPPED_WITHOUT_COMPLETED_OUTPUT"
+    },
+    "regions": [
+      {
+        "T": 150,
+        "degree": 2600,
+        "interpolation_degree": 155,
+        "blocks": 302,
+        "segments": 726,
+        "winding": 179,
+        "regional_completeness_conditional": true,
+        "error_approx": 9.522589382476348e-136,
+        "uniform_error_approx": 2.4105127555014517e-230,
+        "min_margin_approx": 5.955798285863427e-103,
+        "input_grids": [
+          1024,
+          2048
+        ],
+        "precision": 480
+      },
+      {
+        "T": 170,
+        "degree": 2600,
+        "interpolation_degree": 175,
+        "blocks": 342,
+        "segments": 848,
+        "winding": 209,
+        "regional_completeness_conditional": true,
+        "error_approx": 3.423204410121975e-147,
+        "uniform_error_approx": 3.4232035841690076e-147,
+        "min_margin_approx": 5.634942868372778e-116,
+        "input_grids": [
+          1024,
+          2048
+        ],
+        "precision": 480
+      }
+    ],
+    "new_distinct_regional_zero_brackets": 30,
+    "T200": "INCONCLUSIVE_PREFLIGHT_NO_CONTOUR",
+    "T200_best_parent_strip_bound_approx": 4.123524661690658e+35,
+    "solid_minors": {
+      "orders": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "passed": [
+        249,
+        248,
+        247,
+        246
+      ],
+      "new_total": 990,
+      "cumulative_recorded": 5769,
+      "input_max_index": 256
+    },
+    "schur_minors": {
+      "new_weights": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "passed": [
+        490,
+        627,
+        792,
+        1002
+      ],
+      "new_total": 2911,
+      "cumulative_total": 4507
+    },
+    "generic_propagation_counterexample": {
+      "coefficients": [
+        "1",
+        "1",
+        "3/4"
+      ],
+      "negative_order3_minor": "-1/2",
+      "scope": "generic implication only, not Hecke GRH"
+    },
+    "tests": {
+      "total_passed": 50,
+      "new_tests": 26,
+      "inherited_tests": 24,
+      "failed": 0,
+      "crash_injections": 3,
+      "rotation_tests": 8
+    },
+    "formal": {
+      "workflow_run": 47583565511,
+      "separate_checker": "PASS_PRODUCER_CI",
+      "uncached_source": "IN_PROGRESS_NOT_CONFIRMED"
+    },
+    "production_authorization": false,
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "universal_hyperbolicity": "UNPROVED",
+    "classical_rh": "UNPROVED",
+    "hecke_23_grh": "UNPROVED",
+    "local_archive_sha256": "124ad919690f111005ece3688a5ca30d4c361831e17faf5124c2a6d35a3e483c",
+    "local_archive_manifest_entries": 58,
+    "local_archive_zip_entries": 59,
     "archive_remote_status": "NOT_UPLOADED"
   }
 }
