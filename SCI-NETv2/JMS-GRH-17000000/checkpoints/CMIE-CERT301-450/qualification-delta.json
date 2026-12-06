@@ -1,0 +1,121 @@
+{
+  "checkpoint": "CERT301-450",
+  "parent_commit": "13f11bf5346ba9cfb790b2db6c87aa04d199f7d4",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "moments": {
+    "indices": [
+      0,
+      40000
+    ],
+    "precision_bits": 2304,
+    "grids": [
+      256,
+      512
+    ],
+    "strip_half_widths": [
+      "1/4",
+      "1/2"
+    ],
+    "enclosures": 80002,
+    "common_intersections": 40001,
+    "historical_overlap_comparisons": 160004,
+    "parent_overlap_comparisons": 80004
+  },
+  "precision_sample": {
+    "bits": 8192,
+    "grid": 512,
+    "indices": [
+      0,
+      128
+    ],
+    "enclosures": 129,
+    "parent_overlap_comparisons": 516,
+    "max_relative_width": "2.72612173599e-1377",
+    "full_10000_attempt": "INCOMPLETE"
+  },
+  "contour": {
+    "L": 600,
+    "T": 620,
+    "degree": 12000,
+    "blocks": 42,
+    "segments": 163,
+    "winding": 39,
+    "real_brackets": 39,
+    "combined_count": 1018,
+    "conditional": true,
+    "uniform_error": "4.26634168885e-454",
+    "minimum_margin": "8.38331054542e-423",
+    "full_pure_python_arithmetic_replay": true,
+    "shared_interpolation_moments_and_analytic_premises": true
+  },
+  "higher_contour_preflights": {
+    "T700": "INSUFFICIENT_BOUND",
+    "T800": "INSUFFICIENT_BOUND",
+    "T1000": "INSUFFICIENT_BOUND"
+  },
+  "cubic": {
+    "attempted": 39998,
+    "positive_discriminants": 39998,
+    "sufficient_condition_pass": 39998,
+    "universal": "UNPROVED"
+  },
+  "quartic": {
+    "attempted": 39997,
+    "positive_hermite": 39997,
+    "universal": "UNPROVED"
+  },
+  "solid_minors": {
+    "orders": [
+      31,
+      40
+    ],
+    "new_positive": 145,
+    "cumulative": 8155,
+    "total_replayed_orders_2_40": 1131,
+    "native_direct_new_replay": 70
+  },
+  "ordinary_schur_inherited": 28628,
+  "skew_schur_inherited": 16300,
+  "conditional_LR_deduction": "skew weight <=30 with same specialization and accepted inherited ordinary evidence; no added numeric artifacts",
+  "formal": {
+    "original_clean_source_run": 47583565511,
+    "original_clean_source_job": 145873319282,
+    "uncached_source": "PASS_ORIGINAL_FINITE_MODULES",
+    "uncached_build_jobs": 9057,
+    "locked_build_jobs": 9050,
+    "separate_checker": "PASS",
+    "new_initial_run": 47597869458,
+    "new_initial_status": "FAIL_WARNING_AS_ERROR",
+    "new_corrected_run": 47598054172,
+    "new_corrected_job": 145919607916,
+    "new_declarations": 2,
+    "cumulative_audited": 21,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "status": "PASS_PRODUCER_CI_GENERIC_ALGEBRA_ONLY"
+  },
+  "tests": {
+    "new": 16,
+    "passed": 16,
+    "failed": 0
+  },
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "production_authorization": false,
+  "PF3": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "full_historical_replay": "NOT_RUN",
+  "local_archive_sha256": "552423f3e25cd991f027a407c01d16ee50c19a86026e2b8ab377a9a45219f74d",
+  "local_archive_bytes": 47350749,
+  "local_archive_manifest_entries": 80,
+  "local_archive_zip_entries": 81,
+  "archive_remote_status": "NOT_UPLOADED",
+  "checkpoint_scope": "150 grouped identifiers, not 150 distinct executed tests"
+}
