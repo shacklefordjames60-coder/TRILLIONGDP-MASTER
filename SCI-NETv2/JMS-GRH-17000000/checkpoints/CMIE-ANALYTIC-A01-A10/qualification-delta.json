@@ -1,0 +1,58 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A01-A10",
+  "parent_commit": "70d97aadc75420634d5e0c59274af6500a8e4e9f",
+  "classification": "CONDITIONAL_REDUCTION_AND_FINITE_REPLAY_NOT_CERTIFIED",
+  "moment_domain": [
+    0,
+    160000
+  ],
+  "archived_source_bindings": 20,
+  "archive_manifest_checks": 165,
+  "archive_zip_entries": 166,
+  "moment_pair_intersections": 160010,
+  "joint_block_attachments": 9,
+  "cubic_shifts": [
+    0,
+    159997
+  ],
+  "cubic_passed": 159998,
+  "sufficient_condition_passed": 159998,
+  "increment_between_1_and_2_passed": 159998,
+  "raw_logconvex_ratio_passed": 159999,
+  "inconclusive": 0,
+  "increment_lower_bound": "1.1979216345427195760813064862185407010750",
+  "increment_upper_bound": "1.9544578022774908029711856897319237252547",
+  "integer_scale": "10000000000000000000000000000000000000000",
+  "universal_increment_bound": "UNPROVED",
+  "kernel_specific_curvature_bound": "UNPROVED",
+  "formal": {
+    "workflow_run": 47611237771,
+    "workflow_job": 145961163536,
+    "workflow_commit": "e7aee49d15111cf8a00b3d4ab6916c5be34c71a6",
+    "new_declarations": 3,
+    "cumulative_producer_audits": 27,
+    "status": "PASS_PRODUCER_CI_ALGEBRA_ONLY",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "tests": {
+    "passed": 8,
+    "failed": 0,
+    "seeded_regression_trials": 5000
+  },
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "local_archive_bytes": 13892,
+  "local_archive_sha256": "ed8ba8a43d4bab9319bcc493dab86aab3e84f352178563a236fc90eb3fd75c19",
+  "local_archive_manifest_entries": 10,
+  "local_archive_zip_entries": 11,
+  "archive_remote_status": "NOT_UPLOADED",
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED"
+}
