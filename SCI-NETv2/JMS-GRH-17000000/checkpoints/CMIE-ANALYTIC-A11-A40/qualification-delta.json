@@ -1,0 +1,58 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A11-A40",
+  "parent_commit": "f8726083905a52a0167d564985e36c93c4bfb789",
+  "classification": "CONDITIONAL_ALL_INDEX_CUBIC_PROOF_CANDIDATE_NOT_CERTIFIED",
+  "analytical_tail_start": 150000,
+  "finite_replay": {
+    "status": "PASS_CONDITIONAL_ON_MOMENT_ENCLOSURES",
+    "shifts": [
+      0,
+      159997
+    ],
+    "passed": 159998,
+    "tail_overlap_shifts": 9998,
+    "min_normalized_discriminant_lower": "5.379078448904026822496488422279024998822226476756550625251831530E-16",
+    "precision_digits": 70,
+    "source_files": 20,
+    "archives": 5,
+    "intersections": 160010,
+    "joins": [
+      40000,
+      42000,
+      80000,
+      82000,
+      84000,
+      88000,
+      96000,
+      112000,
+      136000
+    ]
+  },
+  "fixed_rational_checks_passed": 22,
+  "tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "formal": {
+    "workflow_run": 47620895259,
+    "workflow_job": 145991493631,
+    "workflow_commit": "ff932d4ce86295f040b0edf3d205a396c82ab406",
+    "new_declarations": 2,
+    "cumulative_producer_audits": 29,
+    "status": "PASS_PRODUCER_CI_BRIDGE_ONLY"
+  },
+  "all_index_cubic": "PRODUCER_PROOF_CANDIDATE_CONDITIONAL_ON_ARCHIVED_ENCLOSURES_AND_ANALYTIC_REVIEW",
+  "universal_reciprocal_increment_bound": "UNPROVED_NOT_NEEDED_FOR_THIS_ROUTE",
+  "new_quadrature_regeneration": false,
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "local_archive_sha256": "4bf63975662a250e0d50575ff72e36d6daf85a55e6cce4590ba61785f05c6611",
+  "local_archive_bytes": 28463,
+  "local_archive_manifest_entries": 24,
+  "local_archive_zip_entries": 25,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED"
+}
