@@ -1,7 +1,7 @@
 {
-  "schema_version": "3.1.0",
+  "schema_version": "3.2.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT751-1500_PARTIAL",
+  "checkpoint": "CERT751-1500-REMEDIATION-01_PARTIAL",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -352,7 +352,7 @@
     "register_reconciliation_passed": true,
     "parent_checkpoint_manifest_checks_reverified": 160,
     "new_fraction_sample_evaluations": 0,
-    "new_regression_tests_passed": 11,
+    "new_regression_tests_passed": 5,
     "fresh_full_historical_replay": false,
     "final_historical_record_recount": true,
     "historical_archive_manifest_entries_verified": 2132,
@@ -492,7 +492,10 @@
     "cert751_1500_contiguous_regional_count": 1828,
     "cert751_1500_contiguous_moment_max_index": 82000,
     "cert751_1500_degree11_16_passed": 6069,
-    "cert751_1500_new_solid_minors_passed": 856
+    "cert751_1500_new_solid_minors_passed": 856,
+    "cert751_remediation_contiguous_regional_count": 1862,
+    "cert751_remediation_contiguous_moment_max_index": 84000,
+    "cert751_remediation_new_solid_minors_passed": 969
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -504,7 +507,7 @@
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
     "external_peer_review": "NOT_OBTAINED",
     "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED",
-    "hecke23_regional_completeness": "CONDITIONAL_T1016_1828_SIMPLE_REAL_ZEROS",
+    "hecke23_regional_completeness": "CONDITIONAL_T1032_1862_SIMPLE_REAL_ZEROS",
     "hecke23_PF2": "CLASSICAL_PRODUCER_DERIVATION_FOR_SPECIFIED_KERNEL_NOT_FORMALIZED_OR_REVIEWED",
     "hecke23_all_index_quadratic_Jensen": "CLASSICAL_INTERVAL_ASSISTED_PRODUCER_DERIVATION_NOT_FORMALIZED_OR_REVIEWED"
   },
@@ -555,7 +558,8 @@
     "CERT301–450: 40000-index two-grid MPFR reproduction, 8192-bit sample 0–128 only. T620 extension and full pure-Python arithmetic replay share inherited premises. T1000 remains unverified. 39997 finite quartic checks and 145 bounded order31–40 minors passed; unrestricted positivity unproved. Original uncached source build and separate checker passed, two generic quartic algebra declarations passed; full analytic premises and independent review remain unresolved. Full evidence archive local. Checkpoints grouped, not 150 independently executed tests.",
     "CERT451–600: direct Fourier local Taylor certificates at 620–621 and separately 999–1000; the 621–999 gap is unverified, no cumulative T1000 count. Dense 80000 integrations timed out; sparse 80000 two-grid overlap only, historical local archive ends at 65542. Finite quintic/sextic Hermite and bounded order41–60 solid minors passed; unrestricted positivity remains unproved. No new formal declarations or independent acceptance. Full numerical archive local. Checkpoints grouped, not 150 independent tests.",
     "CERT601–750: new direct Fourier local certificates close T621–999 gap, contiguous conditional T1000 count 1794, 3316 new saved path segments and 324 shared-boundary component overlaps replayed with shared coefficient inputs and analytical premises. Range moment coverage through 80000 using directed MPFR; historical comparison only through available index65542. Finite Hermite degrees7–10 and bounded solid minors through order100 passed. Three finite Gram algebra declarations passed; full complex converse, kernel-specific premises, unrestricted positivity and independent review remain open. Full new archive local and references earlier data packages. Checkpoint groups are not 150 independently executed tests.",
-    "CERT751–1500 request only partially executed. Contiguous range T1016 and 82000 moments, bounded degree11–16 checks through index1024, alternate 24-polynomial sign isolation, bounded order116 recurrence completed before timeout. Targets T1500, 160000 moments, order150 and new formal analytical proofs remain incomplete; checkpoints1001–1500 not executed. Independent acceptance absent, archive separately downloadable."
+    "CERT751–1500 request only partially executed. Contiguous range T1016 and 82000 moments, bounded degree11–16 checks through index1024, alternate 24-polynomial sign isolation, bounded order116 recurrence completed before timeout. Targets T1500, 160000 moments, order150 and new formal analytical proofs remain incomplete; checkpoints1001–1500 not executed. Independent acceptance absent, archive separately downloadable.",
+    "CERT751–1500 remediation 01: bounded native GMP recurrence through order150, two-grid moment extension through index84000, two additional conditional rectangles through T1032. No new formal declarations or independent approval. T1500, 160000 moments and universal positivity remain open. Checkpoints 1001–1500 not individually executed. Full evidence archive separately downloadable."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -2209,5 +2213,87 @@
     "local_archive_bytes": 2721807,
     "local_archive_manifest_entries": 52,
     "local_archive_zip_entries": 53
+  },
+  "qualification_extension_CERT751_1500_REMEDIATION_01": {
+    "checkpoint": "CERT751-1500-REMEDIATION-01",
+    "parent_commit": "cb81fc16df617171dbeb188b0816c426cbb0ecb6",
+    "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "parent_manifest_verified": 52,
+    "parent_zip_entries_verified": 53,
+    "moment": {
+      "range": [
+        82000,
+        84000
+      ],
+      "enclosures": 4002,
+      "intersections": 2001,
+      "attachment": true,
+      "precision_bits": 1536,
+      "grids": [
+        512,
+        1024
+      ],
+      "relative_widths_approx": [
+        "2.286761e-52",
+        "1.874704e-273"
+      ],
+      "historical_comparisons": 0,
+      "contiguous_max_index": 84000
+    },
+    "contour": {
+      "regions": [
+        {
+          "L": 1016,
+          "T": 1024,
+          "count": 17,
+          "segments": 76,
+          "error_approx": "1.11985186454e-710",
+          "margin_approx": "2.87643785443e-699"
+        },
+        {
+          "L": 1024,
+          "T": 1032,
+          "count": 17,
+          "segments": 71,
+          "error_approx": "6.88917391748e-716",
+          "margin_approx": "4.85821738461e-704"
+        }
+      ],
+      "new_zeros": 34,
+      "shared_component_comparisons": 12,
+      "contiguous_height": 1032,
+      "conditional_count": 1862,
+      "conditional": true
+    },
+    "solid": {
+      "order_max": 150,
+      "input_max_index": 160,
+      "scale_digits": 7000,
+      "total": 12814,
+      "new_orders_117_150": 969,
+      "prior_rows_reconciled": 115,
+      "cumulative_reported": 11710
+    },
+    "tests": {
+      "new_passed": 5,
+      "inherited_passed": 11,
+      "total": 16,
+      "failed": 0
+    },
+    "formal_audits_inherited": 24,
+    "new_formal_declarations": 0,
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "universal_positivity": "UNPROVED",
+    "classical_rh": "UNPROVED",
+    "global_grh": "UNPROVED",
+    "checkpoint_scope": "Remediation of grouped earlier objectives; 1001–1500 not individually executed.",
+    "local_archive_bytes": 6323506,
+    "local_archive_sha256": "11e761a3e5a84388eec4c896422ff2f362ee07fda80f8523832f4215b8fb8939",
+    "local_archive_manifest_entries": 76,
+    "local_archive_zip_entries": 77,
+    "archive_remote_status": "NOT_UPLOADED"
   }
 }
