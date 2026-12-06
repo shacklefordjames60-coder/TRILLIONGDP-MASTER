@@ -1,0 +1,111 @@
+{
+  "checkpoint": "CERT751-1500",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "parent_commit": "1d5ab1629b4e5fa92741562dc002bb6b253c8fab",
+  "parent_manifest_verified": 159,
+  "parent_zip_entries_verified": 160,
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "contiguous_moment_coverage": [
+    0,
+    82000
+  ],
+  "moments": {
+    "range": [
+      80000,
+      82000
+    ],
+    "fresh_enclosures": 4002,
+    "cross_grid_intersections": 2001,
+    "four_way_attachment": true,
+    "historical_comparisons": 0,
+    "widths_approx": [
+      "1.02815288686555e-58",
+      "1.75405075590104e-297"
+    ]
+  },
+  "contour": {
+    "regions": [
+      {
+        "L": 1000,
+        "T": 1008,
+        "count": 18,
+        "segments": 79,
+        "error_approx": "2.95901682756e-700",
+        "margin_approx": "7.17649726465e-688"
+      },
+      {
+        "L": 1008,
+        "T": 1016,
+        "count": 16,
+        "segments": 73,
+        "error_approx": "1.82034626144e-705",
+        "margin_approx": "3.02875256710e-693"
+      }
+    ],
+    "new_zeros": 34,
+    "shared_component_comparisons": 12,
+    "contiguous_height": 1016,
+    "conditional_count": 1828,
+    "conditional": true
+  },
+  "hermite": {
+    "11": {
+      "attempted": 1014,
+      "passed": 1014
+    },
+    "12": {
+      "attempted": 1013,
+      "passed": 1013
+    },
+    "13": {
+      "attempted": 1012,
+      "passed": 1012
+    },
+    "14": {
+      "attempted": 1011,
+      "passed": 1011
+    },
+    "15": {
+      "attempted": 1010,
+      "passed": 1010
+    },
+    "16": {
+      "attempted": 1009,
+      "passed": 1009
+    }
+  },
+  "hermite_new_total": 6069,
+  "alternate_root_isolation": {
+    "polynomials": 24,
+    "brackets": 324
+  },
+  "solid_minors": {
+    "target_order": 150,
+    "last_completed_order": 116,
+    "new_order_101_116": 856,
+    "total_replayed": 11845,
+    "cumulative_reported": 10741,
+    "status": "PARTIAL_TIMEOUT"
+  },
+  "formal": {
+    "new_declarations": 0,
+    "inherited_audits": 24
+  },
+  "tests": {
+    "initial_errors": 1,
+    "corrected_passed": 11,
+    "corrected_failed": 0
+  },
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "universal_positivity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "checkpoint_scope": "Partial grouped work within 751–1000; 1001–1500 not executed.",
+  "archive_remote_status": "NOT_UPLOADED",
+  "local_archive_sha256": "1a59161610785f3bf09e60314dd7463d217b214dd80939c2537fe1bf274f6eaf",
+  "local_archive_bytes": 2721807,
+  "local_archive_manifest_entries": 52,
+  "local_archive_zip_entries": 53
+}
