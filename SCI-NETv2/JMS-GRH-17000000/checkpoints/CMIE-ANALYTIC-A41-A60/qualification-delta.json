@@ -1,0 +1,78 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A41-A60",
+  "parent_commit": "19c6bca39c7364ad9463a5e97ecb84aa4a06f684",
+  "classification": "CONDITIONAL_ALL_INDEX_QUARTIC_PROOF_CANDIDATE_NOT_CERTIFIED",
+  "analytical_tail_start": 150000,
+  "finite_replay": {
+    "passed": 159997,
+    "direct_sign_pass": 159997,
+    "hermite_fallback_pass": 0,
+    "shifts": [
+      0,
+      159996
+    ],
+    "tail_overlap": 9997,
+    "scale_digits": 50,
+    "minimum_direct_lower_integer": [
+      "7874157031564010060271295196519291269680",
+      "15749656166971226550137876661946517451653",
+      "2480218104973961536481503986760"
+    ],
+    "source_files": 20,
+    "archives": 5,
+    "intersections": 160010,
+    "joins": [
+      40000,
+      42000,
+      80000,
+      82000,
+      84000,
+      88000,
+      96000,
+      112000,
+      136000
+    ]
+  },
+  "fixed_rational_checks_passed": 23,
+  "inherited_fixed_rational_checks_passed": 22,
+  "parent_archive_manifest_checks": 24,
+  "parent_archive_zip_entries": 25,
+  "tests": {
+    "passed": 8,
+    "failed": 0,
+    "initial_errors": 1,
+    "seeded_interval_cases": 1500
+  },
+  "formal": {
+    "workflow_run": 47673670386,
+    "workflow_job": 146158394148,
+    "workflow_commit": "9d90aae0d231d1f746e91415d68bce2b95e6da43",
+    "source_commit": "590fea8f3aafa88d014ac20c3361fac7dbff93f7",
+    "lean_version": "4.35.0",
+    "new_declarations": 2,
+    "cumulative_producer_audits": 31,
+    "status": "PASS_PRODUCER_CI_ALGEBRA_ONLY",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "cubic_audit": "NO_BLOCKING_ERROR_IDENTIFIED_PRODUCER_REVIEW_ONLY",
+  "all_index_cubic": "INHERITED_CONDITIONAL_PROOF_CANDIDATE",
+  "all_index_quartic": "PRODUCER_PROOF_CANDIDATE_CONDITIONAL_ON_ARCHIVED_ENCLOSURES_AND_ANALYTIC_REVIEW",
+  "new_quadrature_regeneration": false,
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "20 grouped identifiers, not 20 distinct executed tests",
+  "local_archive_sha256": "9cdd2952d06a90fbef21362179273fb43e3825788e4e0460bbda900f7091bcc5",
+  "local_archive_bytes": 22009,
+  "local_archive_manifest_entries": 19,
+  "local_archive_zip_entries": 20,
+  "archive_remote_status": "NOT_UPLOADED"
+}
