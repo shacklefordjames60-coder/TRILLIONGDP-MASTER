@@ -1,0 +1,79 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A61-A100",
+  "parent_commit": "e6c3f8a9e2f19bfcf2c1981ce758f8128fbe592d",
+  "classification": "CONDITIONAL_FIXED_DEGREE_EVENTUAL_HYPERBOLICITY_FRAMEWORK_FINITE_BRIDGES_OPEN_NOT_CERTIFIED",
+  "finite_replay": {
+    "quintic": {
+      "shifts": [
+        0,
+        159995
+      ],
+      "passed": 159996,
+      "direct": 159978,
+      "hermite_fallback": 18,
+      "inconclusive": 0
+    },
+    "sextic": {
+      "shifts": [
+        0,
+        159994
+      ],
+      "passed": 159995,
+      "direct": 159968,
+      "hermite_fallback": 27,
+      "inconclusive": 0
+    },
+    "source_files": 20,
+    "archives": 5,
+    "intersections": 160010,
+    "joins": [
+      40000,
+      42000,
+      80000,
+      82000,
+      84000,
+      88000,
+      96000,
+      112000,
+      136000
+    ],
+    "scale_digits": 50
+  },
+  "conditional_tail_start": "1000000000000000000000000000000",
+  "fixed_degree_eventual": "CONDITIONAL_PRODUCER_ARGUMENT_NO_UNIFORM_THRESHOLD",
+  "quintic_all_index": "OPEN",
+  "sextic_all_index": "OPEN",
+  "constant_checks": 18,
+  "sign_witness_checks": 13,
+  "tests_passed": 8,
+  "randomized_majorant_comparisons": 200,
+  "formal": {
+    "workflow_run": 47708144244,
+    "workflow_job": 146267317832,
+    "workflow_commit": "d461ff41be9aa853570934c33ce29c0c9129226f",
+    "source_commit": "801c77bbc5cee437919e4a722b0c5edfb738f881",
+    "lean_version": "4.35.0",
+    "new_declarations": 4,
+    "cumulative_producer_audits": 35,
+    "status": "PASS_PRODUCER_CI_AUXILIARY_SIGN_LEMMAS_ONLY",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "new_quadrature_regeneration": false,
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "40 grouped labels, not 40 separately executed tests",
+  "local_archive_sha256": "b23b1ace21ce43262a69079d2a2a300c89136e31cfafa23f82e365898d95e23d",
+  "local_archive_bytes": 33467,
+  "local_archive_manifest_entries": 23,
+  "local_archive_zip_entries": 24,
+  "archive_remote_status": "NOT_UPLOADED"
+}
