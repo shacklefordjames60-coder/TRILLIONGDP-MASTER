@@ -1,7 +1,7 @@
 {
-  "schema_version": "2.1.0",
+  "schema_version": "2.2.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CERT25-30",
+  "checkpoint": "CERT31-40",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -352,7 +352,7 @@
     "register_reconciliation_passed": true,
     "parent_checkpoint_manifest_checks_reverified": 160,
     "new_fraction_sample_evaluations": 0,
-    "new_regression_tests_passed": 22,
+    "new_regression_tests_passed": 24,
     "fresh_full_historical_replay": false,
     "final_historical_record_recount": true,
     "historical_archive_manifest_entries_verified": 2132,
@@ -414,7 +414,18 @@
       79,
       106
     ],
-    "cert29_authenticated_snapshot_tests_passed": 16
+    "cert29_authenticated_snapshot_tests_passed": 16,
+    "cert32_fresh_moment_enclosures": 2602,
+    "cert32_archive_overlaps": 5204,
+    "cert31_regional_counts": [
+      121,
+      126,
+      164,
+      179
+    ],
+    "cert34_solid_minors_passed": 4779,
+    "cert38_schur_minors_passed": 1596,
+    "cert35_recovery_tests_passed": 8
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -426,7 +437,7 @@
     "degree_13_all_shift": "CONDITIONAL_PROOF_CANDIDATE",
     "external_peer_review": "NOT_OBTAINED",
     "theta_eta_identity": "CLASSICAL_PROOF_NOTE_STANDARD_THEOREMS_NOT_KERNEL_CHECKED",
-    "hecke23_regional_completeness": "CONDITIONAL_T100_106_SIMPLE_REAL_ZEROS"
+    "hecke23_regional_completeness": "CONDITIONAL_T150_179_SIMPLE_REAL_ZEROS_SINGLE_FRESH_GRID"
   },
   "evidence": {
     "archive": "CMIE-CERT01-08.zip",
@@ -465,7 +476,8 @@
     "CERT17 extended conditional regional completeness through T=32 and moments through index 256; full independent reproduction and universal proof remain absent. New numerical evidence ZIP is local; remediation source and summary on GitHub.",
     "CERT18 supersedes previous pending Lean status: producer CI compiled the two finite theorem modules using cached Mathlib and verified seven declaration axiom closures; nonfatal lint warnings remain. No independent checker or full dependency source build. Regional completeness through T=42 conditional on inherited analytic premises. No fresh moment integration or added Jensen identities. Historical and new numerical archives not uploaded.",
     "CERT19–24: 160-digit directed Decimal moment block through 512 and conditional exact contours through T64; T100 inconclusive at remainder precheck. Separate leanchecker passed in producer CI; clean source build unconfirmed. Finite quadratic/cubic replays already counted. Durable ledger is simulation-only; no external trust anchor or qualified evaluator. Independent gates 0/8; numerical archives not transferred.",
-    "CERT25–30: producer-side conditional T100 regional completeness and 320-digit moment reproduction through index 800; finite PF2 proof, no PF-infinity. Uncached formal build unconfirmed. Synthetic authenticated snapshots are simulation-only. New source and numerical evidence package local only; external acceptance absent."
+    "CERT25–30: producer-side conditional T100 regional completeness and 320-digit moment reproduction through index 800; finite PF2 proof, no PF-infinity. Uncached formal build unconfirmed. Synthetic authenticated snapshots are simulation-only. New source and numerical evidence package local only; external acceptance absent.",
+    "CERT31–40: producer conditional contour completeness through T150 uses single fresh 1024 grid; separate 2048 grid overlap passed but intersection contour not rerun. T200 preflight inconclusive. Finite contiguous and Schur minors do not establish PF-infinity. Uncached Lean source build unconfirmed; simulation recovery only, external approval absent. Key new source scripts, gate assessment and summaries committed; full local archive not transferred."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -777,5 +789,140 @@
     "local_archive_zip_entries": 36,
     "numerical_archive_remote_status": "NOT_UPLOADED",
     "source_package_remote_status": "LOCAL_ONLY"
+  },
+  "qualification_extension_CERT31_40": {
+    "checkpoint": "CERT31-40",
+    "parent_commit": "9ba552536c77237f4f5b2a2566a137a1433fe678",
+    "classification": "PRODUCER_CONDITIONAL_REGIONAL_EXTENSION_NOT_CERTIFIED",
+    "distinct_passing_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "parent_manifest_entries_verified": 35,
+    "parent_zip_entries_verified": 36,
+    "moment_reproduction": {
+      "moment_indices": [
+        0,
+        1300
+      ],
+      "precision": 480,
+      "fresh_enclosures": 2602,
+      "historical_overlap_comparisons": 5204,
+      "parent_overlap_comparisons": 3204,
+      "fresh_cross_grid_overlaps": 1301,
+      "relative_width_upper_approx": {
+        "1024": "1.040738625990779e-346",
+        "2048": "1.258245728386782e-475"
+      }
+    },
+    "regions": [
+      {
+        "T": 110,
+        "degree": 1600,
+        "interpolation_degree": 111,
+        "segments": 494,
+        "winding": 121,
+        "conditional": true
+      },
+      {
+        "T": 114,
+        "degree": 1600,
+        "interpolation_degree": 127,
+        "segments": 514,
+        "winding": 126,
+        "conditional": true
+      },
+      {
+        "T": 116,
+        "status": "INCONCLUSIVE_OLD_MOMENTS"
+      },
+      {
+        "T": 140,
+        "degree": 2600,
+        "interpolation_degree": 155,
+        "segments": 666,
+        "winding": 164,
+        "conditional": true,
+        "input_scope": "SINGLE_FRESH_GRID_1024"
+      },
+      {
+        "T": 150,
+        "degree": 2600,
+        "interpolation_degree": 155,
+        "segments": 728,
+        "winding": 179,
+        "conditional": true,
+        "input_scope": "SINGLE_FRESH_GRID_1024",
+        "total_component_error_approx": 1.3681070458670848e-102,
+        "min_margin_approx": 2.2274578755439156e-102
+      }
+    ],
+    "new_distinct_regional_zero_brackets": 73,
+    "intersection_T150_replay": "NOT_RUN",
+    "intersection_T150_uniform_error_approx": 2.4105127555014517e-230,
+    "T200": "INCONCLUSIVE_PREFLIGHT_NO_CONTOUR_ATTEMPT",
+    "T200_strip_bound_approx": 4.123524661690658e+35,
+    "T200_planning": {
+      "tail_budget": "1e-160",
+      "cauchy_radius": 512,
+      "min_index_for_R201": 1634,
+      "min_index_for_R210": 1714,
+      "scope": "tail only; no contour certificate"
+    },
+    "solid_minors": {
+      "orders": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "passed_by_order": [
+        799,
+        798,
+        797,
+        796,
+        795,
+        794
+      ],
+      "total_passed": 4779,
+      "negative": 0,
+      "inconclusive": 0,
+      "scope": "contiguous minors of finite prefix only"
+    },
+    "schur_minors": {
+      "max_partition_weight": 18,
+      "passed": 1596,
+      "negative": 0,
+      "inconclusive": 0,
+      "scope": "finite Jacobi-Trudi determinants"
+    },
+    "structural_contour_audits_passed": 4,
+    "tests": {
+      "new": 24,
+      "inherited_anchor": 16,
+      "total_passed": 40,
+      "failed": 0
+    },
+    "formal": {
+      "workflow_run": 47583565511,
+      "separate_checker": "PASS_PRODUCER_CI",
+      "clean_source": "IN_PROGRESS_NOT_CONFIRMED"
+    },
+    "registry": {
+      "simulation_only": true,
+      "recovery_tests_passed": 8,
+      "production_authorization": false,
+      "crash_fault_injection": "NOT_RUN"
+    },
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "universal_hyperbolicity": "UNPROVED",
+    "classical_rh": "UNPROVED",
+    "hecke_23_grh": "UNPROVED",
+    "external_acceptance": "NOT_OBTAINED",
+    "local_archive_sha256": "8ebe0aeadfe21e8777baa07729c400d51af58dd30006d1c0427dd8d40d837de3",
+    "local_archive_manifest_entries": 51,
+    "local_archive_zip_entries": 52,
+    "archive_remote_status": "NOT_UPLOADED"
   }
 }
