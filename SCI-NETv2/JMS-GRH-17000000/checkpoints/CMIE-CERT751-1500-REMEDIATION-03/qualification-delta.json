@@ -1,0 +1,98 @@
+{
+  "checkpoint": "CERT751-1500-REMEDIATION-03",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "parent_commit": "403f36b6f499c41353af0209c1a4af9f41d00e88",
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "parent_manifest_verified": 50,
+  "parent_zip_entries_verified": 51,
+  "moments": {
+    "contiguous_max_index": 160000,
+    "blocks": [
+      {
+        "range": [
+          96000,
+          112000
+        ],
+        "widths": [
+          "1.810337e-224",
+          "1.173450e-303"
+        ]
+      },
+      {
+        "range": [
+          112000,
+          136000
+        ],
+        "widths": [
+          "1.389490e-200",
+          "1.335733e-303"
+        ]
+      },
+      {
+        "range": [
+          136000,
+          160000
+        ],
+        "widths": [
+          "4.565137e-177",
+          "1.419850e-303"
+        ]
+      }
+    ],
+    "fresh_enclosures": 128006,
+    "pair_intersections": 64003,
+    "new_unique_indices": 64000,
+    "four_way_attachments": [
+      96000,
+      112000,
+      136000,
+      160000
+    ],
+    "precision_bits": 1024,
+    "grids": [
+      1024,
+      2048
+    ],
+    "lower_cutoff": 9,
+    "upper_cutoff": 11,
+    "historical_overlap_comparisons": 0
+  },
+  "contour": {
+    "contiguous_height": 1500,
+    "conditional_regional_count": 2886,
+    "new_regional_zeros": 937,
+    "new_rectangles": 54,
+    "new_exact_segments_replayed": 4012,
+    "shared_component_comparisons": 330,
+    "prior_disconnected_count_attached": 19,
+    "failed_or_incomplete_centers": [],
+    "conditional": true
+  },
+  "optimization": {
+    "coefficient_three_way_intersections": 17,
+    "integer_sign_crosschecks": 1000
+  },
+  "tests": {
+    "new_passed": 9,
+    "inherited_passed": 8,
+    "total": 17,
+    "failed": 0
+  },
+  "solid_order_max_inherited": 150,
+  "solid_minors_cumulative_inherited": 11710,
+  "formal_audits_inherited": 24,
+  "new_formal_declarations": 0,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "universal_positivity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "checkpoint_scope": "Finite numerical targets for grouped earlier objectives completed; CERT1001–1500 not individually executed.",
+  "full_external_regeneration": "NOT_RUN",
+  "archive_remote_status": "NOT_UPLOADED",
+  "local_archive_bytes": 174176552,
+  "local_archive_sha256": "261c0918e720c1131b77a95a2f885c2c874ea416d3fd9ddd12e3395719253787",
+  "local_archive_manifest_entries": 165,
+  "local_archive_zip_entries": 166
+}
