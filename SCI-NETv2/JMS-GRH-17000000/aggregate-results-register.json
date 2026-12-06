@@ -1,7 +1,7 @@
 {
-  "schema_version": "3.5.0",
+  "schema_version": "3.6.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CMIE-ANALYTIC-A01-A10_CONDITIONAL_REDUCTION_NOT_CERTIFIED",
+  "checkpoint": "CMIE-ANALYTIC-A11-A40_CONDITIONAL_CUBIC_PROOF_CANDIDATE_NOT_CERTIFIED",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -505,7 +505,11 @@
     "cert751_remediation_03_disconnected_regional_count": 0,
     "analytic_a01_a10_cubic_replay_passed": 159998,
     "analytic_a01_a10_increment_bound_passed": 159998,
-    "analytic_a01_a10_new_formal_declarations_passed": 3
+    "analytic_a01_a10_new_formal_declarations_passed": 3,
+    "analytic_a11_a40_cubic_replay_passed": 159998,
+    "analytic_a11_a40_tail_start": 150000,
+    "analytic_a11_a40_tail_overlap": 9998,
+    "analytic_a11_a40_new_formal_declarations_passed": 2
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -572,7 +576,8 @@
     "CERT751–1500 remediation 01: bounded native GMP recurrence through order150, two-grid moment extension through index84000, two additional conditional rectangles through T1032. No new formal declarations or independent approval. T1500, 160000 moments and universal positivity remain open. Checkpoints 1001–1500 not individually executed. Full evidence archive separately downloadable.",
     "CERT751–1500 remediation 02: contiguous moments through 96000 and sparse target index160000 only; T1064 contiguous conditional count1930, separate T1492–1500 conditional count19, gap remains unverified. New rational Poisson alias bound relies on classical analytical premises. No new Lean declarations, no independent acceptance. Full archive separately downloadable; CERT1001–1500 not individually executed.",
     "CERT751–1500 remediation 03 closes the finite contour T1500 and moment index160000 objectives; inherited bounded order150 target remains passed. All new contour paths replayed with shared coefficients and premises; not independent regeneration. No new Lean declarations; universal positivity, full historical independent replay and independent approval remain open. CERT1001–1500 not individually executed. Full archive separate from GitHub.",
-    "Analytical A01–A10: existing moment intervals replayed at all 159998 finite cubic shifts; reciprocal-deficit increments enclosed strictly between 1 and 2 on that domain only. Algebraic sufficient condition and tilted-kernel reduction derived; all-index kernel-specific inequality unproved. Three additional Lean algebra declarations passed producer CI. No new integration, historical distinct configurations, independent approval or RH/GRH proof. Earlier finite numerical objectives inherited."
+    "Analytical A01–A10: existing moment intervals replayed at all 159998 finite cubic shifts; reciprocal-deficit increments enclosed strictly between 1 and 2 on that domain only. Algebraic sufficient condition and tilted-kernel reduction derived; all-index kernel-specific inequality unproved. Three additional Lean algebra declarations passed producer CI. No new integration, historical distinct configurations, independent approval or RH/GRH proof. Earlier finite numerical objectives inherited.",
+    "Analytical A11–A40: explicit derivative bounds for the specified eta-product kernel yield a producer large-index cubic proof candidate from n=150000. The fresh finite arithmetic replay through n=159997 overlaps 9998 shifts. The combined all-index degree-three claim is conditional on the archived moment enclosures and review of the classical analytical argument. The two new Lean declarations verify only a scaled algebraic inequality and gap-free logical coverage, not the analytical or quadrature premises. The stronger reciprocal increment bound remains unproved and is unnecessary for this route. No new historical configurations or independent approval; RH/GRH and PF-infinity remain unproved."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -2592,6 +2597,64 @@
     "local_archive_manifest_entries": 10,
     "local_archive_zip_entries": 11,
     "archive_remote_status": "NOT_UPLOADED",
+    "RH": "UNPROVED",
+    "GRH": "UNPROVED",
+    "PF_infinity": "UNPROVED"
+  },
+  "qualification_extension_ANALYTIC_A11_A40": {
+    "checkpoint": "CMIE-ANALYTIC-A11-A40",
+    "parent_commit": "f8726083905a52a0167d564985e36c93c4bfb789",
+    "classification": "CONDITIONAL_ALL_INDEX_CUBIC_PROOF_CANDIDATE_NOT_CERTIFIED",
+    "analytical_tail_start": 150000,
+    "finite_replay": {
+      "status": "PASS_CONDITIONAL_ON_MOMENT_ENCLOSURES",
+      "shifts": [
+        0,
+        159997
+      ],
+      "passed": 159998,
+      "tail_overlap_shifts": 9998,
+      "min_normalized_discriminant_lower": "5.379078448904026822496488422279024998822226476756550625251831530E-16",
+      "precision_digits": 70,
+      "source_files": 20,
+      "archives": 5,
+      "intersections": 160010,
+      "joins": [
+        40000,
+        42000,
+        80000,
+        82000,
+        84000,
+        88000,
+        96000,
+        112000,
+        136000
+      ]
+    },
+    "fixed_rational_checks_passed": 22,
+    "tests": {
+      "passed": 8,
+      "failed": 0
+    },
+    "formal": {
+      "workflow_run": 47620895259,
+      "workflow_job": 145991493631,
+      "workflow_commit": "ff932d4ce86295f040b0edf3d205a396c82ab406",
+      "new_declarations": 2,
+      "cumulative_producer_audits": 29,
+      "status": "PASS_PRODUCER_CI_BRIDGE_ONLY"
+    },
+    "all_index_cubic": "PRODUCER_PROOF_CANDIDATE_CONDITIONAL_ON_ARCHIVED_ENCLOSURES_AND_ANALYTIC_REVIEW",
+    "universal_reciprocal_increment_bound": "UNPROVED_NOT_NEEDED_FOR_THIS_ROUTE",
+    "new_quadrature_regeneration": false,
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "local_archive_sha256": "4bf63975662a250e0d50575ff72e36d6daf85a55e6cce4590ba61785f05c6611",
+    "local_archive_bytes": 28463,
+    "local_archive_manifest_entries": 24,
+    "local_archive_zip_entries": 25,
     "RH": "UNPROVED",
     "GRH": "UNPROVED",
     "PF_infinity": "UNPROVED"
