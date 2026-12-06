@@ -1,0 +1,135 @@
+{
+  "checkpoint": "CERT31-40",
+  "parent_commit": "9ba552536c77237f4f5b2a2566a137a1433fe678",
+  "classification": "PRODUCER_CONDITIONAL_REGIONAL_EXTENSION_NOT_CERTIFIED",
+  "distinct_passing_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "parent_manifest_entries_verified": 35,
+  "parent_zip_entries_verified": 36,
+  "moment_reproduction": {
+    "moment_indices": [
+      0,
+      1300
+    ],
+    "precision": 480,
+    "fresh_enclosures": 2602,
+    "historical_overlap_comparisons": 5204,
+    "parent_overlap_comparisons": 3204,
+    "fresh_cross_grid_overlaps": 1301,
+    "relative_width_upper_approx": {
+      "1024": "1.040738625990779e-346",
+      "2048": "1.258245728386782e-475"
+    }
+  },
+  "regions": [
+    {
+      "T": 110,
+      "degree": 1600,
+      "interpolation_degree": 111,
+      "segments": 494,
+      "winding": 121,
+      "conditional": true
+    },
+    {
+      "T": 114,
+      "degree": 1600,
+      "interpolation_degree": 127,
+      "segments": 514,
+      "winding": 126,
+      "conditional": true
+    },
+    {
+      "T": 116,
+      "status": "INCONCLUSIVE_OLD_MOMENTS"
+    },
+    {
+      "T": 140,
+      "degree": 2600,
+      "interpolation_degree": 155,
+      "segments": 666,
+      "winding": 164,
+      "conditional": true,
+      "input_scope": "SINGLE_FRESH_GRID_1024"
+    },
+    {
+      "T": 150,
+      "degree": 2600,
+      "interpolation_degree": 155,
+      "segments": 728,
+      "winding": 179,
+      "conditional": true,
+      "input_scope": "SINGLE_FRESH_GRID_1024",
+      "total_component_error_approx": 1.3681070458670848e-102,
+      "min_margin_approx": 2.2274578755439156e-102
+    }
+  ],
+  "new_distinct_regional_zero_brackets": 73,
+  "intersection_T150_replay": "NOT_RUN",
+  "intersection_T150_uniform_error_approx": 2.4105127555014517e-230,
+  "T200": "INCONCLUSIVE_PREFLIGHT_NO_CONTOUR_ATTEMPT",
+  "T200_strip_bound_approx": 4.123524661690658e+35,
+  "T200_planning": {
+    "tail_budget": "1e-160",
+    "cauchy_radius": 512,
+    "min_index_for_R201": 1634,
+    "min_index_for_R210": 1714,
+    "scope": "tail only; no contour certificate"
+  },
+  "solid_minors": {
+    "orders": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "passed_by_order": [
+      799,
+      798,
+      797,
+      796,
+      795,
+      794
+    ],
+    "total_passed": 4779,
+    "negative": 0,
+    "inconclusive": 0,
+    "scope": "contiguous minors of finite prefix only"
+  },
+  "schur_minors": {
+    "max_partition_weight": 18,
+    "passed": 1596,
+    "negative": 0,
+    "inconclusive": 0,
+    "scope": "finite Jacobi-Trudi determinants"
+  },
+  "structural_contour_audits_passed": 4,
+  "tests": {
+    "new": 24,
+    "inherited_anchor": 16,
+    "total_passed": 40,
+    "failed": 0
+  },
+  "formal": {
+    "workflow_run": 47583565511,
+    "separate_checker": "PASS_PRODUCER_CI",
+    "clean_source": "IN_PROGRESS_NOT_CONFIRMED"
+  },
+  "registry": {
+    "simulation_only": true,
+    "recovery_tests_passed": 8,
+    "production_authorization": false,
+    "crash_fault_injection": "NOT_RUN"
+  },
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "universal_hyperbolicity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "hecke_23_grh": "UNPROVED",
+  "external_acceptance": "NOT_OBTAINED",
+  "local_archive_sha256": "8ebe0aeadfe21e8777baa07729c400d51af58dd30006d1c0427dd8d40d837de3",
+  "local_archive_manifest_entries": 51,
+  "local_archive_zip_entries": 52,
+  "archive_remote_status": "NOT_UPLOADED"
+}
