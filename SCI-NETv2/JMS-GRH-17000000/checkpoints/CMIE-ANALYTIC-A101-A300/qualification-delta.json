@@ -1,0 +1,115 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A101-A300",
+  "parent_commit": "00b2c02d99adf058eef7dff4715ee399e397e461",
+  "classification": "CONDITIONAL_ALL_INDEX_DEGREES_5_8_PROOF_CANDIDATES_NOT_CERTIFIED",
+  "parent_manifest_checks": 23,
+  "parent_zip_entries": 24,
+  "analytical_tail_start": 150000,
+  "previous_quintic_sextic_threshold": "1000000000000000000000000000000",
+  "finite_replay": {
+    "degrees": {
+      "5": {
+        "shifts": [
+          0,
+          159995
+        ],
+        "passed": 159996,
+        "direct": 159978,
+        "fallback": 18,
+        "overlap": 9996
+      },
+      "6": {
+        "shifts": [
+          0,
+          159994
+        ],
+        "passed": 159995,
+        "direct": 159968,
+        "fallback": 27,
+        "overlap": 9995
+      },
+      "7": {
+        "shifts": [
+          0,
+          159993
+        ],
+        "passed": 159994,
+        "direct": 159893,
+        "fallback": 101,
+        "overlap": 9994
+      },
+      "8": {
+        "shifts": [
+          0,
+          159992
+        ],
+        "passed": 159993,
+        "direct": 159823,
+        "fallback": 170,
+        "overlap": 9993
+      }
+    },
+    "total_passed": 639978,
+    "inconclusive": 0,
+    "source_files_per_replay": 20,
+    "archives_per_replay": 5,
+    "intersections_per_replay": 160010,
+    "scale_digits": 50
+  },
+  "rational_checks": 87,
+  "sign_witness_checks": 30,
+  "conservative_rational_checks": 58,
+  "normalized_eta_caps": {
+    "3": "1/125",
+    "4": "1/250",
+    "5": "1/250",
+    "6": "1/200",
+    "7": "7/1000",
+    "8": "1/100"
+  },
+  "regression_tests": {
+    "new": 8,
+    "inherited": 8,
+    "total": 16,
+    "failed": 0
+  },
+  "formal": {
+    "workflow_run": 47709393361,
+    "workflow_job": 146271294597,
+    "workflow_commit": "ee511715f80a5bc29b58038f45073882f4b21709",
+    "source_commit": "34e40e3b5740aa2b3a2840b9016b701a1c351d69",
+    "lean_version": "4.35.0",
+    "new_declarations": 4,
+    "cumulative_producer_audits": 39,
+    "status": "PASS_PRODUCER_CI_AUXILIARY_IDENTITIES_AND_SIGNS_ONLY",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "new_quadrature_regeneration": false,
+  "conditional_all_index_degrees": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "degrees_9_and_above": "ALL_INDEX_UNPROVED",
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "200 grouped checkpoint labels, not 200 separate executed tests",
+  "local_archive_bytes": 55604,
+  "local_archive_sha256": "451b26ccfc17e279dd3ddc3a6732c7dc52b6ecfd17fdaf6e4870c7e32bd76ccc",
+  "local_archive_manifest_entries": 30,
+  "local_archive_zip_entries": 31,
+  "archive_remote_status": "NOT_UPLOADED"
+}
