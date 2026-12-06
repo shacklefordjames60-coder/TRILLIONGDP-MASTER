@@ -37,7 +37,7 @@ theorem matched_moment_integral_lt {α : Type*} [MeasurableSpace α]
 
 /-- A sufficient rational inequality on consecutive normalized deficits. -/
 theorem cubic_deficit_sufficient (a b : ℝ)
-    (ha : 0 < a) (hb : 0 < b) (ha1 : a < 1) (hb1 : b < 1)
+    (ha : 0 < a) (hb : 0 < b) (ha1 : a < 1)
     (h : (a-b)^2 ≤ a*b*(a+b)) :
     0 < 4*a*b-(a+b-a*b)^2 := by
   have hp : 0 < a+b-a*b := by
