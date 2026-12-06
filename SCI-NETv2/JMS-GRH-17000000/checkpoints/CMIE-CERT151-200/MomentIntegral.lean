@@ -25,7 +25,8 @@ theorem matched_moment_integral_le {α : Type*} [MeasurableSpace α]
           (v t-a)*(v t-b)*d t := by ring
       _ ≤ 0 := hs t
   have hI := integral_nonpos (μ := μ) hsign
-  rw [integral_add (h2.sub hA) hB, integral_sub h2 hA, integral_const_mul,
+  have hSub : Integrable (fun t => v t ^ 2 * d t - (a+b)*(v t*d t)) μ := h2.sub hA
+  rw [integral_add hSub hB, integral_sub h2 hA, integral_const_mul,
     integral_const_mul, hz0, hz1] at hI
   simpa using hI
 
