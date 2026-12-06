@@ -1,0 +1,82 @@
+{
+  "checkpoint": "CERT751-1500-REMEDIATION-01",
+  "parent_commit": "cb81fc16df617171dbeb188b0816c426cbb0ecb6",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "parent_manifest_verified": 52,
+  "parent_zip_entries_verified": 53,
+  "moment": {
+    "range": [
+      82000,
+      84000
+    ],
+    "enclosures": 4002,
+    "intersections": 2001,
+    "attachment": true,
+    "precision_bits": 1536,
+    "grids": [
+      512,
+      1024
+    ],
+    "relative_widths_approx": [
+      "2.286761e-52",
+      "1.874704e-273"
+    ],
+    "historical_comparisons": 0,
+    "contiguous_max_index": 84000
+  },
+  "contour": {
+    "regions": [
+      {
+        "L": 1016,
+        "T": 1024,
+        "count": 17,
+        "segments": 76,
+        "error_approx": "1.11985186454e-710",
+        "margin_approx": "2.87643785443e-699"
+      },
+      {
+        "L": 1024,
+        "T": 1032,
+        "count": 17,
+        "segments": 71,
+        "error_approx": "6.88917391748e-716",
+        "margin_approx": "4.85821738461e-704"
+      }
+    ],
+    "new_zeros": 34,
+    "shared_component_comparisons": 12,
+    "contiguous_height": 1032,
+    "conditional_count": 1862,
+    "conditional": true
+  },
+  "solid": {
+    "order_max": 150,
+    "input_max_index": 160,
+    "scale_digits": 7000,
+    "total": 12814,
+    "new_orders_117_150": 969,
+    "prior_rows_reconciled": 115,
+    "cumulative_reported": 11710
+  },
+  "tests": {
+    "new_passed": 5,
+    "inherited_passed": 11,
+    "total": 16,
+    "failed": 0
+  },
+  "formal_audits_inherited": 24,
+  "new_formal_declarations": 0,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "universal_positivity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "checkpoint_scope": "Remediation of grouped earlier objectives; 1001–1500 not individually executed.",
+  "local_archive_bytes": 6323506,
+  "local_archive_sha256": "11e761a3e5a84388eec4c896422ff2f362ee07fda80f8523832f4215b8fb8939",
+  "local_archive_manifest_entries": 76,
+  "local_archive_zip_entries": 77,
+  "archive_remote_status": "NOT_UPLOADED"
+}
