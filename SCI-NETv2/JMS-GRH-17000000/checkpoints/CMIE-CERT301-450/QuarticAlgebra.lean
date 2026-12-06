@@ -13,7 +13,8 @@ theorem hermite_four_nonnegative (r₁ r₂ r₃ r₄ a b c d : ℝ) :
   dsimp
   have h : 0 ≤ (a+b*r₁+c*r₁^2+d*r₁^3)^2 + (a+b*r₂+c*r₂^2+d*r₂^3)^2 +
       (a+b*r₃+c*r₃^2+d*r₃^3)^2 + (a+b*r₄+c*r₄^2+d*r₄^3)^2 := by positivity
-  convert h using 1 <;> ring
+  convert h using 1
+  ring
 #print axioms quartic_shift
 #print axioms hermite_four_nonnegative
 end CMIE
