@@ -1,0 +1,118 @@
+{
+  "checkpoint": "CERT451-600",
+  "parent_commit": "db87c6a9fe7ab4eae5fe8cb2d2fbca48ff3a0de5",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "parent_archive_manifest_checks": 80,
+  "parent_archive_zip_entries": 81,
+  "contiguous_moment_coverage": [
+    0,
+    40000
+  ],
+  "dense_80000_attempts": "TIMED_OUT_NO_COMPLETE_OUTPUT",
+  "sparse_moment": {
+    "index": 80000,
+    "precision_bits": 1536,
+    "grids": [
+      512,
+      1024
+    ],
+    "fresh_enclosures": 2,
+    "cross_grid_intersections": 1,
+    "relative_widths_approx": [
+      "4.47251305e-65",
+      "1.44859395e-321"
+    ],
+    "historical_overlap_comparisons": 0,
+    "local_historical_archive_max_index": 65542
+  },
+  "direct_fourier": {
+    "precision_bits": 4096,
+    "grid": 1024,
+    "cutoff": 8,
+    "nonzero_pointwise_samples": 5,
+    "prior_m0_overlaps": 3,
+    "prior_T620_component_overlaps": 4,
+    "conditional": true
+  },
+  "local_contours": [
+    {
+      "L": 620,
+      "T": 621,
+      "degree": 192,
+      "segments": 11,
+      "winding": 2,
+      "real_brackets": 2,
+      "uniform_error_approx": "9.56104707922e-523",
+      "min_margin_approx": "3.79477398898e-423",
+      "conditional": true
+    },
+    {
+      "L": 999,
+      "T": 1000,
+      "degree": 192,
+      "segments": 19,
+      "winding": 1,
+      "real_brackets": 1,
+      "uniform_error_approx": "6.18170989728e-749",
+      "min_margin_approx": "1.96160850903e-684",
+      "conditional": true
+    }
+  ],
+  "contiguous_regional_count": 1020,
+  "contiguous_height": 621,
+  "disconnected_region_count": 1,
+  "new_distinct_regional_zeros": 3,
+  "unverified_gap": [
+    621,
+    999
+  ],
+  "full_T1000": "NOT_VERIFIED",
+  "quintic": {
+    "attempted": 39996,
+    "positive_Hermite": 39996,
+    "inconclusive": 0,
+    "universal": "UNPROVED"
+  },
+  "sextic": {
+    "attempted": 39995,
+    "positive_Hermite": 39995,
+    "inconclusive": 0,
+    "universal": "UNPROVED"
+  },
+  "solid_minors": {
+    "orders": [
+      41,
+      60
+    ],
+    "input_max_index": 72,
+    "new_positive": 470,
+    "cumulative": 8625,
+    "total_replayed_orders_2_60": 2537,
+    "scale_digits": 2200
+  },
+  "formal": {
+    "new_declarations": 0,
+    "cumulative_producer_audits": 21,
+    "original_uncached_source": "INHERITED_PASS"
+  },
+  "tests": {
+    "new": 14,
+    "passed": 14,
+    "failed": 0
+  },
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "production_authorization": false,
+  "PF_infinity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "full_historical_replay": "NOT_RUN",
+  "local_archive_sha256": "a1eb08e9bc1c0b9987ce1728cacc073be3a8763fc76be931f0d79b8977bf9156",
+  "local_archive_bytes": 488169,
+  "local_archive_manifest_entries": 52,
+  "local_archive_zip_entries": 53,
+  "archive_remote_status": "NOT_UPLOADED",
+  "checkpoint_scope": "150 grouped identifiers, not 150 independently executed tests"
+}
