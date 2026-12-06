@@ -1,0 +1,157 @@
+{
+  "checkpoint": "CERT110-150",
+  "parent_commit": "d5a7538bc125b6c886339d4d21aee67f0a48ca05",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "requested_checkpoint_count": 41,
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "parent_manifest_entries_verified": 59,
+  "parent_zip_entries_verified": 60,
+  "moment_reproduction": {
+    "indices": [
+      0,
+      5000
+    ],
+    "precision_bits": 2304,
+    "backend": "MPFR 4.2.2",
+    "grids": [
+      1024,
+      2048
+    ],
+    "enclosures": 10002,
+    "cross_grid_intersections": 5001,
+    "historical_overlap_comparisons": 20004,
+    "parent_overlap_comparisons": 12004,
+    "relative_width_upper_approx": {
+      "1024": "2.8934889e-341",
+      "2048": "9.6642939e-690"
+    }
+  },
+  "regions": [
+    {
+      "T": 220,
+      "degree": 6000,
+      "interpolation_degree": 239,
+      "blocks": 442,
+      "segments": 1168,
+      "winding": 289,
+      "real_brackets": 289,
+      "conditional": true,
+      "uniform_error_approx": "3.001e-257",
+      "min_margin_approx": "3.678087831272312e-150"
+    },
+    {
+      "T": 250,
+      "degree": 6000,
+      "interpolation_degree": 111,
+      "blocks": 502,
+      "segments": 1364,
+      "winding": 338,
+      "real_brackets": 338,
+      "conditional": true,
+      "uniform_error_approx": "3.598586496742707e-226",
+      "min_margin_approx": "2.5343645748254605e-170",
+      "local_component_error_scope": "block-specific; no comparison of global max error with global min margin"
+    }
+  ],
+  "contour_inputs": "CERT100 3000 moment two-grid intersection",
+  "new_distinct_regional_zeros": 81,
+  "all_index_quadratic_Jensen": "CLASSICAL_INTERVAL_ASSISTED_PRODUCER_DERIVATION_NOT_FORMALIZED_OR_REVIEWED",
+  "fourth_derivative": {
+    "interval": [
+      "13/10",
+      "18/5"
+    ],
+    "grid": 100,
+    "intervals": 230,
+    "truncation": 24,
+    "max_upper_exact": "-108726926090539294625094496192963071/50000000000000000000000000000000000"
+  },
+  "order_three_solid_replay": {
+    "offsets": [
+      0,
+      4998
+    ],
+    "attempted": 4999,
+    "passed": 4999,
+    "inconclusive": 0,
+    "overlaps_prior_checks": true
+  },
+  "solid_minors": {
+    "orders": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "attempted": 958,
+    "first_positive": 728,
+    "first_inconclusive": 230,
+    "refined_positive": 230,
+    "final_positive": 958,
+    "cumulative_higher_order_reported": 7701
+  },
+  "ordinary_schur": {
+    "weights": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "new_passed": 16897,
+    "cumulative": 28628
+  },
+  "skew_schur": {
+    "outer_weights": [
+      5,
+      16
+    ],
+    "inner_weights": [
+      1,
+      4
+    ],
+    "passed": 9061
+  },
+  "formal": {
+    "workflow_run": 47590577941,
+    "workflow_job": 145895755238,
+    "source_commit": "b210385d5171c8857c9c069b4baded24927b4fc1",
+    "workflow_commit": "65dee5cfc60eef373ce5cdd4b6bf878c9a20ebd6",
+    "new_declarations": 4,
+    "total_declarations": 11,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "status": "PASS_PRODUCER_CI_ALGEBRA_ONLY",
+    "analytic_moment_premises_formalized": false,
+    "uncached_source": "IN_PROGRESS_NOT_CONFIRMED"
+  },
+  "sign_replay": {
+    "T220": 289,
+    "T250": 338,
+    "backend": "pure Python integer Horner",
+    "scope": "sign brackets, structural checks, local bound and reflection checks, not full independent contour replay"
+  },
+  "tests": {
+    "new": 16,
+    "inherited": 41,
+    "total_fresh": 57,
+    "failed": 0
+  },
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "production_authorization": false,
+  "PF3": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "full_historical_replay": "NOT_RUN",
+  "external_acceptance": "NOT_OBTAINED",
+  "local_archive_sha256": "f33970f59befb5cbff61c73e667cb88e7caa83164ad0963e2fd27eae37f20217",
+  "local_archive_bytes": 51822068,
+  "local_archive_manifest_entries": 64,
+  "local_archive_zip_entries": 65,
+  "numerical_archive_remote_status": "NOT_UPLOADED"
+}
