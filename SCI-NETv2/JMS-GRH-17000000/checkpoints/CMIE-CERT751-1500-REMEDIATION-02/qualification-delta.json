@@ -1,0 +1,131 @@
+{
+  "checkpoint": "CERT751-1500-REMEDIATION-02",
+  "parent_commit": "1a0365bab0ac048500a119835bf0c5c45c0d37aa",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "parent_manifest_verified": 76,
+  "parent_zip_entries_verified": 77,
+  "moments": {
+    "blocks": [
+      {
+        "range": [
+          84000,
+          88000
+        ],
+        "enclosures": 8002,
+        "intersections": 4001,
+        "attachment": true,
+        "widths_approx": [
+          "5.392026e-389",
+          "6.282623e-458"
+        ]
+      },
+      {
+        "range": [
+          88000,
+          96000
+        ],
+        "enclosures": 16002,
+        "intersections": 8001,
+        "attachment": true,
+        "widths_approx": [
+          "1.214987e-240",
+          "6.686353e-458"
+        ]
+      }
+    ],
+    "contiguous_max_index": 96000,
+    "new_unique_indices": 12000,
+    "contiguous_enclosures": 24004,
+    "cross_grid_intersections": 12002,
+    "grids": [
+      1024,
+      2048
+    ],
+    "sparse": {
+      "index": 160000,
+      "enclosures": 2,
+      "intersection": true,
+      "widths_approx": [
+        "4.565137e-177",
+        "9.137913e-458"
+      ],
+      "contiguous": false
+    },
+    "historical_overlap_comparisons": 0
+  },
+  "contour": {
+    "regions": [
+      {
+        "L": 1032,
+        "T": 1040,
+        "count": 17,
+        "segments": 70
+      },
+      {
+        "L": 1040,
+        "T": 1048,
+        "count": 18,
+        "segments": 72
+      },
+      {
+        "L": 1048,
+        "T": 1056,
+        "count": 16,
+        "segments": 73
+      },
+      {
+        "L": 1056,
+        "T": 1064,
+        "count": 17,
+        "segments": 78
+      }
+    ],
+    "new_zeros": 68,
+    "new_segments": 293,
+    "shared_component_comparisons": 24,
+    "contiguous_height": 1064,
+    "conditional_count": 1930,
+    "conditional": true
+  },
+  "disconnected_contour": {
+    "L": 1492,
+    "T": 1500,
+    "count": 19,
+    "segments": 77,
+    "degree": 384,
+    "precision_bits": 4096,
+    "uniform_error_approx": "1.49210436473e-1057",
+    "margin_approx": "1.48473844616e-1023",
+    "conditional": true,
+    "alias_bound": "classical Poisson summation and shifted-line estimate, cutoff 9",
+    "direct_sample_overlap_pass": 3,
+    "direct_sample_grid": 2048
+  },
+  "unverified_gap": [
+    1064,
+    1492
+  ],
+  "solid_order_max_inherited": 150,
+  "solid_minors_cumulative_inherited": 11710,
+  "formal_audits_inherited": 24,
+  "new_formal_declarations": 0,
+  "tests": {
+    "new_passed": 8,
+    "inherited_passed": 16,
+    "total": 24,
+    "failed": 0
+  },
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "universal_positivity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "checkpoint_scope": "Remediation of grouped earlier objectives; CERT1001–1500 not individually executed.",
+  "local_archive_bytes": 12928672,
+  "local_archive_sha256": "626e39010eaabb50d2cc9406fcc1584373583d7ae483b5e019dba75ea9c01193",
+  "local_archive_manifest_entries": 50,
+  "local_archive_zip_entries": 51,
+  "archive_remote_status": "NOT_UPLOADED"
+}
