@@ -16,12 +16,14 @@ theorem reciprocal_deficit_sufficient (r s : ℝ)
 theorem reciprocal_deficit_identity (r s : ℝ) (hr : r ≠ 0) (hs : s ≠ 0) :
     (4*(1/r)*(1/s)-(1/r+1/s-1/(r*s))^2)*(r*s)^2 =
       4*r*s-(r+s-1)^2 := by
-  field_simp [hr, hs] <;> ring
+  field_simp [hr, hs]
+  ring
 
 /-- Algebraic slope identity used in the tilted-kernel reduction. -/
 theorem reciprocal_slope_identity (a d e : ℝ) (hd : d ≠ 0) (he : e ≠ 0) :
     (a+e)/e-a/d = 1+a*(d-e)/(d*e) := by
-  field_simp [hd, he] <;> ring
+  field_simp [hd, he]
+  ring
 
 #print axioms reciprocal_deficit_sufficient
 #print axioms reciprocal_deficit_identity
