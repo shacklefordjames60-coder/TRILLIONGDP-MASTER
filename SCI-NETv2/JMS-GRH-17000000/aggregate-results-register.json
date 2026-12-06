@@ -1,7 +1,7 @@
 {
-  "schema_version": "3.8.0",
+  "schema_version": "3.9.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CMIE-ANALYTIC-A61-A100_CONDITIONAL_FIXED_DEGREE_FRAMEWORK_NOT_CERTIFIED",
+  "checkpoint": "CMIE-ANALYTIC-A101-A300_CONDITIONAL_DEGREES_5_8_BRIDGES_NOT_CERTIFIED",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -517,7 +517,10 @@
     "analytic_a61_a100_quintic_replay_passed": 159996,
     "analytic_a61_a100_sextic_replay_passed": 159995,
     "analytic_a61_a100_conditional_tail_start": "1000000000000000000000000000000",
-    "analytic_a61_a100_new_formal_declarations_passed": 4
+    "analytic_a61_a100_new_formal_declarations_passed": 4,
+    "analytic_a101_a300_finite_replay_passed": 639978,
+    "analytic_a101_a300_conditional_tail_start": 150000,
+    "analytic_a101_a300_new_formal_declarations_passed": 4
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -587,7 +590,8 @@
     "Analytical A01–A10: existing moment intervals replayed at all 159998 finite cubic shifts; reciprocal-deficit increments enclosed strictly between 1 and 2 on that domain only. Algebraic sufficient condition and tilted-kernel reduction derived; all-index kernel-specific inequality unproved. Three additional Lean algebra declarations passed producer CI. No new integration, historical distinct configurations, independent approval or RH/GRH proof. Earlier finite numerical objectives inherited.",
     "Analytical A11–A40: explicit derivative bounds for the specified eta-product kernel yield a producer large-index cubic proof candidate from n=150000. The fresh finite arithmetic replay through n=159997 overlaps 9998 shifts. The combined all-index degree-three claim is conditional on the archived moment enclosures and review of the classical analytical argument. The two new Lean declarations verify only a scaled algebraic inequality and gap-free logical coverage, not the analytical or quadrature premises. The stronger reciprocal increment bound remains unproved and is unnecessary for this route. No new historical configurations or independent approval; RH/GRH and PF-infinity remain unproved.",
     "A41–A60: same-producer cubic audit found no blocking error. Stronger truncated curvature and fourth-cumulant estimates give an explicit quartic tail proof candidate from n=150000. The fresh finite direct sign replay through n=159996 overlaps 9997 shifts; all-index quartic claim remains conditional on archived quadrature enclosures and analytical review. Two Lean declarations verify only algebraic sign implications, not full analysis. No new moment integrations or distinct historical configurations, independent approval or RH/GRH proof. Full evidence archive separate.",
-    "A61–A100: full finite quintic and sextic replay passed. Covering-hypergraph expansion and fixed-degree Hermite limit argument are producer analytical results conditional on kernel premises. Effective degree-five/six tail begins at conservative n=10^30; finite-to-infinite bridges remain open. Four Lean declarations verify auxiliary sign transfer and exact Hermite witnesses only, not the complete covering identity or analysis. No new quadrature or distinct historical configurations, independent acceptance or RH/GRH proof. Full archive separately downloadable."
+    "A61–A100: full finite quintic and sextic replay passed. Covering-hypergraph expansion and fixed-degree Hermite limit argument are producer analytical results conditional on kernel premises. Effective degree-five/six tail begins at conservative n=10^30; finite-to-infinite bridges remain open. Four Lean declarations verify auxiliary sign transfer and exact Hermite witnesses only, not the complete covering identity or analysis. No new quadrature or distinct historical configurations, independent acceptance or RH/GRH proof. Full archive separately downloadable.",
+    "A101–A300: saddle-localized Gaussian comparison with Hermite moment cancellations gives a conditional analytic tail from n=150000 for degrees 5–8. Fresh replays of archived moment intervals cover each remaining finite domain and overlap the tail. The combined proof candidates remain conditional on the correctness of the original quadrature enclosures and analytic derivation; four new Lean declarations verify only polynomial recurrence identities and witness signs. No fresh integration or distinct historical configurations; all-index degree 9 and higher, unrestricted PF-infinity, RH/GRH and independent acceptance remain open. Full package separately downloadable. Checkpoint labels are grouped activities."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -2824,6 +2828,121 @@
     "local_archive_bytes": 33467,
     "local_archive_manifest_entries": 23,
     "local_archive_zip_entries": 24,
+    "archive_remote_status": "NOT_UPLOADED"
+  },
+  "qualification_extension_ANALYTIC_A101_A300": {
+    "checkpoint": "CMIE-ANALYTIC-A101-A300",
+    "parent_commit": "00b2c02d99adf058eef7dff4715ee399e397e461",
+    "classification": "CONDITIONAL_ALL_INDEX_DEGREES_5_8_PROOF_CANDIDATES_NOT_CERTIFIED",
+    "parent_manifest_checks": 23,
+    "parent_zip_entries": 24,
+    "analytical_tail_start": 150000,
+    "previous_quintic_sextic_threshold": "1000000000000000000000000000000",
+    "finite_replay": {
+      "degrees": {
+        "5": {
+          "shifts": [
+            0,
+            159995
+          ],
+          "passed": 159996,
+          "direct": 159978,
+          "fallback": 18,
+          "overlap": 9996
+        },
+        "6": {
+          "shifts": [
+            0,
+            159994
+          ],
+          "passed": 159995,
+          "direct": 159968,
+          "fallback": 27,
+          "overlap": 9995
+        },
+        "7": {
+          "shifts": [
+            0,
+            159993
+          ],
+          "passed": 159994,
+          "direct": 159893,
+          "fallback": 101,
+          "overlap": 9994
+        },
+        "8": {
+          "shifts": [
+            0,
+            159992
+          ],
+          "passed": 159993,
+          "direct": 159823,
+          "fallback": 170,
+          "overlap": 9993
+        }
+      },
+      "total_passed": 639978,
+      "inconclusive": 0,
+      "source_files_per_replay": 20,
+      "archives_per_replay": 5,
+      "intersections_per_replay": 160010,
+      "scale_digits": 50
+    },
+    "rational_checks": 87,
+    "sign_witness_checks": 30,
+    "conservative_rational_checks": 58,
+    "normalized_eta_caps": {
+      "3": "1/125",
+      "4": "1/250",
+      "5": "1/250",
+      "6": "1/200",
+      "7": "7/1000",
+      "8": "1/100"
+    },
+    "regression_tests": {
+      "new": 8,
+      "inherited": 8,
+      "total": 16,
+      "failed": 0
+    },
+    "formal": {
+      "workflow_run": 47709393361,
+      "workflow_job": 146271294597,
+      "workflow_commit": "ee511715f80a5bc29b58038f45073882f4b21709",
+      "source_commit": "34e40e3b5740aa2b3a2840b9016b701a1c351d69",
+      "lean_version": "4.35.0",
+      "new_declarations": 4,
+      "cumulative_producer_audits": 39,
+      "status": "PASS_PRODUCER_CI_AUXILIARY_IDENTITIES_AND_SIGNS_ONLY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "new_quadrature_regeneration": false,
+    "conditional_all_index_degrees": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "degrees_9_and_above": "ALL_INDEX_UNPROVED",
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "RH": "UNPROVED",
+    "GRH": "UNPROVED",
+    "PF_infinity": "UNPROVED",
+    "checkpoint_scope": "200 grouped checkpoint labels, not 200 separate executed tests",
+    "local_archive_bytes": 55604,
+    "local_archive_sha256": "451b26ccfc17e279dd3ddc3a6732c7dc52b6ecfd17fdaf6e4870c7e32bd76ccc",
+    "local_archive_manifest_entries": 30,
+    "local_archive_zip_entries": 31,
     "archive_remote_status": "NOT_UPLOADED"
   }
 }
