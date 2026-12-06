@@ -1,0 +1,125 @@
+{
+  "checkpoint": "CERT601-750",
+  "parent_commit": "279f011fa9a50596b6fa6e7e7853d5768994c421",
+  "classification": "PRODUCER_QUALIFICATION_PARTIAL_NOT_CERTIFIED",
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "parent_archive_manifest_checks": 52,
+  "parent_archive_zip_entries": 53,
+  "contiguous_moment_coverage": [
+    0,
+    80000
+  ],
+  "new_range_moments": {
+    "ranges": [
+      [
+        40000,
+        42000
+      ],
+      [
+        42000,
+        80000
+      ]
+    ],
+    "fresh_enclosures": 80004,
+    "cross_grid_intersections": 40002,
+    "historical_overlap_comparisons": 102176,
+    "parent_attachment_comparisons": 8,
+    "joint_four_way_attachments": [
+      40000,
+      42000,
+      80000
+    ],
+    "historical_archive_max_index": 65542,
+    "precision_bits": 1536,
+    "grids": [
+      512,
+      1024
+    ],
+    "relative_widths_upper_range": [
+      "4.47251305e-65",
+      "1.44859395e-321"
+    ]
+  },
+  "contour": {
+    "new_rectangles": 53,
+    "replayed_segments_new": 3316,
+    "new_region_zeros_all": 773,
+    "contiguous_height": "1000",
+    "contiguous_count": 1794,
+    "shared_component_overlap_checks": 324,
+    "failed_centers": []
+  },
+  "contour_gap_closed": [
+    621,
+    999
+  ],
+  "conditional": true,
+  "direct_fourier_new_shift": "3/2",
+  "hermite": {
+    "7": {
+      "attempted": 39994,
+      "passed": 39994,
+      "inconclusive": 0
+    },
+    "8": {
+      "attempted": 39993,
+      "passed": 39993,
+      "inconclusive": 0
+    },
+    "9": {
+      "attempted": 39992,
+      "passed": 39992,
+      "inconclusive": 0
+    },
+    "10": {
+      "attempted": 39991,
+      "passed": 39991,
+      "inconclusive": 0
+    }
+  },
+  "hermite_new_total": 159970,
+  "solid_minors": {
+    "orders": [
+      61,
+      100
+    ],
+    "input_max_index": 110,
+    "new_positive": 1260,
+    "total_replayed": 6039,
+    "cumulative": 9885,
+    "scale_digits": 4000
+  },
+  "formal": {
+    "workflow_run": 47601132371,
+    "workflow_job": 145929353739,
+    "source_commit": "1312316788c7414492072328b3ed4c53f9b97a2f",
+    "workflow_commit": "3c9559b6a3b54e9689a982df44475e670eb16597",
+    "new_declarations": 3,
+    "cumulative": 24,
+    "status": "PASS_PRODUCER_CI_GRAM_ALGEBRA_ONLY",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "tests": {
+    "new": 14,
+    "passed": 14,
+    "failed": 0
+  },
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "production_authorization": false,
+  "PF_infinity": "UNPROVED",
+  "classical_rh": "UNPROVED",
+  "global_grh": "UNPROVED",
+  "full_historical_replay": "NOT_RUN",
+  "checkpoint_scope": "150 grouped identifiers, not 150 separate executed tests",
+  "archive_remote_status": "NOT_UPLOADED",
+  "local_archive_sha256": "282ebc08aeab0771b1bc19d395e37f94b7a7bc0f0a352637d2a49820126fb0c0",
+  "local_archive_bytes": 49607297,
+  "local_archive_manifest_entries": 159,
+  "local_archive_zip_entries": 160
+}
