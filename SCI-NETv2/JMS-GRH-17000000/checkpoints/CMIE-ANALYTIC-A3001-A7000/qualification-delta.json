@@ -1,0 +1,117 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A3001-A7000",
+  "parent_commit": "7155f94da400c95048bc30fa6c997686f48cd644",
+  "classification": "CONDITIONAL_DEGREE57_ALL_INDEX_CANDIDATE_NOT_CERTIFIED",
+  "parent_manifest_checks": 638,
+  "parent_zip_entries": 639,
+  "finite": [
+    {
+      "degree": 53,
+      "passed": 159948,
+      "shifts": [
+        0,
+        159947
+      ],
+      "direct": 103074,
+      "adaptive": 56493,
+      "cached_subset": 56423,
+      "fallback": 381,
+      "chunks": 160,
+      "overlap": 48,
+      "inconclusive": 0
+    },
+    {
+      "degree": 56,
+      "passed": 159945,
+      "shifts": [
+        0,
+        159944
+      ],
+      "direct": 95162,
+      "adaptive": 64254,
+      "cached_subset": 64177,
+      "fallback": 529,
+      "chunks": 160,
+      "overlap": 45,
+      "inconclusive": 0
+    },
+    {
+      "degree": 57,
+      "passed": 159944,
+      "shifts": [
+        0,
+        159943
+      ],
+      "direct": 93997,
+      "adaptive": 65323,
+      "cached_subset": 65247,
+      "fallback": 624,
+      "chunks": 160,
+      "overlap": 44,
+      "inconclusive": 0
+    }
+  ],
+  "finite_total": 479837,
+  "tail_start": 159900,
+  "conditional_max_all_index_degree": 57,
+  "tail_audits": [
+    {
+      "method": "signed",
+      "constants": 228,
+      "passed": 1254,
+      "attempted": 1284
+    },
+    {
+      "method": "direct_signed",
+      "constants": 228,
+      "passed": 1260,
+      "attempted": 1284
+    },
+    {
+      "method": "tight",
+      "constants": 232,
+      "passed": 1260,
+      "attempted": 1284
+    },
+    {
+      "method": "final_tight",
+      "constants": 217,
+      "passed": 113,
+      "attempted": 119
+    }
+  ],
+  "degree58": {
+    "passed_witnesses": 57,
+    "attempted": 59,
+    "fine_relative_margin": -0.0001772005714673986,
+    "finite_replay": "NOT_RUN"
+  },
+  "ratio_sha256": "aa00ccaedd988bf6af82ae62cf4dd1581ecdf24666bdb137d242d62be1c9bc58",
+  "ratio_count": 159999,
+  "native_python_coefficient_matches": 2366,
+  "reference_samples": 42,
+  "regression_tests_passed": 8,
+  "formal": {
+    "run": 47843699916,
+    "job": 146713744567,
+    "source_commit": "4a1766ba933855db636b5085c406a844d0cb992c",
+    "workflow_commit": "c4c49e9decb507ae068bdc1bf671590c0a95dbd3",
+    "new_declarations": 4,
+    "cumulative_producer_audits": 56,
+    "status": "PASS_PRODUCER_CI_AUXILIARY_ONLY"
+  },
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "new_quadrature": false,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "4000 grouped labels; not individually executed",
+  "local_archive_sha256": "a0a4a1501f90e357a620297e1022bba45bece42322234fde02e3a512578d18b7",
+  "local_archive_bytes": 2481136,
+  "local_archive_manifest_entries": 1566,
+  "local_archive_zip_entries": 1567,
+  "archive_remote_status": "NOT_UPLOADED"
+}
