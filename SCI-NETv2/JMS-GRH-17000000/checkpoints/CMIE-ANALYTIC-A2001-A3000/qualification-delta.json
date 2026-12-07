@@ -1,0 +1,75 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A2001-A3000",
+  "parent_commit": "febc4c09869c15d894d0be56707ff0936104fd12",
+  "classification": "CONDITIONAL_DEGREE50_ALL_INDEX_CANDIDATE_DEGREE53_TAIL_UNBRIDGED_NOT_CERTIFIED",
+  "parent_manifest_checks": 129,
+  "parent_zip_entries": 130,
+  "finite50": {
+    "passed": 159951,
+    "shifts": [
+      0,
+      159950
+    ],
+    "chunks": 160,
+    "resumed_chunks": 43,
+    "direct": 110678,
+    "adaptive": 49032,
+    "cached_subset": 48967,
+    "fallback": 241,
+    "inconclusive": 0,
+    "tail_start": 150000,
+    "overlap": 9951
+  },
+  "cubic_tail50": {
+    "rational_checks": 216,
+    "passing_witnesses_degrees41_50": 465,
+    "min_relative_margin": 0.0011938416176067825
+  },
+  "variance_tail53": {
+    "threshold": 159900,
+    "rational_checks": 223,
+    "passing_witnesses_degrees41_53": 624,
+    "attempted_signs_through64": 1284,
+    "min_relative_margin": 0.00270514062692064,
+    "finite_samples_passed": 168,
+    "overlap_sample_count": 48,
+    "remaining_finite_shifts": 159780,
+    "degree54_inconclusive": true
+  },
+  "ratio260": {
+    "count": 159999,
+    "containments": 159999,
+    "decimal_digits": 280,
+    "scale_digits": 260,
+    "sha256": "aa00ccaedd988bf6af82ae62cf4dd1581ecdf24666bdb137d242d62be1c9bc58",
+    "source_files": 20,
+    "archives": 5,
+    "intersections": 160010
+  },
+  "reference_coefficient_matches": 1020,
+  "reference_samples": 20,
+  "new_regression_tests_passed": 6,
+  "formal": {
+    "run": 47810448945,
+    "job": 146599172359,
+    "source_commit": "4143b6047319d4086c854062a9942d50641c4b21",
+    "workflow_commit": "7c6bf47fa85ace2ea646c02848f579f649777c20",
+    "new_declarations": 3,
+    "cumulative_producer_audits": 52,
+    "status": "PASS_AUXILIARY_ONLY"
+  },
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_configurations": 0,
+  "new_quadrature": false,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "1000 grouped labels; not individually executed",
+  "local_archive_sha256": "48bb514c895552d319b60a5b4163d9ca6eb52075aca74ba5986f0cc69d923ad8",
+  "local_archive_bytes": 24036838,
+  "local_archive_manifest_entries": 638,
+  "local_archive_zip_entries": 639,
+  "archive_remote_status": "NOT_UPLOADED"
+}
