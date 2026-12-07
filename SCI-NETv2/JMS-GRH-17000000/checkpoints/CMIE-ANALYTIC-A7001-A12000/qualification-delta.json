@@ -1,0 +1,129 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A7001-A12000",
+  "parent_commit": "2a33014922dabf4cea8f45684a3c4ea70b90fa44",
+  "classification": "CONDITIONAL_DEGREE64_ALL_INDEX_CANDIDATE_NOT_CERTIFIED",
+  "parent_manifest_checks": 1566,
+  "parent_zip_entries": 1567,
+  "finite": [
+    {
+      "degree": 58,
+      "passed": 159943,
+      "shifts": [
+        0,
+        159942
+      ],
+      "fixed": 96352,
+      "adaptive": 62890,
+      "fallback": 700,
+      "exact_rescue": 1,
+      "root_brackets": 58,
+      "overlap": 43,
+      "inconclusive": 0
+    },
+    {
+      "degree": 64,
+      "passed": 159937,
+      "shifts": [
+        0,
+        159936
+      ],
+      "fixed": 67642,
+      "adaptive": 90332,
+      "fallback": 1951,
+      "exact_rescue": 12,
+      "root_brackets": 768,
+      "initial_inconclusive": 779,
+      "repaired_shifts": [
+        39233,
+        39999
+      ],
+      "repair_passed": 767,
+      "overlap": 37,
+      "inconclusive": 0
+    }
+  ],
+  "finite_total": 319880,
+  "tail_start": 159900,
+  "conditional_max_all_index_degree": 64,
+  "piecewise_signed": {
+    "parameter_bins": 60,
+    "eta3_cap_approx": 0.0027202069687766203,
+    "constants_degree60": 277,
+    "constants_degree64": 289,
+    "degree58_signs": 59,
+    "degree58_min_relative_margin": 0.007827701947706463
+  },
+  "correlated_analytic": [
+    {
+      "degree": 60,
+      "bins": 16,
+      "signs": 976,
+      "alternate_sign_checks": 183
+    },
+    {
+      "degree": 64,
+      "bins": 32,
+      "signs": 2080,
+      "alternate_sign_checks": 195
+    }
+  ],
+  "moment_repair": {
+    "range": [
+      39233,
+      40065
+    ],
+    "precision_bits": 1536,
+    "grids": [
+      1024,
+      2048
+    ],
+    "fresh_enclosures": 1666,
+    "cross_grid_intersections": 833,
+    "prior_interval_comparisons": 3336,
+    "ratio_range": [
+      39233,
+      40063
+    ],
+    "ratio_containments": 831,
+    "old_ratio_sha256": "aa00ccaedd988bf6af82ae62cf4dd1581ecdf24666bdb137d242d62be1c9bc58",
+    "patched_ratio_sha256": "f1dcfd5a6f28145ad16708da4bafac8bd774e220ed65aaaa8df21134b3322e36"
+  },
+  "native_python_coefficient_matches": 1736,
+  "reference_samples": 28,
+  "log_hankel": {
+    "first_determinant_passed": 159997,
+    "shifts": [
+      0,
+      159996
+    ],
+    "sampled_shifts": 11,
+    "nested_matrix_checks": 110,
+    "maximum_sampled_order": 5,
+    "unrestricted": "OPEN"
+  },
+  "pure_cubic_comparison_obstruction": "PRODUCER_ANALYTICAL_DERIVATION",
+  "formal": {
+    "run": 47850968926,
+    "job": 146739233740,
+    "source_commit": "601b1a3518199b71210f149c3b56d7c42399148d",
+    "workflow_commit": "401d738d48f9a69d476194050c96b281b0a0e3c5",
+    "new_declarations": 3,
+    "cumulative_producer_audits": 59,
+    "status": "PASS_PRODUCER_CI_AUXILIARY_ONLY"
+  },
+  "regression_tests_passed": 8,
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "new_quadrature": true,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "5000 grouped labels; not individually executed",
+  "local_archive_sha256": "fd19aefb768b7998c9c8dda53e15332b75e8836e8a5b3c79f01113dc3b64bbb8",
+  "local_archive_bytes": 2075277,
+  "local_archive_manifest_entries": 1033,
+  "local_archive_zip_entries": 1034,
+  "archive_remote_status": "NOT_UPLOADED"
+}
