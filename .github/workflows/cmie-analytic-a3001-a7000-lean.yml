@@ -1,0 +1,67 @@
+name: CMIE analytic signed skew qualification
+on:
+  push:
+    branches: ['cmie/analytic-a3001-a7000']
+    paths: ['.github/workflows/cmie-analytic-a3001-a7000-lean.yml', 'SCI-NETv2/JMS-GRH-17000000/checkpoints/CMIE-ANALYTIC-A3001-A7000/SignedSkew.lean']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare isolated pinned Lake workspace
+        run: |
+          set -euo pipefail
+          base='SCI-NETv2/JMS-GRH-17000000'
+          mkdir -p cert17-lean-work
+          cp "$base/checkpoints/CMIE-CERT10-16/"{FiniteCertificate.lean,FiniteRootTheorem.lean,AxiomAudit.lean,lakefile.toml,lean-toolchain,expected-lean-dependencies.json} cert17-lean-work/
+          cp "$base/checkpoints/CMIE-CERT17/verify_lean_locked.sh" cert17-lean-work/
+          cp "$base/upstream_m0225/grh-compact/lake-manifest.json" cert17-lean-work/
+          cp "$base/checkpoints/CMIE-ANALYTIC-A3001-A7000/SignedSkew.lean" cert17-lean-work/
+          cd cert17-lean-work
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('lake-manifest.json')
+          m=json.loads(p.read_text())
+          m['name']='CMIEFiniteRoots'
+          expected=json.loads(Path('expected-lean-dependencies.json').read_text())['packages']
+          if {x['name']:x['rev'] for x in m['packages']} != expected:
+              raise SystemExit('manifest mismatch')
+          p.write_text(json.dumps(m,indent=2)+'\n')
+          PY
+          printf '\n[[lean_lib]]\nname = "FiniteCertificate"\n[[lean_lib]]\nname = "FiniteRootTheorem"\n' >> lakefile.toml
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: cert17-lean-work
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'true'
+          use-github-cache: 'false'
+      - name: Compile and audit
+        run: bash cert17-lean-work/verify_lean_locked.sh
+      - name: Signed skew kernel and axiom audit
+        working-directory: cert17-lean-work
+        run: |
+          set -euo pipefail
+          lake env lean -DwarningAsError=true SignedSkew.lean | tee pf2-axioms.log
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          required={'CMIE.variance_cap_factor','CMIE.variance_cap_order','CMIE.third_cumulant_hermite','CMIE.signed_third_cap'}
+          found={}
+          for line in Path('pf2-axioms.log').read_text().splitlines():
+              m=re.fullmatch(r"'([^']+)' depends on axioms: \[([^\]]*)\]",line)
+              if m: found[m[1]]={s.strip() for s in m[2].split(',') if s.strip()}
+              else: raise SystemExit('unexpected audit line: '+line)
+          if set(found)!=required or any(v-{'propext','Classical.choice','Quot.sound'} for v in found.values()): raise SystemExit('audit failed')
+          print('Four signed skew auxiliary declarations audited; analytical premises not formalized.')
+          PY
+
