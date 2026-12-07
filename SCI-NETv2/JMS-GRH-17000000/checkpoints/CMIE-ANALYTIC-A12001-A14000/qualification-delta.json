@@ -1,0 +1,81 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A12001-A14000",
+  "parent_commit": "45f0dc400e9548580b4ee0fbdd8e2b264c21ead0",
+  "classification": "BASE_HAMBURGER_EQUIVALENCE_FINITE_MEASURE_EVIDENCE_NOT_CERTIFIED",
+  "parent_manifest_checks": 1033,
+  "parent_zip_entries": 1034,
+  "ratio_sha256": "f1dcfd5a6f28145ad16708da4bafac8bd774e220ed65aaaa8df21134b3322e36",
+  "hankel_scans": [
+    {
+      "dimension": 5,
+      "shifts": [
+        0,
+        159989
+      ],
+      "nested_passes": 1599900
+    },
+    {
+      "dimension": 10,
+      "shifts": [
+        0,
+        159979
+      ],
+      "nested_passes": 3199600
+    }
+  ],
+  "nested_passes_total_including_rechecks": 4799500,
+  "unique_matrix_family_dimension_shift_checks": 3199700,
+  "sampled_hankel": {
+    "target_dimension": 80,
+    "shifts": 11,
+    "passed_nested_blocks": 788,
+    "base_unshifted_depth": 50,
+    "base_shifted_depth": 50,
+    "maximum_sampled_unshifted": 52,
+    "maximum_sampled_shifted": 51,
+    "first_unresolved_base_dimension": 51
+  },
+  "finite_measures": {
+    "count": 7,
+    "positive_nodes": 116,
+    "positive_weights": 116,
+    "inertia_endpoint_checks": 232,
+    "moment_overlaps": 232,
+    "node_width": "3e-60",
+    "base_max_dimension": 32
+  },
+  "native_python_samples": 12,
+  "transformed_moment_interval_matches": 240,
+  "base_unshifted_equivalence": "CLASSICAL_CONDITIONAL_REDUCTION",
+  "unrestricted_positivity": "OPEN",
+  "regression_tests_passed": 8,
+  "formal": {
+    "initial_run": 47853565213,
+    "initial_job": 146748365124,
+    "initial_status": "FAIL_TYPE_INFERENCE",
+    "corrected_run": 47854211601,
+    "corrected_job": 146750660370,
+    "corrected_source_commit": "a657ee87a640c5ad7a506ed1c8c40f6ef8c2308c",
+    "lean_version": "4.35.0",
+    "new_declarations": 3,
+    "cumulative_producer_audits": 62,
+    "status": "PASS_AUXILIARY_ONLY"
+  },
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "conditional_regional_zeros_inherited": 2886,
+  "contiguous_moment_max_index_inherited": 160000,
+  "conditional_all_index_degree_inherited": 64,
+  "new_quadrature": false,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "2000 grouped identifiers; not individually executed",
+  "local_archive_sha256": "110e1a6c52fcd98b37a5bc169d23ae0a042a42564fb3aa817be58400ad993cd6",
+  "local_archive_bytes": 169062,
+  "local_archive_manifest_entries": 66,
+  "local_archive_zip_entries": 67,
+  "archive_remote_status": "NOT_UPLOADED"
+}
