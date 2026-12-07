@@ -20,7 +20,7 @@ theorem atomic_even_moment_lower {ι : Type*} [Fintype ι]
     (w x : ι → ℝ) (hw : ∀ i, 0 ≤ w i) (j : ι) (k : ℕ) :
     w j * (x j ^ k)^2 ≤ ∑ i, w i * (x i ^ k)^2 := by
   classical
-  exact Finset.single_le_sum (fun i _ => mul_nonneg (hw i) (sq_nonneg _)) (Finset.mem_univ j)
+  exact Finset.single_le_sum (fun i _ => mul_nonneg (hw i) (sq_nonneg (x i ^ k))) (Finset.mem_univ j)
 
 #print axioms atomic_square_nonnegative
 #print axioms atomic_shifted_nonnegative
