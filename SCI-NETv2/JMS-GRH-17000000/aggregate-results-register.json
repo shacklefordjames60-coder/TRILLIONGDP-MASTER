@@ -1,7 +1,7 @@
 {
-  "schema_version": "3.11.0",
+  "schema_version": "3.12.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CMIE-ANALYTIC-A501-A750_DEGREE21_CONDITIONAL_HIGHER_TAILS_UNBRIDGED_NOT_CERTIFIED",
+  "checkpoint": "CMIE-ANALYTIC-A751-A2000_CONDITIONAL_DEGREE40_ALL_INDEX_NOT_CERTIFIED",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -527,7 +527,11 @@
     "analytic_a501_a750_finite_replay_passed": 159980,
     "analytic_a501_a750_conditional_max_all_index_degree": 21,
     "analytic_a501_a750_conditional_max_tail_degree": 32,
-    "analytic_a501_a750_new_formal_declarations_passed": 3
+    "analytic_a501_a750_new_formal_declarations_passed": 3,
+    "analytic_a751_a2000_degree32_replay_passed": 159969,
+    "analytic_a751_a2000_degree40_replay_passed": 159961,
+    "analytic_a751_a2000_conditional_max_all_index_degree": 40,
+    "analytic_a751_a2000_new_formal_declarations_passed": 3
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -600,7 +604,8 @@
     "A61–A100: full finite quintic and sextic replay passed. Covering-hypergraph expansion and fixed-degree Hermite limit argument are producer analytical results conditional on kernel premises. Effective degree-five/six tail begins at conservative n=10^30; finite-to-infinite bridges remain open. Four Lean declarations verify auxiliary sign transfer and exact Hermite witnesses only, not the complete covering identity or analysis. No new quadrature or distinct historical configurations, independent acceptance or RH/GRH proof. Full archive separately downloadable.",
     "A101–A300: saddle-localized Gaussian comparison with Hermite moment cancellations gives a conditional analytic tail from n=150000 for degrees 5–8. Fresh replays of archived moment intervals cover each remaining finite domain and overlap the tail. The combined proof candidates remain conditional on the correctness of the original quadrature enclosures and analytic derivation; four new Lean declarations verify only polynomial recurrence identities and witness signs. No fresh integration or distinct historical configurations; all-index degree 9 and higher, unrestricted PF-infinity, RH/GRH and independent acceptance remain open. Full package separately downloadable. Checkpoint labels are grouped activities.",
     "A301–A500: connected-hypergraph exponential decomposition preserves Hermite-basis cancellations. Extended inherited saddle estimates and exact directed connected-component recurrence give conditional degree 9–16 tail candidates at n>=150000. Finite replays of existing moments overlap those tails (1279908 passing checks; no new distinct historical configurations). Four auxiliary Lean declarations passed; full combinatorial and analytical formalization, original quadrature validation and independent acceptance remain pending. No claims of all-index degree >=17, unrestricted PF-infinity or RH/GRH. Full package separately downloadable. Checkpoint identifiers denote grouped activities.",
-    "A501–A750: wider saddle-window rational bounds give conditional analytical tails through degree 21 at 150000, degree 28 at 600000 and degree 32 at 2000000. Only degree 21 has a new full finite bridge, via 159980 native GMP interval replays and the downward reciprocal-derivative implication; degrees 22–32 remain unbridged. Forty Python/native comparisons share archived moment input, no fresh quadrature. Generic positive-sequence degree obstructions do not apply as counterexamples to the eta-product kernel. Three auxiliary Lean discriminant lemmas passed, not complete analytical formalization. Independent gates, historical distinct count and RH/GRH status unchanged; full archive separate. Checkpoint labels are grouped activities."
+    "A501–A750: wider saddle-window rational bounds give conditional analytical tails through degree 21 at 150000, degree 28 at 600000 and degree 32 at 2000000. Only degree 21 has a new full finite bridge, via 159980 native GMP interval replays and the downward reciprocal-derivative implication; degrees 22–32 remain unbridged. Forty Python/native comparisons share archived moment input, no fresh quadrature. Generic positive-sequence degree obstructions do not apply as counterexamples to the eta-product kernel. Three auxiliary Lean discriminant lemmas passed, not complete analytical formalization. Independent gates, historical distinct count and RH/GRH status unchanged; full archive separate. Checkpoint labels are grouped activities.",
+    "A751–A2000: quadratic saddle-score subtraction and sharper saddle-location constants produce conditional analytical tails through degree 40 at n>=150000. Complete degree 32 and 40 finite replays of archived moments overlap these tails; initially inconclusive cases resolved by exact interval sign verification. New 180-digit directed Decimal ratio calculation uses the same archived moment inputs, not fresh quadrature. Three auxiliary Lean declarations passed; the continuous analytical estimates are not fully formalized. No new distinct historical configurations or independent approvals. All-index degree >=41, unrestricted PF-infinity, classical RH and global GRH remain open. Archive separately downloadable; 1250 labels denote grouped work, not individually completed tests."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -3211,5 +3216,110 @@
     "local_archive_manifest_entries": 51,
     "local_archive_zip_entries": 52,
     "archive_remote_status": "NOT_UPLOADED"
+  },
+  "qualification_extension_ANALYTIC_A751_A2000": {
+    "checkpoint": "CMIE-ANALYTIC-A751-A2000",
+    "parent_commit": "1715b048c9b4f7afc4ac1796dbbd8da69e9367ff",
+    "classification": "CONDITIONAL_DEGREE40_ALL_INDEX_PROOF_CANDIDATE_NOT_CERTIFIED",
+    "parent_integrity": {
+      "manifest_checks": 51,
+      "zip_entries": 52,
+      "sha256": "525542d9fcecea18bfcda904da76160cdf79a34937c6cd94e8a2d3ebeaddfff2"
+    },
+    "analytical_tail_start": 150000,
+    "refined32": {
+      "rational_checks": 115,
+      "optimized_sign_checks": 408,
+      "failed_initial_degrees": [
+        30,
+        31,
+        32
+      ]
+    },
+    "tighter40": {
+      "rational_checks": 142,
+      "optimized_sign_checks": 708,
+      "min_relative_margin_approx": "0.10976706471771763"
+    },
+    "finite32": {
+      "shifts": [
+        0,
+        159968
+      ],
+      "direct": 148128,
+      "hermite_fallback": 4853,
+      "adaptive": 6969,
+      "exact_rescue": 19,
+      "root_brackets": 608,
+      "passed": 159969,
+      "inconclusive": 0,
+      "overlap": 9969
+    },
+    "finite40": {
+      "shifts": [
+        0,
+        159960
+      ],
+      "direct": 139536,
+      "adaptive": 20356,
+      "hermite_fallback": 68,
+      "exact_rescue": 1,
+      "root_brackets": 40,
+      "passed": 159961,
+      "inconclusive": 0,
+      "overlap": 9961
+    },
+    "ratio160": {
+      "source_files": 20,
+      "archives": 5,
+      "intersections": 160010,
+      "joins": [
+        40000,
+        42000,
+        80000,
+        82000,
+        84000,
+        88000,
+        96000,
+        112000,
+        136000
+      ],
+      "count": 159999,
+      "decimal_digits": 180,
+      "scale_digits": 160,
+      "sha256": "a45100272ed567c2d1d3e5cea38e25a2e6ab8a1542e1577f03eea851f8b7c7e4"
+    },
+    "ratio_containments": 159999,
+    "reference_samples": 20,
+    "coefficient_interval_matches": 820,
+    "new_regression_tests_passed": 8,
+    "formal": {
+      "workflow_run": 47745893871,
+      "workflow_job": 146387492359,
+      "workflow_commit": "c11ca6e8a28896e86bd21449b761b74a42f3bf82",
+      "new_declarations": 3,
+      "cumulative_producer_audits": 49,
+      "status": "PASS_PRODUCER_CI_AUXILIARY_ONLY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "new_quadrature_regeneration": false,
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "all_index_degrees_41_and_above": "OPEN",
+    "RH": "UNPROVED",
+    "GRH": "UNPROVED",
+    "PF_infinity": "UNPROVED",
+    "checkpoint_scope": "1250 grouped labels; not individually executed",
+    "archive_remote_status": "NOT_UPLOADED",
+    "local_archive_bytes": 13916043,
+    "local_archive_sha256": "4bd5c185d6b3b3c58e3f6ed418551f33830c5746cfb791a6f289a794cb675ee0",
+    "local_archive_manifest_entries": 129,
+    "local_archive_zip_entries": 130
   }
 }
