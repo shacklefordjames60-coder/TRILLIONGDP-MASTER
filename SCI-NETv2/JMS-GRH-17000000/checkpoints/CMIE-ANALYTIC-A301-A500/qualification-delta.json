@@ -1,0 +1,136 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A301-A500",
+  "parent_commit": "5f84805c476c7a4c3043e1796694ea3e76aaa5ef",
+  "classification": "CONDITIONAL_ALL_INDEX_DEGREES_9_16_PROOF_CANDIDATES_NOT_CERTIFIED",
+  "analytical_tail_start": 150000,
+  "finite_replay": {
+    "degrees": {
+      "9": {
+        "direct": 159616,
+        "fallback": 376,
+        "passed": 159992,
+        "shifts": [
+          0,
+          159991
+        ],
+        "tail_overlap": 9992,
+        "inconclusive": 0
+      },
+      "10": {
+        "direct": 159381,
+        "fallback": 610,
+        "passed": 159991,
+        "shifts": [
+          0,
+          159990
+        ],
+        "tail_overlap": 9991,
+        "inconclusive": 0
+      },
+      "11": {
+        "direct": 159046,
+        "fallback": 944,
+        "passed": 159990,
+        "shifts": [
+          0,
+          159989
+        ],
+        "tail_overlap": 9990,
+        "inconclusive": 0
+      },
+      "12": {
+        "direct": 158609,
+        "fallback": 1380,
+        "passed": 159989,
+        "shifts": [
+          0,
+          159988
+        ],
+        "tail_overlap": 9989,
+        "inconclusive": 0
+      },
+      "13": {
+        "direct": 158101,
+        "fallback": 1887,
+        "passed": 159988,
+        "shifts": [
+          0,
+          159987
+        ],
+        "tail_overlap": 9988,
+        "inconclusive": 0
+      },
+      "14": {
+        "direct": 157420,
+        "fallback": 2567,
+        "passed": 159987,
+        "shifts": [
+          0,
+          159986
+        ],
+        "tail_overlap": 9987,
+        "inconclusive": 0
+      },
+      "15": {
+        "direct": 156528,
+        "fallback": 3458,
+        "passed": 159986,
+        "shifts": [
+          0,
+          159985
+        ],
+        "tail_overlap": 9986,
+        "inconclusive": 0
+      },
+      "16": {
+        "direct": 155738,
+        "fallback": 4247,
+        "passed": 159985,
+        "shifts": [
+          0,
+          159984
+        ],
+        "tail_overlap": 9985,
+        "inconclusive": 0
+      }
+    },
+    "total_passed": 1279908,
+    "direct": 1264439,
+    "fallback": 15469,
+    "inconclusive": 0,
+    "decimal_digits": 110,
+    "scale_digits": 90,
+    "source_files_per_replay": 20,
+    "archives_per_replay": 5,
+    "intersections_per_replay": 160010
+  },
+  "sign_witness_checks": 108,
+  "regression_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "formal": {
+    "workflow_run": 47738760549,
+    "workflow_job": 146364854547,
+    "source_commit": "428c81b6537c57dad0dbf4c058a468c4e8ce46ab",
+    "workflow_commit": "6a6e54dda892cb392fe7589dafeb353966cecb2e",
+    "new_declarations": 4,
+    "cumulative_producer_audits": 43,
+    "status": "PASS_PRODUCER_CI_AUXILIARY_ONLY"
+  },
+  "new_quadrature_regeneration": false,
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "all_index_degree_17_and_above": "OPEN",
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "200 grouped labels; not 200 individual executed tests",
+  "local_archive_bytes": 58582,
+  "local_archive_sha256": "b1d50fdfa96d3bef0070c8f8dbdfae5b78d4cb8e85158c87681662acc6b31ed7",
+  "local_archive_manifest_entries": 35,
+  "local_archive_zip_entries": 36,
+  "archive_remote_status": "NOT_UPLOADED"
+}
