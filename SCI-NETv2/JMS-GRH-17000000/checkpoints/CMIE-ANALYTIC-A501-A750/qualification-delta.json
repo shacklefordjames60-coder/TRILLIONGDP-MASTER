@@ -1,0 +1,122 @@
+{
+  "checkpoint": "CMIE-ANALYTIC-A501-A750",
+  "parent_commit": "be19c25b7df078beef9a86d53de19af7f8df357c",
+  "classification": "CONDITIONAL_DEGREE21_ALL_INDEX_CANDIDATE_HIGHER_TAILS_UNBRIDGED_NOT_CERTIFIED",
+  "parent_integrity": {
+    "manifest_checks": 35,
+    "zip_entries": 36,
+    "sha256": "b1d50fdfa96d3bef0070c8f8dbdfae5b78d4cb8e85158c87681662acc6b31ed7"
+  },
+  "analytic_tails": [
+    {
+      "threshold": 150000,
+      "max_consecutive_degree": 21,
+      "constant_checks": 79,
+      "witness_pass": 237,
+      "witness_attempted": 408,
+      "all_index_bridge": true
+    },
+    {
+      "threshold": 600000,
+      "max_consecutive_degree": 28,
+      "constant_checks": 79,
+      "witness_pass": 388,
+      "witness_attempted": 408,
+      "all_index_bridge": false
+    },
+    {
+      "threshold": 2000000,
+      "max_consecutive_degree": 32,
+      "constant_checks": 79,
+      "witness_pass": 408,
+      "witness_attempted": 408,
+      "all_index_bridge": false
+    }
+  ],
+  "connected_majorant_scale_digits": 160,
+  "central_window": [
+    -16,
+    16
+  ],
+  "degree21_finite": {
+    "direct": 147445,
+    "fallback": 12535,
+    "passed": 159980,
+    "inconclusive": 0,
+    "overlap": 9980,
+    "shifts": [
+      0,
+      159979
+    ]
+  },
+  "ratio_provenance": {
+    "source_files": 20,
+    "archives": 5,
+    "intersections": 160010,
+    "joins": [
+      40000,
+      42000,
+      80000,
+      82000,
+      84000,
+      88000,
+      96000,
+      112000,
+      136000
+    ],
+    "count": 159999,
+    "decimal_digits": 110,
+    "scale_digits": 90,
+    "sha256": "96c03b7bbae2a3a6a3c93ebc541130cbcd72b66004b4f10e1be5ab628bb807c2"
+  },
+  "native_reference_samples": 40,
+  "coefficient_interval_matches": 880,
+  "new_conditional_all_index_degrees": [
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "higher_degrees_22_32": "TAIL_CANDIDATES_ONLY_FINITE_BRIDGES_OPEN",
+  "generic_obstruction": {
+    "nonstrict_infinite": "PRODUCER_DERIVATION",
+    "strict_finite": {
+      "degree": 22,
+      "negative_roots": 20,
+      "derivative_negative_roots": 21,
+      "reciprocal_derivative_negative_roots": 21
+    },
+    "strict_infinite": "PRODUCER_EXISTENCE_ARGUMENT_USING_POLYA_SCHUR"
+  },
+  "formal": {
+    "workflow_run": 47740780656,
+    "workflow_job": 146371229625,
+    "source_commit": "d04096bd228bcce5408c0c9bf7ff21909c8e70f3",
+    "workflow_commit": "03e4add83ee9d5614bab1e2c8f86e1c394bb3b45",
+    "lean_version": "4.35.0",
+    "new_declarations": 3,
+    "cumulative_producer_audits": 46,
+    "status": "PASS_PRODUCER_CI_AUXILIARY_ALGEBRA_ONLY"
+  },
+  "tests": {
+    "new": 8,
+    "inherited": 8,
+    "total": 16,
+    "failed": 0
+  },
+  "historical_passing_configurations_unchanged": 17199761,
+  "new_distinct_historical_configurations": 0,
+  "new_quadrature_regeneration": false,
+  "independent_gates_approved": 0,
+  "independently_certified_artifacts": 0,
+  "RH": "UNPROVED",
+  "GRH": "UNPROVED",
+  "PF_infinity": "UNPROVED",
+  "checkpoint_scope": "250 grouped labels; not 250 independently executed tests",
+  "local_archive_bytes": 7933242,
+  "local_archive_sha256": "525542d9fcecea18bfcda904da76160cdf79a34937c6cd94e8a2d3ebeaddfff2",
+  "local_archive_manifest_entries": 51,
+  "local_archive_zip_entries": 52,
+  "archive_remote_status": "NOT_UPLOADED"
+}
