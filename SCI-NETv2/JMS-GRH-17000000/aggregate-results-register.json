@@ -1,7 +1,7 @@
 {
-  "schema_version": "3.15.0",
+  "schema_version": "3.16.0",
   "project": "JMS-GRH-17000000",
-  "checkpoint": "CMIE-ANALYTIC-A7001-A12000_CONDITIONAL_DEGREE64_NOT_CERTIFIED",
+  "checkpoint": "CMIE-ANALYTIC-A12001-A14000_BASE_HAMBURGER_REDUCTION_NOT_CERTIFIED",
   "register_date": "2026-12-05",
   "classification": "PRODUCER_SIDE_CONDITIONAL_COMPUTATIONAL_CERTIFICATES",
   "source_commit": "71c2e504f2da2f42786ef851b00ad118dce0edf6",
@@ -348,7 +348,7 @@
     "recovered_batch_fraction_sample_evaluations_recorded": 2160,
     "recovered_batch_full_replay_recorded": true,
     "fresh_full_replay_this_update": false,
-    "fresh_integration_this_update": true,
+    "fresh_integration_this_update": false,
     "register_reconciliation_passed": true,
     "parent_checkpoint_manifest_checks_reverified": 160,
     "new_fraction_sample_evaluations": 0,
@@ -543,7 +543,11 @@
     "analytic_a7001_a12000_finite_replays_passed": 319880,
     "analytic_a7001_a12000_conditional_max_all_index_degree": 64,
     "analytic_a7001_a12000_hankel_determinants_passed": 159997,
-    "analytic_a7001_a12000_new_formal_declarations_passed": 3
+    "analytic_a7001_a12000_new_formal_declarations_passed": 3,
+    "analytic_a12001_a14000_hankel_nested_passes": 4799500,
+    "analytic_a12001_a14000_base_hankel_depth": 50,
+    "analytic_a12001_a14000_finite_measures": 7,
+    "analytic_a12001_a14000_new_formal_declarations_passed": 3
   },
   "certification": {
     "independent_gates_approved": 0,
@@ -620,7 +624,8 @@
     "A751–A2000: quadratic saddle-score subtraction and sharper saddle-location constants produce conditional analytical tails through degree 40 at n>=150000. Complete degree 32 and 40 finite replays of archived moments overlap these tails; initially inconclusive cases resolved by exact interval sign verification. New 180-digit directed Decimal ratio calculation uses the same archived moment inputs, not fresh quadrature. Three auxiliary Lean declarations passed; the continuous analytical estimates are not fully formalized. No new distinct historical configurations or independent approvals. All-index degree >=41, unrestricted PF-infinity, classical RH and global GRH remain open. Archive separately downloadable; 1250 labels denote grouped work, not individually completed tests.",
     "A2001–A3000: cubic score refinement gives conditional degree50 tail at n>=150000, complete 159951-shift finite replay with zero inconclusive. A variance-refined quartic score estimate extends conditional tail through degree53 at n>=159900; only 168 sampled finite shifts passed, including all 48 overlap shifts, with 159780 untested. Degree54 sign bound inconclusive. Original quadrature reused; 280-digit directed Decimal ratio regeneration and 1020 native/Python coefficient comparisons are not independent moment regeneration. Three auxiliary Lean declarations passed; continuous analytical premises remain unformalized. No new distinct historical configurations, no independent approval, no unrestricted PF-infinity or RH/GRH proof. 1000 labels denote grouped work rather than individually executed tests. Full package separate.",
     "A3001–A7000: signed third-cumulant and variance refinement gives conditional degree57 analytical tail from n>=159900. Complete degree53,56,57 finite replays of existing ratio intervals passed (479837 repeated checks); no new distinct historical configurations or moment quadrature. Degree58 fails two sufficient sign margins even after finer witness optimization, finite degree58 replay not run. Four auxiliary Lean declarations passed, not full continuous analytical proof. Unbounded base-degree reduction clarifies but does not establish unrestricted hyperbolicity. Independent approval 0/8, no RH/GRH/PF-infinity proof; 4000 checkpoint labels are grouped activities, not individually executed. Archive is separate.",
-    "A7001–A12000: piecewise signed skew and parameter-correlated cubic connected-component comparison yield conditional tails through degree64 from n>=159900. Complete degree58 and degree64 finite replays passed after exact root-isolation rescues and a 767-shift repair using fresh directed MPFR quadrature over moment indices39233–40065. Refined ratio intervals contained in parent cache; original numerical count unchanged. Classical log-derivative Stieltjes moment criterion is an equivalent unrestricted proof target for the specified entire function, but all-order Hankel positivity remains unproved. Three auxiliary Lean declarations passed, not the full continuous analytical proof. Independent gates 0/8; no RH/global GRH/PF-infinity proof. 5000 labels denote grouped work rather than individually executed tests. Archive separately downloadable."
+    "A7001–A12000: piecewise signed skew and parameter-correlated cubic connected-component comparison yield conditional tails through degree64 from n>=159900. Complete degree58 and degree64 finite replays passed after exact root-isolation rescues and a 767-shift repair using fresh directed MPFR quadrature over moment indices39233–40065. Refined ratio intervals contained in parent cache; original numerical count unchanged. Classical log-derivative Stieltjes moment criterion is an equivalent unrestricted proof target for the specified entire function, but all-order Hankel positivity remains unproved. Three auxiliary Lean declarations passed, not the full continuous analytical proof. Independent gates 0/8; no RH/global GRH/PF-infinity proof. 5000 labels denote grouped work rather than individually executed tests. Archive separately downloadable.",
+    "A12001–A14000: classical Hamburger reduction isolates one unshifted base-shift Hankel family as an equivalent unrestricted proof target under the inherited entire-function premises. Completed dimension5 and dimension10 finite scans, sampled base depth50 and seven finite spectral measures reuse the repaired interval cache, not fresh quadrature. Finite-prefix obstruction explicitly excludes extrapolation to all dimensions. Three auxiliary Lean atomic-measure inequalities passed after a type-inference correction; the full analytic equivalence remains unformalized. Historical distinct count and conditional all-index degree64 unchanged. Independent gates 0/8, RH/global GRH/PF-infinity unproved. 2000 checkpoint labels are grouped activities rather than individually executed tests; full package separate."
   ],
   "source_commit_role": "verified parent CERT09 commit; new commit recorded separately",
   "qualification_extension": {
@@ -3656,6 +3661,87 @@
     "local_archive_bytes": 2075277,
     "local_archive_manifest_entries": 1033,
     "local_archive_zip_entries": 1034,
+    "archive_remote_status": "NOT_UPLOADED"
+  },
+  "qualification_extension_ANALYTIC_A12001_A14000": {
+    "checkpoint": "CMIE-ANALYTIC-A12001-A14000",
+    "parent_commit": "45f0dc400e9548580b4ee0fbdd8e2b264c21ead0",
+    "classification": "BASE_HAMBURGER_EQUIVALENCE_FINITE_MEASURE_EVIDENCE_NOT_CERTIFIED",
+    "parent_manifest_checks": 1033,
+    "parent_zip_entries": 1034,
+    "ratio_sha256": "f1dcfd5a6f28145ad16708da4bafac8bd774e220ed65aaaa8df21134b3322e36",
+    "hankel_scans": [
+      {
+        "dimension": 5,
+        "shifts": [
+          0,
+          159989
+        ],
+        "nested_passes": 1599900
+      },
+      {
+        "dimension": 10,
+        "shifts": [
+          0,
+          159979
+        ],
+        "nested_passes": 3199600
+      }
+    ],
+    "nested_passes_total_including_rechecks": 4799500,
+    "unique_matrix_family_dimension_shift_checks": 3199700,
+    "sampled_hankel": {
+      "target_dimension": 80,
+      "shifts": 11,
+      "passed_nested_blocks": 788,
+      "base_unshifted_depth": 50,
+      "base_shifted_depth": 50,
+      "maximum_sampled_unshifted": 52,
+      "maximum_sampled_shifted": 51,
+      "first_unresolved_base_dimension": 51
+    },
+    "finite_measures": {
+      "count": 7,
+      "positive_nodes": 116,
+      "positive_weights": 116,
+      "inertia_endpoint_checks": 232,
+      "moment_overlaps": 232,
+      "node_width": "3e-60",
+      "base_max_dimension": 32
+    },
+    "native_python_samples": 12,
+    "transformed_moment_interval_matches": 240,
+    "base_unshifted_equivalence": "CLASSICAL_CONDITIONAL_REDUCTION",
+    "unrestricted_positivity": "OPEN",
+    "regression_tests_passed": 8,
+    "formal": {
+      "initial_run": 47853565213,
+      "initial_job": 146748365124,
+      "initial_status": "FAIL_TYPE_INFERENCE",
+      "corrected_run": 47854211601,
+      "corrected_job": 146750660370,
+      "corrected_source_commit": "a657ee87a640c5ad7a506ed1c8c40f6ef8c2308c",
+      "lean_version": "4.35.0",
+      "new_declarations": 3,
+      "cumulative_producer_audits": 62,
+      "status": "PASS_AUXILIARY_ONLY"
+    },
+    "historical_passing_configurations_unchanged": 17199761,
+    "new_distinct_historical_configurations": 0,
+    "conditional_regional_zeros_inherited": 2886,
+    "contiguous_moment_max_index_inherited": 160000,
+    "conditional_all_index_degree_inherited": 64,
+    "new_quadrature": false,
+    "independent_gates_approved": 0,
+    "independently_certified_artifacts": 0,
+    "RH": "UNPROVED",
+    "GRH": "UNPROVED",
+    "PF_infinity": "UNPROVED",
+    "checkpoint_scope": "2000 grouped identifiers; not individually executed",
+    "local_archive_sha256": "110e1a6c52fcd98b37a5bc169d23ae0a042a42564fb3aa817be58400ad993cd6",
+    "local_archive_bytes": 169062,
+    "local_archive_manifest_entries": 66,
+    "local_archive_zip_entries": 67,
     "archive_remote_status": "NOT_UPLOADED"
   }
 }
