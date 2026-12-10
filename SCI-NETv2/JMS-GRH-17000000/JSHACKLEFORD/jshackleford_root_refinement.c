@@ -1,0 +1,8 @@
+/* Conditional root refinement: exact fixed-point Horner and sign bracketing. */
+#include <stdio.h>
+#include <gmp.h>
+#define N 2500
+#define B 20000
+mpz_t p[N+1],S,err,t,u;
+void eval(mpz_t out,mpz_t x,int der){mpz_set_ui(out,0);for(int k=N;k>=der;k--){mpz_mul(t,out,x);mpz_fdiv_q_2exp(out,t,B);if(der)mpz_addmul_ui(out,p[k],k);else mpz_add(out,out,p[k]);}}
+int main(int argc,char**argv){if(argc!=3)return 2;FILE*f=fopen(argv[1],"r"),*g=fopen(argv[2],"r");if(!f||!g)return 2;mpz_inits(S,err,t,u,NULL);mpz_set_ui(S,1);mpz_mul_2exp(S,S,B);if(gmp_fscanf(f,"%Zx",err)!=1)return 2;mpz_add_ui(err,err,N+1);for(int k=0;k<=N;k++){mpz_init(p[k]);if(gmp_fscanf(f,"%Zx",p[k])!=1)return 2;}mpz_t l,h,sl,sh,x,v,d,step,rad,xl,xh,vl,vh,nl,nh,ss;mpz_inits(l,h,sl,sh,x,v,d,step,rad,xl,xh,vl,vh,nl,nh,ss,NULL);mpz_mul(ss,S,S);mpz_set_ui(rad,1);mpz_mul_2exp(rad,rad,B-9500);int count=0;for(int i=0;i<52;i++){if(gmp_fscanf(g,"%Zx %Zx",l,h)!=2)return 2;mpz_fdiv_q(sl,ss,h);mpz_cdiv_q(sh,ss,l);mpz_add(x,sl,sh);mpz_fdiv_q_2exp(x,x,1);for(int z=0;z<2;z++){eval(v,x,0);eval(d,x,1);if(mpz_sgn(d)==0)break;mpz_mul(step,v,S);mpz_fdiv_q(step,step,d);mpz_sub(x,x,step);if(mpz_sgn(x)<=0||mpz_cmp(x,S)>=0)return 2;}mpz_sub(xl,x,rad);mpz_add(xh,x,rad);int ok=0;if(mpz_cmp(xl,sl)>=0&&mpz_cmp(xh,sh)<=0){eval(vl,xl,0);eval(vh,xh,0);if(mpz_sgn(vl)*mpz_sgn(vh)==-1){mpz_abs(vl,vl);mpz_abs(vh,vh);if(mpz_cmp(vl,err)>0&&mpz_cmp(vh,err)>0){mpz_fdiv_q(nl,ss,xh);mpz_cdiv_q(nh,ss,xl);if(mpz_cmp(nl,l)>=0&&mpz_cmp(nh,h)<=0){mpz_set(l,nl);mpz_set(h,nh);ok=1;count++;}}}}mpz_sub(u,h,l);fprintf(stderr,"%d %d widthbits %ld\n",i+1,ok,(long)mpz_sizeinbase(u,2)-B);gmp_printf("%Zx %Zx\n",l,h);}fprintf(stderr,"refined %d/52\n",count);return 0;}
