@@ -1,0 +1,26 @@
+{
+  "checkpoint": 1500000000000,
+  "classification": "TARGETED_NUMERICAL_REPLAY_NOT_RH_PROOF",
+  "method": "JS-RBS-001",
+  "fresh_full_replay": false,
+  "terms": 12000,
+  "precision_bits": 32768,
+  "upper_bands_per_polygon": 1344,
+  "extra_summation_bits": 40,
+  "samples": 66,
+  "parent_wide_positive": 57,
+  "refined_positive": 57,
+  "inconclusive": 9,
+  "negative": 0,
+  "strictly_tighter": 66,
+  "new_positive_classifications": 0,
+  "inherited_full_audit": {
+    "checkpoint": 400000000000,
+    "positive": 71752834,
+    "inconclusive": 253166,
+    "negative": 0,
+    "total_comparisons": 72006000,
+    "complete_through": 11710
+  },
+  "independent_gates": 0
+}
