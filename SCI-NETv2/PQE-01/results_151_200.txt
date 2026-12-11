@@ -1,0 +1,10 @@
+JShackleford PQE-151–200 — executed results and source integrity addendum
+Original local source blob 850e5707299da05c03564029ede917c92605be1c differs from remote due to one extra blank line before __main__. Local source was aligned to the remote byte sequence, verified Git blob b92f16badc662f81f30d3205b8a6800efcd00b53, and rerun with identical output. This supersedes the original tested blob listed in the attribution report for remote reproduction.
+symbolic identities: 3 PASS
+scale integral tests 50 max absolute error 1.7763568394002505e-15
+random states 2000 witness positive 527 NPT 1843 max missed log negativity 0.681489594964284 max bound excess 8.881784197001256e-16
+separable mixture controls 500 PASS
+selected loss case q,TA,TB 0.95 0.54 0.45 threshold 0.5029910535983717 EN 0.19758766895567687 bound 0.19758766895567687
+interval example witness margin 0.03225409713333083 EN lower 0.1642896584136882
+PASS: all state and scale assertions
+No remote CI or independent scientific review.
