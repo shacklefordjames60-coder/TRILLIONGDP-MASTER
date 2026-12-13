@@ -1,0 +1,18 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { generateKeyPairSync, sign } from 'node:crypto';
+import { resolve, manifestBytes, verifyManifest } from './dual_sync13.mjs';
+const {publicKey,privateKey}=generateKeyPairSync('ed25519');
+const m={schema:1,appId:'A',audience:'B',release:'a'.repeat(64),revision:5,issuedAt:100,expiresAt:200,capabilities:[['interval','VERIFIED','b'.repeat(64)]]};
+const t={appId:'A',audience:'B',release:m.release,minRevision:5,now:150,revoked:false,publicKeyPem:publicKey.export({type:'spki',format:'pem'})};
+const sig=sign(null,manifestBytes(m),privateKey);
+test('dependency order',()=>assert.deepEqual(resolve(['policy']),['interval','residual','convergence','deployment','replay','governance','policy']));
+test('deduplicate',()=>assert.deepEqual(resolve(['interval','interval']),['interval']));
+test('cycle',()=>assert.throws(()=>resolve(['a'],{a:['b'],b:['a']}),/CYCLE/));
+test('missing dependency',()=>assert.throws(()=>resolve(['a'],{a:['b']}),/UNKNOWN/));
+test('valid signature',()=>assert.equal(verifyManifest(m,sig,t),true));
+for(const [name,patch] of Object.entries({wrongApp:{appId:'C'},wrongAudience:{audience:'C'},wrongRelease:{release:'c'.repeat(64)},oldRevision:{minRevision:6},expired:{now:200},future:{now:99},revoked:{revoked:true},unknownRevocation:{revoked:undefined}})) test(name,()=>assert.equal(verifyManifest(m,sig,{...t,...patch}),false));
+test('tampered capability',()=>assert.equal(verifyManifest({...m,capabilities:[['interval','MISSING','b'.repeat(64)]]},sig,t),false));
+test('forged signature',()=>assert.equal(verifyManifest(m,Buffer.alloc(64),t),false));
+test('duplicate capability',()=>assert.throws(()=>manifestBytes({...m,capabilities:[...m.capabilities,...m.capabilities]})));
+test('canonical row order',()=>{const rows=[...m.capabilities,['gram','UNKNOWN','c'.repeat(64)]];assert.deepEqual(manifestBytes({...m,capabilities:rows}),manifestBytes({...m,capabilities:rows.reverse()}));});
