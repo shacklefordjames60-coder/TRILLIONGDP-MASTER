@@ -1,0 +1,70 @@
+{
+  "deterministic_MR_limit_exclusive": 318665857834031151167461,
+  "bases": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37
+  ],
+  "crosscheck": "SymPy isprime (probable-prime algorithm above 2^64; not independent proof)",
+  "windows": [
+    {
+      "interval_open_closed": [
+        200000000000000000000,
+        200000000000000100000
+      ],
+      "count": 2135,
+      "first": 200000000000000000089,
+      "last": 200000000000000099983,
+      "prime_list_sha256": "a7e5a5d4f2b8918c07551c9b47df71bada9fc0d507d421f5b8ae7891ff8d6add"
+    },
+    {
+      "interval_open_closed": [
+        299999999999999900000,
+        300000000000000000000
+      ],
+      "count": 2118,
+      "first": 299999999999999900077,
+      "last": 299999999999999999977,
+      "prime_list_sha256": "c955ab6fa3ea8277f0c9009f44dcf4dc8248a363e14c2a4aba14cee08970a33b"
+    },
+    {
+      "interval_open_closed": [
+        499999999999999900000,
+        500000000000000000000
+      ],
+      "count": 2157,
+      "first": 499999999999999900001,
+      "last": 499999999999999999987,
+      "prime_list_sha256": "9567db877f4fbfc6e79463fb684f6b2d2bc2a5c5001bfa001f3355def660c7ff"
+    },
+    {
+      "interval_open_closed": [
+        699999999999999900000,
+        700000000000000000000
+      ],
+      "count": 2025,
+      "first": 699999999999999900007,
+      "last": 699999999999999999997,
+      "prime_list_sha256": "7e0189d3011cf500ea6ceb72a641371127f0d9b6f0e5d4f2882a644ea5fc162b"
+    },
+    {
+      "interval_open_closed": [
+        999999999999999900000,
+        1000000000000000000000
+      ],
+      "count": 2092,
+      "first": 999999999999999900001,
+      "last": 999999999999999999899,
+      "prime_list_sha256": "7c80895ae76ae3dfcc0cf1fb049339f6f2c66c4a7c764abea08534ccd6305118"
+    }
+  ]
+}
