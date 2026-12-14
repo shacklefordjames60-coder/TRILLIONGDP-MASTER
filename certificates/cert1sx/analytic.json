@@ -1,0 +1,285 @@
+{
+  "classification": "FINITE_EXTERNAL_THEOREMS_NO_INDEPENDENT_RH",
+  "domain": [
+    200000000000000000000,
+    1000000000000000000000
+  ],
+  "sources": {
+    "partial": "https://doi.org/10.1007/s11139-022-00616-x",
+    "strong": "https://arxiv.org/abs/1511.02032",
+    "published_counts": "https://oeis.org/A080129"
+  },
+  "finite_zero_height": 3000000000000,
+  "relative_psi_cap": "0.938",
+  "relative_psi_upper_display": 0.9379579311566784,
+  "absolute_psi_cap": 2759392421721,
+  "anchor_calibration": {
+    "old_symmetric_radius_upper": 67945167,
+    "new_lower_outward": -52432105,
+    "new_upper_outward": -2339606,
+    "new_width_upper": 50092498,
+    "anchor_increment_residual_outward": [
+      -27385856,
+      -27385855
+    ]
+  },
+  "new_anchor_intervals": {
+    "200000000000000000000": [
+      -1000197684,
+      682451266
+    ],
+    "1000000000000000000000": [
+      -2061985905,
+      2227846538
+    ]
+  },
+  "pi_records": [
+    {
+      "x": 10000000000000000000,
+      "li_integer_outward": [
+        234057667376222382,
+        234057667376222383
+      ],
+      "li_width_upper_display": 1.0000000000000228e-05,
+      "weighted_power_correction": "11230547181630479445748770987859213/147783360512852783438920200",
+      "base_intersection": [
+        234057661871575938,
+        234057672804875513
+      ],
+      "base_candidates": 10933299576,
+      "published_exact_count": 234057667276344607,
+      "li_minus_pi_integer_outward": [
+        99877775,
+        99877776
+      ]
+    },
+    {
+      "x": 200000000000000000000,
+      "li_integer_outward": [
+        4374267703549229317,
+        4374267703549229318
+      ],
+      "li_width_upper_display": 1.0000000000004278e-05,
+      "weighted_power_correction": "1321163424079856829130747846578393077/4169046380783636417013748800",
+      "base_intersection": [
+        4374267677246010388,
+        4374267729535550016
+      ],
+      "base_candidates": 52289539629,
+      "inherited_method_enclosure": [
+        4374267677707701941,
+        4374267728709191307
+      ],
+      "inherited_method_candidates": 51001489367,
+      "calibrated_enclosure": [
+        4374267677777986714,
+        4374267728693678246
+      ],
+      "calibrated_candidates": 50915691533,
+      "candidate_reduction_from_base": 1373848096,
+      "new_reduction_from_inherited_method": 85797834,
+      "partition_radius_upper": 816278226,
+      "coarse_radius_upper": 817673681,
+      "partitioned_enclosure": [
+        4374267677779382168,
+        4374267728692282791
+      ],
+      "partitioned_candidates": 50912900624,
+      "two_anchor_enclosure": [
+        4374267677779382168,
+        4374267728692282791
+      ],
+      "two_anchor_candidates": 50912900624,
+      "additional_reduction": 2790909,
+      "published_exact_count": 4374267703076959271,
+      "li_minus_pi_integer_outward": [
+        472270046,
+        472270047
+      ]
+    },
+    {
+      "x": 300000000000000000000,
+      "li_integer_outward": [
+        6503696293496078428,
+        6503696293496078429
+      ],
+      "li_width_upper_display": 1.0000000000006362e-05,
+      "weighted_power_correction": "145768336887850833911215777801521787/379004216434876037910340800",
+      "base_intersection": [
+        6503696261001915155,
+        6503696325605632954
+      ],
+      "base_candidates": 64603717800,
+      "inherited_method_enclosure": [
+        6503696261537970195,
+        6503696324637200242
+      ],
+      "inherited_method_candidates": 63099230048,
+      "calibrated_enclosure": [
+        6503696261608254968,
+        6503696324621687180
+      ],
+      "calibrated_candidates": 63013432213,
+      "candidate_reduction_from_base": 1590285587,
+      "new_reduction_from_inherited_method": 85797835,
+      "partition_radius_upper": 1053057818,
+      "coarse_radius_upper": 1054989943,
+      "partitioned_enclosure": [
+        6503696261610187092,
+        6503696324619755056
+      ],
+      "partitioned_candidates": 63009567965,
+      "two_anchor_enclosure": [
+        6503696261610199319,
+        6503696324619742829
+      ],
+      "two_anchor_candidates": 63009543511,
+      "additional_reduction": 3888702
+    },
+    {
+      "x": 500000000000000000000,
+      "li_integer_outward": [
+        10720710118176512145,
+        10720710118176512146
+      ],
+      "li_width_upper_display": 1.000000000001049e-05,
+      "weighted_power_correction": "2046713651660687928140946884682282377/4169046380783636417013748800",
+      "base_intersection": [
+        10720710075772244563,
+        10720710160089848838
+      ],
+      "base_candidates": 84317604276,
+      "inherited_method_enclosure": [
+        10720710076426997180,
+        10720710158896396406
+      ],
+      "inherited_method_candidates": 82469399227,
+      "calibrated_enclosure": [
+        10720710076497281953,
+        10720710158880883344
+      ],
+      "calibrated_candidates": 82383601392,
+      "candidate_reduction_from_base": 1934002884,
+      "new_reduction_from_inherited_method": 85797835,
+      "partition_radius_upper": 1428791383,
+      "coarse_radius_upper": 1431596402,
+      "partitioned_enclosure": [
+        10720710076500086972,
+        10720710158878078324
+      ],
+      "partitioned_candidates": 82377991353,
+      "two_anchor_enclosure": [
+        10720710076500122361,
+        10720710158878042935
+      ],
+      "two_anchor_candidates": 82377920575,
+      "additional_reduction": 5680817
+    },
+    {
+      "x": 700000000000000000000,
+      "li_integer_outward": [
+        14901434780609101254,
+        14901434780609101255
+      ],
+      "li_width_upper_display": 1.0000000000014583e-05,
+      "weighted_power_correction": "2403861451420275893121809249920524737/4169046380783636417013748800",
+      "base_intersection": [
+        14901434730081487197,
+        14901434830560117877
+      ],
+      "base_candidates": 100478630681,
+      "inherited_method_enclosure": [
+        14901434730833283953,
+        14901434829183954761
+      ],
+      "inherited_method_candidates": 98350670809,
+      "calibrated_enclosure": [
+        14901434730903568725,
+        14901434829168441699
+      ],
+      "calibrated_candidates": 98264872975,
+      "candidate_reduction_from_base": 2213757706,
+      "new_reduction_from_inherited_method": 85797834,
+      "partition_radius_upper": 1734386196,
+      "coarse_radius_upper": 1737909176,
+      "partitioned_enclosure": [
+        14901434730907091706,
+        14901434829164918719
+      ],
+      "partitioned_candidates": 98257827014,
+      "two_anchor_enclosure": [
+        14901434730907149418,
+        14901434829164861006
+      ],
+      "two_anchor_candidates": 98257711589,
+      "additional_reduction": 7161386
+    },
+    {
+      "x": 1000000000000000000000,
+      "li_integer_outward": [
+        21127269486616126182,
+        21127269486616126183
+      ],
+      "li_width_upper_display": 1.000000000002068e-05,
+      "weighted_power_correction": "2850902160664689613164296976935654537/4169046380783636417013748800",
+      "base_intersection": [
+        21127269425775297077,
+        21127269546773129324
+      ],
+      "base_candidates": 120997832248,
+      "inherited_method_enclosure": [
+        21127269426650031628,
+        21127269545166799884
+      ],
+      "inherited_method_candidates": 118516768257,
+      "calibrated_enclosure": [
+        21127269426720316400,
+        21127269545151286823
+      ],
+      "calibrated_candidates": 118430970424,
+      "candidate_reduction_from_base": 2566861824,
+      "new_reduction_from_inherited_method": 85797833,
+      "partition_radius_upper": 2119869973,
+      "coarse_radius_upper": 2124300765,
+      "partitioned_enclosure": [
+        21127269426724747193,
+        21127269545146856030
+      ],
+      "partitioned_candidates": 118422108838,
+      "two_anchor_enclosure": [
+        21127269426724837377,
+        21127269545146765846
+      ],
+      "two_anchor_candidates": 118421928470,
+      "additional_reduction": 9041954,
+      "published_exact_count": 21127269486018731928,
+      "li_minus_pi_integer_outward": [
+        597394254,
+        597394255
+      ]
+    }
+  ],
+  "finite_mellin_bridge": [
+    {
+      "sigma": "1/2",
+      "finite_integral_upper_rational": "5426610919110341081903524669628614301/40000000000000000000000000000000000",
+      "upper_display": 135.66527297775852,
+      "coarse_bound_display": 140.43898910887586,
+      "relative_reduction_display": 0.0339913877293469
+    },
+    {
+      "sigma": "3/4",
+      "finite_integral_upper_rational": "937019191945842736745103206946333/1000000000000000000000000000000000000",
+      "upper_display": 0.0009370191919458428,
+      "coarse_bound_display": 0.000972264787784604,
+      "relative_reduction_display": 0.03625102573042019
+    },
+    {
+      "sigma": "1",
+      "finite_integral_upper_rational": "3279570863620884567899062533/500000000000000000000000000000000000",
+      "upper_display": 6.559141727241769e-09,
+      "coarse_bound_display": 6.821593219620973e-09,
+      "relative_reduction_display": 0.0384736356932445
+    }
+  ]
+}
