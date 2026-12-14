@@ -1,0 +1,39 @@
+{
+  "parent_manifest_checks": 19,
+  "parent_replays": 2,
+  "parent_root_overlap": 49,
+  "holdout_source": "https://oeis.org/A080129",
+  "holdouts": [
+    {
+      "x": 300000000000000000000,
+      "external_count": 6503696293016202398,
+      "enclosure": [
+        6503696261610199319,
+        6503696324619742829
+      ],
+      "passed": true
+    },
+    {
+      "x": 500000000000000000000,
+      "external_count": 10720710117789005897,
+      "enclosure": [
+        10720710076500122361,
+        10720710158878042935
+      ],
+      "passed": true
+    },
+    {
+      "x": 700000000000000000000,
+      "external_count": 14901434779964228982,
+      "enclosure": [
+        14901434730907149418,
+        14901434829164861006
+      ],
+      "passed": true
+    }
+  ],
+  "new_analytic_replay": "byte-identical",
+  "new_aggregation_replay": "byte-identical",
+  "targeted_sanitizer_replay": "byte-identical",
+  "classification": "FINITE_EXTERNAL_THEOREMS_NO_INDEPENDENT_RH"
+}
