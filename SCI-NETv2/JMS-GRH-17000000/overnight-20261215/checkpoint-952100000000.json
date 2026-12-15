@@ -1,0 +1,11 @@
+{
+  "start_exclusive": 40000000000,
+  "end_inclusive": 952100000000,
+  "blocks": 9121,
+  "block_size": 100000000,
+  "anchor_pi": 1711955433,
+  "interval_prime_count": 34160870948,
+  "end_pi": 35872826381,
+  "quotient_agrees_at_both_endpoints": true,
+  "scope": "Finite exact prime count. The segmented sieve total agrees with a separate quotient method at both endpoints. Not a check of zeta zeros, proof of the Riemann hypothesis, or external certification."
+}
