@@ -1,0 +1,33 @@
+{
+  "start_exclusive": 40000000000,
+  "end_inclusive": 1032300000000,
+  "blocks": 9923,
+  "block_size": 100000000,
+  "anchor_pi": 1711955433,
+  "interval_prime_count": 37064243211,
+  "end_pi": 38776198644,
+  "quotient_agrees_at_both_endpoints": true,
+  "scheduled_cutoff_utc": "2026-12-15T13:45:35Z",
+  "last_log_write_utc": "2026-12-15T13:22:22Z",
+  "worker_confirmed_idle_utc": "2026-12-15T13:48:15Z",
+  "scope": "Finite exact prime count. The segmented sieve aggregate agrees with a separate quotient method at both endpoints; individual blocks were not independently counted. Not a zeta-zero check, RH proof, or external certification.",
+  "runtime": "The host interrupted the scan; it resumed from completed blocks. It did not run continuously for six hours.",
+  "csv_manifest": {
+    "file": "blocks.csv",
+    "header": false,
+    "columns": [
+      "start_exclusive",
+      "end_inclusive",
+      "prime_count"
+    ],
+    "line_ending": "LF",
+    "bytes": 336830,
+    "sha256": "03481cbac0c4a6d6bad53d122259799b21df3b3edfca2d62a2990361d1a0d3c2"
+  },
+  "replay_from_clean_checkout": [
+    "g++ -O3 -std=c++17 scan.cpp -o scan",
+    "./scan 40000000000 1032300000000 100000000 4102444800 > blocks.csv",
+    "sha256sum blocks.csv",
+    "python3 verify.py 9923"
+  ]
+}
