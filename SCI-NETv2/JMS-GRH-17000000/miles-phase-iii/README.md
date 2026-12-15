@@ -1,0 +1,22 @@
+# JMS-GRH-17000000 — Miles Phase III
+Attribution: JShackleford. Parent: cmie/miles-spectral-paired-energy, commit fc9048bd3e68f7cbd57e4213ae898039bff0645e. Local parent archive SHA-256 manifest passed 6/6; spectral.py reproduced spectral.json exactly. Project labels denote research implementations, not claims of historical priority.
+
+## JS-DDE-002: directed difference energy
+G(x)=integral_1^x psi(t)dt - x^2/2 + x log(2 pi). F(u)=exp(-3u/2)G(exp u). L=log 2. D_n=integral_{nL}^{(n+1)L}|F(u+L)-F(u)|^2 du. Equivalently integrate |q G(2x)-G(x)|^2/x^4 dx with q=1/sqrt(8). Use y=2x; weight becomes 8 dy/y^4. Merge the prime-power events for y and y/2 (the second stream has events at twice the prime powers). At each cell maintain directed integer psi and its integral for both streams. The quadratic values at the left endpoint and derivative intervals throughout each cell enclose the difference. Squaring its interval and integrating the exact y^-4 weight gives lower and upper bounds. q is enclosed by integer square roots on the 10^18 lattice. Both independent sieves agree through 2^22. All 11 bands n=10..20 satisfy D_n<0.000231, with 451719 cells. All are tighter than 2(A_n+A_(n+1)) calculated from the parent upper bounds. An independent SymPy prime enumeration and 70-digit mpmath polynomial integral on band 10 gives 0.00021863653389048112623613115760640601872555435419657 inside the directed interval; numerical corroboration only, not a second directed proof.
+
+## JS-CSF-001: causal spectral filter
+Define K(u)=integral_0^u exp(-2(u-v))F(v)dv and B_n=integral_{nL}^{(n+1)L}|K(u+L)-K(u)|^2du. For each zero write lambda=rho-1/2, c=1/(rho(rho+1)). The parent explicit formula F(u)=-sum c exp(lambda u)+R(u), |R(u)|<4 exp(-3u/2), is absolutely convergent on finite intervals. Integration gives K(u)=-sum c exp(lambda u)/(lambda+2)+R_K(u). The transient exp(-2u) sum c/(lambda+2) has absolute coefficient mass <=0.0462/14+S_H/H<0.01; convolution of R bounded by 8 exp(-3u/2). Thus |R_K(u)|<9 exp(-3u/2), and |R_K(u+L)-R_K(u)|<13 exp(-3u/2).
+
+Imported premises: Platt-Trudgian finite RH verification H=3e12 (https://arxiv.org/abs/2004.09765); Hasanalizade-Shen-Wong zero count (https://arxiv.org/abs/2107.06506); first positive zero ordinate >14 and classical zero-sum identity as in parent. Low coefficient mass <=0.0462. High sum S_H=sum_{|gamma|>H} gamma^-2 <2.959407262e-12 from parent partial summation. Filter multiplies coefficient by 1/(lambda+2), magnitude <=1/|gamma|. Low difference factor |exp(lambda L)-1|<=2; high factor <=1+sqrt(2)<5/2. Apply parent cosine-pair L2 estimates with new coefficients. For a=2^n:
+sqrt(B_n) <= (2*0.0462/14)*sqrt(L/2+1/28) + (5*S_H/(2H))*sqrt(a/2+3a/(4H)) + sqrt(169*7/(24*a^3)).
+Directed rational calculation: B_n<1e-4 for n=10..143 (134 bands); n=144 inconclusive. This is a filtered DIFFERENT observable, not extension of direct or original unfiltered energy coverage. The upper endpoint 2^144 is an analytical coordinate, not an exhaustive scan or zero-height certificate. The high tail still grows like sqrt(a).
+
+## JS-PPC-001: pole-preserving criterion
+Laplace transform for Re(z)>1/2: Khat(z)=Fhat(z)/(z+2). Fhat(z) is the parent Mellin transform at s=z+1/2, with nonremovable pole at z=rho-1/2 whenever Re(rho)>1/2. For Q(u)=K(u+L)-K(u), Qhat(z)=(exp(zL)-1)Khat(z)-exp(zL) integral_0^L exp(-zv)K(v)dv. The last term is entire; neither multiplier cancels a pole in Re(z)>0. If sup B_n<infinity, Cauchy-Schwarz on bands gives normal convergence of Qhat on Re(z)>0. This contradicts such a pole. Symmetry gives RH. Conversely RH implies bounded F (absolute summability on critical line), hence bounded K and B_n. More generally subexponential B_n suffices by the same argument. The all-scale bound remains unproved. Smoothing does not remove an off-line mode; its exponential growth persists despite a smaller coefficient. Finite passes cannot certify the infinite tail. No new zero exclusions, GRH extension, Lean certification or proof of RH.
+
+## Reproduction
+python difference.py > replay_difference.json; cmp difference.json replay_difference.json
+python filtered.py > replay_filtered.json; cmp filtered.json replay_filtered.json
+python independent.py > replay_independent.json; cmp independent.json replay_independent.json
+sha256sum -c SHA256SUMS
+The independent checker requires mpmath and sympy; the two directed verifiers use Python standard library only.
