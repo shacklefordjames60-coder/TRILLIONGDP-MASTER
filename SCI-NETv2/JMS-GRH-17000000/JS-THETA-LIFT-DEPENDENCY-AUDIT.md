@@ -1,0 +1,22 @@
+# JShackleford CMIE: theta-lift dependency and quantifier audit
+
+Reviewed the **readable** Lean source in the condensed proof repository at commit `72fead102f663d5c7a407964a13dc0cf9d977207`. This is a source audit, not a fresh Lean build or an independent proof. The existing prime-count run was not extended.
+
+## What the published proof supplies
+
+1. [FitTwistsExist, lines 475–536](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Congruences/FitTwistsExist.lean#L475-L536): `New.Selmer.exists_mFoldTwist_hasDenominatorsLe` selects one auxiliary twist for a prime and embedding. Its modulus avoids that prime; powers of that same twist control inverse ratios for the specified ramified critical pairs and projections across **all** lift stages. The proof calls the joint Selmer/ratio existence result and applies separate projection estimates to the good-lift range and the rank-one trivial-lift line. `New.exists_isRegularFamily` sums the resulting bounds over arbitrary finite sets of primes, rather than a sampled list.
+2. [DenominatorBound, lines 1156 onward](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Congruences/FirstOrder/DenominatorBound.lean#L1156): the projection-clearing input is a bounded-valuation operator on a space spanned by lifts. It acts on projections of integral forms orthogonal to the false lifts. Neither ambient unimodularity nor an isolated projection denominator supplies this input.
+3. [LiftVolumeHeight, lines 729–782](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/OneLift/LiftVolumeHeight.lean#L729-L782): the one-stage determinant ratio has the sign and orientation Z(1)/Z(twist) = det(compression at twist)/det(compression at 1) times the inverse Hecke-value ratio to the dimension power. The first factor uses projection clearance; the second uses the relative L-value bound.
+4. [TwistedLattice, lines 143–167 and 477–509](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Lattices/TwistedLattice.lean#L143-L167) and [LongForms, lines 214–250](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Twist/LongForms.lean#L214-L250): the target-family index is a **different** obligation from selected-twist projection clearance. At each embedding, the same clearing matrix for the selected target vectors must work for every allowed twist. After auxiliary vectors complete the basis, both slots of the determinant use the same selected twist at a place and its conjugate embedding. The covolume bound applies to all archimedean conjugates; the explicit theorem needs at least (1-4/b^2) of the full dimension, not merely positive rank.
+
+## Independent finite negative control
+
+In the 2-adic rank-two model, take two pullback lattices L_A = 2Z_2 x Z_2 and L_B = Z_2 x 2Z_2. Enumerating the four residue classes modulo 2 gives indices 2 and 2 separately, but index 4 for their intersection 2Z_2 x 2Z_2. Thus a clearing budget of one valuation unit works for each twist individually while a common clearing matrix needs at least two. This rejects using the maximum of separately attainable clearing costs as a certificate for the common target-family index. This counterexample tests the quantifiers; it is not a counterexample to the formal theorem.
+
+## Missing bridge
+
+[Holtz §5, (12) and (A)](https://arxiv.org/html/2612.03144v1#S5) calls for exact normalized terminal minors and projected torus pairings on the selected columns, with a signed average across scales. The formal lower bound above instead completes the family and bounds a height of volume ratios. No term-by-term identification with Holtz's signed sum, independently constructed theta lifts, or exact concrete twisted tuple was established here. The upstream theorems must remain marked as dependencies.
+
+First executable witness needs: explicit arithmetic data D and prime/embedding; the actual twist and stage; the good-lift space with integral input orthogonal to false lifts; the two projected tests; and the terminal pairing in fixed saturated bases with exact local values. For the separate common index, include at least two allowed twists on the same target columns and a single clearing map. A synthetic fixture or a numerical archimedean Gaussian sum cannot fill these fields.
+
+Status: UPSTREAM_CHAIN_MAPPED / QUANTIFIER_SHORTCUT_REJECTED / ACTUAL_TWISTED_WITNESS_NOT_EXTRACTED / GLOBAL_BOUND_OPEN.
