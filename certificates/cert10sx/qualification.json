@@ -1,0 +1,10 @@
+{
+  "parent_manifest_checks": 19,
+  "parent_replays": 2,
+  "parent_root_overlap": 52,
+  "new_replays": 2,
+  "targeted_sanitizer_replay": "byte-identical",
+  "initial_scan_guard_failure": "corrected and entire scan rerun",
+  "independent_certification_gates_approved": 0,
+  "classification": "FINITE_EXTERNAL_THEOREMS_NO_INDEPENDENT_RH"
+}
