@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "equal": true,
+    "difference": [],
+    "scope": "INTEGER_POLYNOMIAL",
+    "executionAuthorized": false
+  },
+  "points": 1681,
+  "expression_evaluations": 3362,
+  "universal": {
+    "status": "HOLDS_FINITE",
+    "witness": null,
+    "checked": 1681
+  },
+  "constraint_report": {
+    "domain_size": 1681,
+    "existential": {
+      "status": "SAT",
+      "witness": {
+        "x": -20,
+        "y": 20
+      },
+      "checked": 41
+    },
+    "universal": {
+      "status": "COUNTEREXAMPLE",
+      "witness": {
+        "x": -20,
+        "y": -20
+      },
+      "checked": 1
+    },
+    "executionAuthorized": false
+  }
+}
