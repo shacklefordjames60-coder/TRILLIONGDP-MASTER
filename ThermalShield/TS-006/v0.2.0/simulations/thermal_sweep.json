@@ -1,0 +1,258 @@
+{
+  "status": "SIMULATED_HYPOTHETICAL_INPUTS",
+  "physical_validation": false,
+  "rows": [
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 3.75
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 7.5
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 6.25
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 12.5
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 1.5
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 3.0
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 4.0
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 8.0
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 0.75
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 1.5
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 3.25
+    },
+    {
+      "thickness_mm": 0.15,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 6.5
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 5.0
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 10.0
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 7.5
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 15.0
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 2.0
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 4.0
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 4.5
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 9.0
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 1.0
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 2.0
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 3.5
+    },
+    {
+      "thickness_mm": 0.2,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 7.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 7.5
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 15.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 10.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 0.2,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 20.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 3.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 6.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 5.5
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 0.5,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 11.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 1.5
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 3.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 5000,
+      "calculated_drop_K": 4.0
+    },
+    {
+      "thickness_mm": 0.3,
+      "assumed_effective_k": 1.0,
+      "assumed_interface_R": 0.0005,
+      "assumed_flux_W_m2": 10000,
+      "calculated_drop_K": 8.0
+    }
+  ]
+}
