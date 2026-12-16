@@ -1,0 +1,15 @@
+# JShackleford CMIE — direct rank-two Pieri volume, arbitrary cycle length
+
+**Geometric special case proved independently here:** the rank-two cone occupies fraction 1/(P^N+1) of every nonnegative product degree slab, with only a two-sign determinant calculation. This does not prove the ambient arithmetic comparison or cover the construction's general rank.
+
+Let ν_{0,j},ν_{1,j} be two coordinates at each of N cyclic letters. Use the same step and adjacent interlacing inequalities as the [pinned Pieri cone definitions](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/ElementaryDivisors/PieriCone.lean#L48-L67). Write t_j=ν_{0,j}−ν_{1,j}. Fix positive degree sums d_j of the step vectors. The total-coordinate step map and the difference-coordinate step map are invertible since P>1. Thus on each degree slice the step Jacobian is constant. Step nonnegativity is equivalent to |P t_{j+1}−t_j|≤d_j. Substituting the degree relation into the adjacent interlacing inequality, for either sign at j, gives P t_{j+1}+t_j≥d_j. These two conditions imply t_j≥0 and t_{j+1}≥0 by adding and subtracting the two sides of the absolute-value inequality. Boundary sets can be ignored for volume.
+
+In the positive orthant, the indicator for the two conditions at j is the difference
+
+    1_{|P t_{j+1}−t_j|≤d_j} − 1_{P t_{j+1}+t_j≤d_j}.
+
+Expand the product over j. For signs α_j∈{±1}, the summand is the indicator of |P t_{j+1}−α_j t_j|≤d_j, weighted by ∏α_j. Put q=P^N and V=∏_j 2d_j. On all of R^N the volume for a fixed sign array is V/(q−∏α_j), by the determinant of the cyclic shift minus the sign diagonal (only the shift and diagonal permutations contribute; for N=1 the determinant is directly P−α_0).
+
+Changing the sign of coordinate t_j conjugates the array by adjacent sign products and preserves ∏α_j. It maps the positive orthant to the corresponding orthant and permutes the arrays within each fixed-product set. Consequently the **sum** of volumes for one product sign, restricted to the positive orthant, is exactly 2^(−N) times its full-space sum: all 2^N orthants have equal aggregate, and there are 2^(N−1) arrays of each product sign. Thus the restricted difference is V/2·[1/(q−1)−1/(q+1)]. Divide by the nonnegative step slice volume in t-coordinates, V/(q−1), to obtain 1/(q+1). The ratio is independent of the degree sums (positive almost everywhere on a nondegenerate slab), so integration gives the slab result. It agrees with the k=2 specialization of the [general pinned identity](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/ElementaryDivisors/PieriCone.lean#L496-L527), without using that identity as a premise.
+
+**Faster-path decision.** This gives a rank-two benchmark with no orbit or permutation enumeration and no general signed-permutation volume lemma as input. It does not justify multiplying adjacent rank-two probabilities when k≥3: adjacent tests share coordinates. More importantly, the arithmetic dimension-to-cone comparison still has to be independently established even if one has the cone volume.
