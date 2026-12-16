@@ -1,0 +1,5 @@
+# Conversation continuation — checkpoint 120
+Research attribution: JShackleford
+Date: 2026-12-16
+User: "Continue show codes"
+Revalidated v0.7.0 manifest and 256 inherited tests. Implemented JS-101–120 as exact multivariate integer-polynomial and bounded constraint primitives. 28 new tests, 284 total passing. Coefficient identity for (x+y)^2 = x^2+2xy+y^2, with 1681 integer pairs and 3362 differential expression evaluations. For x+y=0 over [-20,20]^2, existential witness (-20,20), counterexample to universal claim (-20,-20). Limits: four variables, degree 16, 2048 terms, finite search at most 4096 assignments. Results are local and not formal verification of the implementation or real neural interoperability. Source and test blob hashes match locally tested files. Consolidated ZIP SHA-256: 3aac44cc9e68810f805bbd3b8ccf7dfabc2815763a52ecc387e21709c546e5f6. Binary ZIP remains local. Dedicated research branch only; no database-lane changes, main merge, or production deployment. This is a reconstructed technical history, not a verbatim export.
