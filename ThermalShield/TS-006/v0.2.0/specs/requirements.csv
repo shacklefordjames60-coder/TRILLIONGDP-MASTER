@@ -1,0 +1,12 @@
+id,requirement,target,evidence_status
+R01,Host compatibility,OEM verified XPG36 configuration,NOT_RUN
+R02,Nominal envelope,292.1 x 508 mm subject to measured fit,NOT_RUN
+R03,Thickness,0.20 mm nominal; 0.15-0.30 mm candidate range,NOT_RUN
+R04,Operating setpoint,425 F proposed,NOT_RUN
+R05,Qualification temperature,500 F proposed subject to approved protocol,NOT_RUN
+R06,Endurance,1000+ cycles target,NOT_RUN
+R07,PFAS chemistry,No intentionally added PFAS with analytical verification,NOT_RUN
+R08,Food contact,Applicable finished-article regulatory review,NOT_RUN
+R09,Retention and integrity,OEM acceptance; no shedding or delamination,NOT_RUN
+R10,Release and cleaning,OEM approved comparator and acceptance limits,NOT_RUN
+R11,Production deployment,Written approvals required,NOT_AUTHORIZED
