@@ -1,0 +1,19 @@
+test_all_open (test_models.Qualification.test_all_open) ... ok
+test_missing_gate (test_models.Qualification.test_missing_gate) ... ok
+test_no_evidence (test_models.Qualification.test_no_evidence) ... ok
+test_one_failure (test_models.Qualification.test_one_failure) ... ok
+test_review_never_authorizes (test_models.Qualification.test_review_never_authorizes) ... ok
+test_bad_flux (test_models.Thermal.test_bad_flux) ... ok
+test_bad_interface (test_models.Thermal.test_bad_interface) ... ok
+test_heat_flux (test_models.Thermal.test_heat_flux) ... ok
+test_interface (test_models.Thermal.test_interface) ... ok
+test_invalid_layers (test_models.Thermal.test_invalid_layers) ... ok
+test_multilayer (test_models.Thermal.test_multilayer) ... ok
+test_resistance_units (test_models.Thermal.test_resistance_units) ... ok
+test_sweep (test_models.Thermal.test_sweep) ... ok
+test_zero_flux (test_models.Thermal.test_zero_flux) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
