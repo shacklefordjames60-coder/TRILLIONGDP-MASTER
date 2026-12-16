@@ -1,0 +1,50 @@
+{
+  "G0": {
+    "status": "NOT_RUN",
+    "evidence_id": null,
+    "reviewer": null,
+    "approval_reference": null
+  },
+  "G1": {
+    "status": "NOT_RUN",
+    "evidence_id": null,
+    "reviewer": null,
+    "approval_reference": null
+  },
+  "G2": {
+    "status": "NOT_RUN",
+    "evidence_id": null,
+    "reviewer": null,
+    "approval_reference": null
+  },
+  "G3": {
+    "status": "NOT_RUN",
+    "evidence_id": null,
+    "reviewer": null,
+    "approval_reference": null
+  },
+  "G4": {
+    "status": "NOT_RUN",
+    "evidence_id": null,
+    "reviewer": null,
+    "approval_reference": null
+  },
+  "G5": {
+    "status": "NOT_RUN",
+    "evidence_id": null,
+    "reviewer": null,
+    "approval_reference": null
+  },
+  "G6": {
+    "status": "NOT_RUN",
+    "evidence_id": null,
+    "reviewer": null,
+    "approval_reference": null
+  },
+  "G7": {
+    "status": "NOT_RUN",
+    "evidence_id": null,
+    "reviewer": null,
+    "approval_reference": null
+  }
+}
