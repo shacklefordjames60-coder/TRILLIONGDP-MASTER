@@ -1,0 +1,39 @@
+{
+  "synthetic_roundtrips": 8405,
+  "synthetic_total": 8405,
+  "polynomial_identity": {
+    "equal": true,
+    "left": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "right": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "scope": "UNBOUNDED_INTEGER_POLYNOMIAL",
+    "executionAuthorized": false
+  },
+  "polynomial_points": 401,
+  "polynomial_checks_pass": true
+}
