@@ -1,0 +1,24 @@
+{
+  "project": "JShackleford ThermalShield \u03a9",
+  "version": "0.2.0",
+  "status": "CONCEPT_ONLY",
+  "test_status": "NOT_RUN",
+  "certified": false,
+  "deployment_authorized": false,
+  "host_model_proposed": "Garland XPG36",
+  "host_verified": false,
+  "platen_count_proposed": 3,
+  "sheet_width_mm_target": 292.1,
+  "sheet_length_mm_target": 508,
+  "thickness_mm_nominal_target": 0.2,
+  "thickness_mm_range_target": [
+    0.15,
+    0.3
+  ],
+  "operating_f_target": 425,
+  "qualification_f_target": 500,
+  "cycles_min_target": 1000,
+  "pfas_status": "UNVERIFIED",
+  "food_contact_status": "UNVERIFIED",
+  "source": "user-supplied concept images"
+}
