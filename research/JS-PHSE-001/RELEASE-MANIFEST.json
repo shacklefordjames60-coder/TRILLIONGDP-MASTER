@@ -1,0 +1,60 @@
+{
+  "release": "v1.1.0",
+  "sourceCommit": "89cab4ddbf60a1e1e36a8a30b85d631124e67249",
+  "classification": "SIMULATED_NOT_EXPERIMENTAL",
+  "expectedChecks": 926,
+  "files": [
+    {
+      "name": "phse.mjs",
+      "gitBlobSHA": "9120eb44b1d501faa70b75074c94fbc848852be8"
+    },
+    {
+      "name": "coupled.mjs",
+      "gitBlobSHA": "c3861721112a5c9130ee9d8b1cd9b5e92c13f0ed"
+    },
+    {
+      "name": "optical.mjs",
+      "gitBlobSHA": "33a4ad573dafd301827da08d6a988a55338a3a3b"
+    },
+    {
+      "name": "devices.mjs",
+      "gitBlobSHA": "dba1b16968e6b96641723611e3faa91d36bc09f1"
+    },
+    {
+      "name": "integration.mjs",
+      "gitBlobSHA": "78f11a11992807c92330d517f9999288efc429fd"
+    },
+    {
+      "name": "verification.mjs",
+      "gitBlobSHA": "05ccd54fb0e7b46bb4f0ed8419ec5374c024c611"
+    },
+    {
+      "name": "expansion.mjs",
+      "gitBlobSHA": "4990b367fabc63f46d2957b845818100df6610cd"
+    },
+    {
+      "name": "certified-primitives.mjs",
+      "gitBlobSHA": "ca711e77b653e35749f2699ad9433aecbde0fc62"
+    },
+    {
+      "name": "quantum-material.mjs",
+      "gitBlobSHA": "5b56069c9c9c60e06c834c3711d0a50b2448e70a"
+    },
+    {
+      "name": "adjustable-window.mjs",
+      "gitBlobSHA": "d3a2960bc41e558c81aa83cbd73aeb420d7cf567"
+    },
+    {
+      "name": "photonic-computing.mjs",
+      "gitBlobSHA": "b8e2506a37b920e9fd031b218a4838c8ecf3a22f"
+    },
+    {
+      "name": "research-certification.mjs",
+      "gitBlobSHA": "38094047e65be9793c65752920d458841a15ce3f"
+    },
+    {
+      "name": "master-regression.mjs",
+      "gitBlobSHA": "ce425a918bb1b30bc7590826e929abd21ed9ae64"
+    }
+  ]
+}
