@@ -75,7 +75,7 @@ function master(){
 
 function selfTest(){
  const checks=[];function c(name,v,l=1e-10){if(!Number.isFinite(v)||Math.abs(v)>l)throw Error(name+": "+v);checks.push({name,value:v,limit:l});}
- for(const b of [1,2,4,8]){const N=2**b;for(const i of [0,Math.floor(N/2),N-1])c("storage "+b+":"+i,storage(b,i/(N-1),.1/(N-1)).code-i,0);}c("ambiguous level",storage(2,1/6,.01).code===null?0:1,0);
+ for(const b of [1,2,4,8]){const N=2**b;for(let i=0;i<N;i++)c("storage "+b+":"+i,storage(b,i/(N-1),.1/(N-1)).code-i,0);}c("ambiguous level",storage(2,1/6,.01).code===null?0:1,0);
  let singles=0,doubles=0,clean=0;
  for(let d=0;d<16;d++){const a=[0,1,2,3].map(i=>(d>>i)&1),w=encode(a);if(decode(w).data.join("")!==a.join(""))throw Error("clean code");clean++;for(let i=0;i<8;i++){const e=w.slice();e[i]^=1;const r=decode(e);if(r.status!=="CORRECTED_SINGLE"||r.data.join("")!==a.join(""))throw Error("single correction");singles++;for(let j=i+1;j<8;j++){const f=e.slice();f[j]^=1;if(decode(f).status!=="DOUBLE_ERROR_DETECTED")throw Error("double detection");doubles++;}}}
  c("all clean codewords",clean-16,0);c("all single flips",singles-128,0);c("all double flips",doubles-448,0);
