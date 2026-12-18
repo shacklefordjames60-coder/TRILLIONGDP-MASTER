@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "dimension bound": 1040,
+    "finite precision preserves subgroup": 1040,
+    "known integral component can be removed": 1040,
+    "numerator precision sharp": 180,
+    "original columns attain minimal witness size": 1040,
+    "pairing precision sharp": 36,
+    "perturbed pairing preserves gluing length": 1040,
+    "quotient equals maximal-minor oracle": 1040,
+    "simultaneous overlap formula": 1040,
+    "uneven row bound": 1040,
+    "unit determinant does not give integral compression": 12
+  },
+  "independent_rh_or_grh": false,
+  "models": 1040,
+  "status": "SYNTHETIC_EXACT_CHECKS_ONLY",
+  "total": 8548
+}
