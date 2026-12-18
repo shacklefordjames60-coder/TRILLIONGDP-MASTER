@@ -3,8 +3,8 @@
 Attribution: JShackleford / Trillion GDP Consulting.
 Classification: SIMULATED_NOT_EXPERIMENTAL.
 Source commit: 4a63cd624b6baaef7641cf2c155ad5e749b4fb36.
-Master runner: 535cf74549eeff925f16ba6044e0cc8b518987a5.
-32 new checks passed in JavaScript; master regression target 958. Source and runner readback exact.
+Master runner: f00f96b0c83398087218b2ebf869d655ad15dbcb.
+33 unique new checks passed in JavaScript; master regression target 959. Initial CI run 50234501753 returned HOLD solely because expected count was mistakenly set to 958; every suite passed with actual total 959. Count corrected without changing model code or test tolerances. Source and runner readback exact.
 
 ## Literature and data boundary
 Banu et al., Phys. Rev. Lett. 137, 046902 (22 July 2026), https://doi.org/10.1103/x43y-61c1.
