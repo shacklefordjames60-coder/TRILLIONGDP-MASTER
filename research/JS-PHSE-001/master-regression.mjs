@@ -16,6 +16,6 @@ const baseline=masterRegression(), extra=[expansion(),primitives(parseSpectrum),
 const bytes=Buffer.from('energy_eV,response\n0,0\n1,2\n2,3\n');
 const independentHash=sha256(bytes)===createHash('sha256').update(bytes).digest('hex');
 const total=baseline.total+extra.reduce((n,r)=>n+r.checks.length,0)+Number(independentHash);
-const pass=baseline.status==='NUMERICAL_CHECKS_PASS'&&extra.every(r=>r.status==='PASS')&&independentHash&&total===958;
+const pass=baseline.status==='NUMERICAL_CHECKS_PASS'&&extra.every(r=>r.status==='PASS')&&independentHash&&total===959;
 console.log(JSON.stringify({status:pass?'NUMERICAL_CHECKS_PASS':'HOLD',baseline:baseline.results,extra:extra.map(r=>({status:r.status,count:r.checks.length})),independentHash,total,experimentalCertified:false,deviceReady:false},null,2));
 if(!pass)process.exitCode=1;
