@@ -1,0 +1,24 @@
+# JShackleford CMIE: an explicit identity-coset edge in source and target charts
+
+For an admissible data record with the [certified seed](JS-GENUINE-HECKE-EXCEPTIONAL-PRIME-ORBIT-SEED.md), lift count at least 32, cutoff above 535919 and block size 0<r<k, a single genuine geometric double-coset term has a pure coefficient **equal to 1 in residue** in the explicitly chosen evaluation charts below. The construction is symbolic, conditional on admissible global data, and does not compute the full operator, a globally normalized matrix entry, or an independent RH proof.
+
+## Construct the rational factor, not a guessed local matrix
+
+Let w be the marked prime, `bar w` its distinct conjugate, and let d0 be the diagonal with p in the first r slots and 1 elsewhere. The prime p is unramified in E: it divides neither the quadratic discriminant −9239 nor the cyclotomic order q1. Put `J=(p)/w` as an integral ideal (not the hermitian Gram matrix). It is a product of all the other primes above p, and is coprime to w². The Chinese remainder theorem supplies a field integer α with
+```
+α = p mod w²
+α = 1 mod J .
+```
+In particular α is nonzero, has valuation 1 at w, and is a unit at all other places above p. Set δ=α/bar α. It satisfies δ*bar δ=1, therefore the rational diagonal γ=diag(δ I_r,I_(k−r)) is unitary for [the standard form with Gram matrix 1](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/Adelic/Unitary/Defs.lean). The normalized element δ/p reduces to 1 at w and δ reduces to 1 at every prime above p other than w and bar w. The CRT involves just the two displayed ideals; no orbit enumeration or numerical construction of the residue field is needed.
+
+Choose target adelic lift 1 and the identity parahoric coset, using β=1 as its representative. Let `z=ofSplitPlace(w,d0)`, with the standard conjugate component, and set the source adelic lift `s=γ^{-1} z`, where γ denotes the rational point embedded adelically. This is an actual [split-place step in the prescribed local double coset](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/Divisibility/HeckeEdges.lean#L211-L235). The source lift is integral above p: at w its matrix is `G=diag((p/δ) I_r,I_(k−r))`; at bar w this is the inverse-transpose conjugate, hence integral; at every other prime above p it is γ^{-1}, also integral. The edge factorization is literally `z=γ s ⋅1`, so the level factor is 1, the origin basis change is G and the terminus basis change is the identity. These satisfy the [edge factor and inverse identities](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/Divisibility/HeckeEdges.lean#L290-L316) for these two charts.
+
+## Evaluate one term
+
+At w, G reduces to I. Use a pure variable in the first r coordinates at each even letter and in the remaining k−r coordinates at each odd letter, with the same pure input and output. Both choices are shallow. Thus each projected scalar from the [two-norm formula](JS-GENUINE-HECKE-EDGE-PURE-NORM-SHORTCUT.md) is 1 in residue. For this seed all and only the a-places induce w or bar w: the previous orbit computation exhausts the classes of those primes and the a-places. At every off-orbit letter γ and its conjugate reduce to I under the corresponding embedding because δ≡1 at both relevant places. Its Schur action is I in residue as well (the integral polynomial representation sends I to I). Fix a common off-orbit basis index when that index space is nonempty. The resulting normalized single-edge coefficient has residue exactly 1. This identifies a coefficient rather than only a nonzero pivot whose position is unknown. It is a statement about reduction in the residue field, not equality to 1 in the valuation ring.
+
+## Scope and next mode of attack
+
+The construction uses separately chosen source and target evaluation lifts, and an explicit representative of the identity local coset. It does **not** identify γ with the rational factor chosen by the pinned noncomputable `HeckeEdges.rep` and `b.out` selectors. If source and target are the same global double coset, the two lifts generally differ, so they cannot simply be substituted simultaneously into a single common representative table. Do not count this residue as a coefficient of the sum over edges: other edge terms and the representative changes may affect that sum. There is no proof here that the two global classes are distinct.
+
+Next establish a change-of-representative comparison for the two charts, or construct a certified independent edge index in the common-representative operator to test cancellation. The arithmetic seed, CRT edge and residue formula give a constructive conditional replay of a single term, not a concrete full admissible data record or a Lean kernel replay. The separate synthetic full-grid bound remains 1048.269733–1048.269736 versus target 2.
