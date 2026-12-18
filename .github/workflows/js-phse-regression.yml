@@ -1,0 +1,22 @@
+name: JS-PHSE numerical regression
+on:
+  push:
+    branches:
+      - research/js-phse-001-v0.1.0
+    paths:
+      - 'research/JS-PHSE-001/**'
+      - '.github/workflows/js-phse-regression.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check runtime
+        run: node --version
+      - name: Execute master numerical regression
+        run: node research/JS-PHSE-001/master-regression.mjs
