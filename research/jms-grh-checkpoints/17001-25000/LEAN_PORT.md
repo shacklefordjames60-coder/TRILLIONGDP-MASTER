@@ -1,0 +1,5 @@
+# Formalization plan — not kernel checked
+1. Prove the digit-ordering valuation formula for a complete or noncomplete DVR with finite residue field, and integer-valued normalized falling factorials. Prove triangular multivariate interpolation on the total-degree simplex and its valuation characterization.
+2. Specialize to Z_p and homogeneous determinant pencils; prove the factorial premium, projective-chart reduction and small-field obstruction. Preserve valuation normalization in ramified extensions.
+3. In the pinned DenominatorBound.lean, retain individual eigenvalue and determinant costs. Establish a common finite coefficient ring, actual integral/gauge and conjugate-pairing conditions, and admissible linear combination closure before applying the theorem. Do not assume coefficient descent for an arbitrary operator family or remove common crystalline loss.
+4. No upstream patch, Lean kernel run, actual principal-level denominator support theorem, or independent RH/GRH proof has been completed.
