@@ -1,0 +1,9 @@
+# Input gates for one source-admissible marked pairing
+
+This is a source audit, not an instantiated case, a numerical bound, or a Lean build. Pinned source revision: 7debf309b516d638efd26ab3da8f8975bae00ac5.
+
+1. **Admissible arithmetic record.** Pin explicit parameters P and an admissible D (field/tower, shape, weights and integer scales), not just two primes. Record distinct level primes p0,p1 and a norm witness alpha in K for p0*p1; record the auxiliary prime N and a norm witness beta in E for N. Check the actual size and congruence conditions. [The existence theorem](https://github.com/leanprover-community/riemann-hypothesis/blob/7debf309b516d638efd26ab3da8f8975bae00ac5/src/New/Reduction/Data/Existence.lean#L694-L733) is eventual; it is not a supplied numerical record.
+2. **Induced level.** Use the source level D.levelX 0 and the chosen places selected by D.piM and the corresponding level prime. Tie all place labels to that construction. [FillingData](https://github.com/leanprover-community/riemann-hypothesis/blob/7debf309b516d638efd26ab3da8f8975bae00ac5/src/New/Spanning/Bessel/FillingData.lean#L550-L572) defines this attachment and chooses the Bessel systems separately.
+3. **Marked output.** Export the relevant classes/transport data, specify the marked subspace and its lattice, and produce the paired value or an equivalent certified operator matrix for this instance. Verify marking and normalization before using any determinant or lattice threshold. The [class-representative definition](https://github.com/leanprover-community/riemann-hypothesis/blob/7debf309b516d638efd26ab3da8f8975bae00ac5/src/New/Spanning/Unfolding/Setup.lean#L433-L445) is an abstract choice, not a table.
+
+No concrete admissible D was identified in this audit. Gate 1 is open; model and standalone mod-3 results do not close it.
