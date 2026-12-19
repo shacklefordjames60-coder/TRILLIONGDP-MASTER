@@ -1,0 +1,5 @@
+# Source integration — not kernel checked
+1. Formalize finite split evaluation algebra over a DVR, isolated-coordinate products, finite generation, membership cost and congruence lower/upper bounds. Prove indicator unit criterion using p-adic completeness and stable lattice or a resultant construction. Distinguish nonsplit arithmetic and integral operator algebra from the full endomorphism ring.
+2. Prove exact HNF algorithm in integer coordinates, with localization and certified basis membership; no Lean implementation performed.
+3. Formalize reduced quotient via Frobenius power for finite commutative F2 algebra, idempotent lifting and primitive block decomposition. Do not identify the weight-276 level-one example with actual GRH good lifts.
+4. In pinned DenominatorBound.lean lines 700–780, recover the genuine coefficient lattice, type projections, weak-lift agreement and actual eigensystem restrictions. Preserve all original regular-family, embedding, conjugate-pairing and Selmer hypotheses. Verify projection denominators and main-pair bounds independently before updating global height allowance. No upstream patch or kernel run.
