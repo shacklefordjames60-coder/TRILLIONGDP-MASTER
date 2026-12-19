@@ -1,0 +1,10 @@
+{
+  "mappings": 12,
+  "queries_total": 36,
+  "queries_max": 3,
+  "semantic": 8748,
+  "structural": 8748,
+  "total": 8748,
+  "probe_crosschecks": 240,
+  "scope": "finite engineered symbolic grammar"
+}
