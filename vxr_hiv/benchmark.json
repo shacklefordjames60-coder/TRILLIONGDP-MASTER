@@ -1,0 +1,13 @@
+{
+  "classification": "SIMULATED",
+  "combinations": 59049,
+  "counts": {
+    "BLOCKED": 58025,
+    "HOLD": 1023,
+    "INDEPENDENT_REVIEW_REQUIRED": 1
+  },
+  "malformed_cases": 10,
+  "authorization_count": 0,
+  "scope": "JavaScript function execution; not biological validation or GitHub CI",
+  "reproduce": "node --input-type=module -e \"import {selfTest} from './vxr_hiv/safety_gate.mjs'; console.log(selfTest())\""
+}
