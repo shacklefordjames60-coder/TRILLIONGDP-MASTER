@@ -1,0 +1,10 @@
+# JMS-GRH-17000000 — checkpoints 55001–60000
+Research tracking attribution: JShackleford. Grouped objectives, not 5000 independent theorems. Independent RH/GRH proof unresolved. Saved weight-276 Hecke order, not the actual GRH good-lift lattice.
+
+55001–57000: Prior manifest passed. Four exact full-order 2-radical multiplier stages 71–74, defect dimensions 6,5,7,7; accumulated indices 2^868,2^873,2^880,2^887; residual discriminant valuations 279,269,255,241. 83 assertions per stage, 332 total. Criterion https://www.wstein.org/books/ant/ant/node29.html.
+
+57001–58000: At stages 71 and 74 the reduced residue algebra is F2^8, dimensions 1,1,1,1,1,1,2,15. Lift idempotents to precision 2^512. Stage 71 block discriminant valuations 0,0,0,0,0,0,3,276; stage 74: 0,0,0,0,0,0,3,238. Six rank-one and one rank-two components maximal at 2, by unit discriminant and quadratic valuation-three argument. Rank-two square class 14. Remaining rank-15 trace Smith depths [0,4,4,7,10,12,13,14,18,20,21,28,28,28,31]. Radical power dimensions [15,14,5,4,3,2,1,0]; socle dimension 9. Additional index bounded above by 2^119, not exact.
+
+58001–59000: Independent next-defect diagnostic: form J=2O+ker(Frob^5 mod 2) using HNF. Kernel of O/2O action on J/2J represents (J:J)/O by multiplication by 2. Projection through the eight residue idempotents gives defect dimensions 0,0,0,0,0,0,0,9. Stage 74 is not maximal; next enlargement would have index 2^896 and residual discriminant valuation 223. NOT executed. Full-order stages, not separate rank-15 local algorithm.
+
+59001–60000: Stage71 block verification 1903 assertions, stage74 block verification 1900 twice byte-identically, localized audit 79 twice byte-identically, saturation 332 once. Total 4214 counted assertions. ZIP has 22 files, SHA256 3269e29b74cd30823eed39494b4c40330cc99daaac25a3b11ecec151bc3ed27a; manifest and ZIP verified. Complete replay not separately executed. No Lean/Lake certification, new zero exclusions, genuine automorphic coefficient identification or independent proof. Conditional prior allowance 1152042422*fa*log b unchanged. Discriminant reduction not RH progress percentage.
