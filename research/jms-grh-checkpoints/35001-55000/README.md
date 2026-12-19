@@ -1,0 +1,16 @@
+# JMS-GRH-17000000 — checkpoints 35001–55000
+Research tracking attribution: JShackleford. Grouped objectives, not 20,000 independent theorems. Computation concerns the saved weight-276 Hecke order, not the GRH good-lift lattice. Independent RH/GRH proof unresolved.
+
+35001–39000: Prior manifest passed. Reconstruct the actual regular multiplication matrices in enlarged bases. Frobenius^5 modulo 2 gives reduced quotient F2^7 at stages 68 and 70. Enumerate seven primitive idempotents and lift to precision 2^512 by e->3e^2-2e^3, using arbitrary-precision integers. Verify commutation, orthogonality, identity sum and direct-sum basis.
+
+39001–42000: Compute trace G_ij=Tr(M_i M_j), restrict to projected blocks via independent columns modulo 2, compute Smith valuations by minimal-valuation pivot elimination modulo 2^512. Precision exceeds total discriminant valuation. Stage 68 block dimensions 1,1,1,1,1,2,16 have discriminant valuations 0,0,0,0,0,3,322. Stage 70: same dimensions, valuations 0,0,0,0,0,3,288. Rank-16 Smith depths [1,1,5,7,7,10,13,18,20,20,22,23,33,34,35,39]. Verify cross-block trace orthogonality, Smith union and total index-discriminant identity.
+
+42001–45000: Five rank-one components have unit discriminant and are maximal. Rank-two component has discriminant valuation 3 and odd part 7 mod 8, hence square class 14 and local field Q2(sqrt(14)). A proper overorder of index 2 would have discriminant valuation 1, impossible for a rank-two unital integral algebra since disc=t^2-4n. Larger index gives negative valuation. Thus the quadratic component is maximal. Six components of total rank seven are maximal at 2. Idempotents split any overorder of the completed order; further enlargement confined to rank 16. Its additional index is at most 2^144; actual maximal index unresolved.
+
+45001–48000: Rank-16 residue field F2, nilradical dimension 15. Exact radical power dimensions (starting with J^0) at stage 68: [16,15,0], socle dimension 15. Stage 70: [16,15,9,8,7,6,5,4,3,2,1,0], socle dimension 6. Nilpotency indices 2 and 11. Not a monotone maximality or RH progress measure.
+
+48001–50000: Stage 69 multiplier defect 15, cumulative index 2^860, residual v2=295. Stage 70 defect 2, index 2^862, v2=291. 83 checks each. Stage 70 not tested for maximality by a further multiplier stage. Discriminant valuation alone is not index defect from maximal order.
+
+50001–53000: Actual automorphic good-lift lattice remains unidentified. Uniform Selmer data, paired integral gauges, regular twists and nonvanishing remain unresolved independently. No new global allowance; retain earlier conditional envelope 1152042422*fa*log b under original unverified hypotheses. No independent proof or zero exclusions.
+
+53001–55000: Stage-68 final trace/radical verifier 1897 assertions; stage-70 final verifier 1906 assertions twice byte-identical; saturation 166 once. Total 3969, without double-counting reruns. An earlier batch timed out on the third run; final rerun completed after vectorizing finite-field products. 18-file archive manifest and ZIP integrity passed; SHA256 cb5e39f2e7f3a4727f95484e89a66a16814392989f29933748d9db0f66b56ab8. Lean/Lake absent, no kernel certification. Complete saturation replay not separately executed. Full code and archive separately packaged.
