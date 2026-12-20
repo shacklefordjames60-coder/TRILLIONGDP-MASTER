@@ -1,0 +1,14 @@
+# JShackleford CMIE: exact second Gram moment of the scalar marked correspondence
+
+This computes the four-step moment made local by the [marked return-radius argument](https://github.com/shacklefordjames60-coder/TRILLIONGDP-MASTER/commit/c8aa9e7d46b5842302739d620272816216161648). All counts are unweighted. The resulting rank bound is over the reals, not a p-adic colength bound for the weighted operator.
+
+At a split local factor with residue cardinality q, rank k and Hecke index r, let [n choose j]_q be the Gaussian binomial and D=[k choose r]_q the local degree. The [two-step shell formula](https://github.com/shacklefordjames60-coder/TRILLIONGDP-MASTER/commit/2c0b23c7ab5b05b080b87cb184225c9bc97a920e) gives coefficient W_a=[k−2a choose r−a]_q for fixed endpoint of relative elementary type (-1)^a,0^(k−2a),1^a. For a≤min(r,k−r), the number of lattices of that type is
+    S_a = q^(a²) [k choose a]_q [k−a choose a]_q.
+
+Indeed, fix the base lattice L. A terminal lattice L' lies between pL and p⁻¹L. Let A be the image of pL' in L/pL and B the image of L'∩L there. These form a flag A⊂B with dimensions a and k−a, counted by the two Gaussian binomials. Having fixed this flag, choose lifts in p⁻¹L of a basis of A under multiplication by p modulo pL. Their possible modifications modulo L'∩L are a independent choices in the a-dimensional quotient (L/pL)/B, giving q^(a²). They give distinct lattices: two lifts of the same basis element in a fixed terminal lattice differ by L'∩L. They all give lattices since multiplying the lifts by p lands in the prescribed intersection.
+
+Let C be the scalar Hecke adjacency, with transpose the reversed adjacency at the free level. At one marked local factor the diagonal entry of (C C^T)^2 is
+    F = sum over a of S_a W_a².
+This follows by expanding the square of the symmetric return matrix and summing the squared two-step multiplicities. In a simultaneous product over disjoint split pairs above one p, let Δ be the product of local D and F_prod the product of local F. The global per-row diagonals of C C^T and (C C^T)^2 equal Δ and F_prod respectively by local lifting. If the finite global class set has n classes, Cauchy–Schwarz for nonzero eigenvalues gives rank_R(C)≥ceil(n Δ²/F_prod). For rank k=2 and index r=1 at one factor the ratio is (q+1)/(2q+1). Full rank does not follow even for the scalar operator; the arithmetic weighted lower bound is a separate problem.
+
+Arithmetic consistency: 2,300 exact parameter comparisons for q in {2,3,5,7,8,9,11,16,25,101}, 1≤k≤20, 0≤r≤k. The identity sum S_a W_a=D², the bound F≥D², and the k=2,r=1 formula in its applicable cases all passed. This checks the arithmetic, not a machine verification of the source argument. No change to the weighted project bound, actual pairing data, or independent-proof status.
