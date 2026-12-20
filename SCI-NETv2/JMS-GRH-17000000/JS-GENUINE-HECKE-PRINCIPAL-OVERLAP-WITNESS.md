@@ -1,0 +1,16 @@
+# JShackleford principal-ideal overlap witness
+
+Status: source-compatible sufficient condition for a positive valuation gain; no actual Hecke witness, new benchmark, or independent proof.
+
+The pinned [middle-generator proof](https://github.com/leanprover-community/riemann-hypothesis/blob/7debf309b516d638efd26ab3da8f8975bae00ac5/src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean#L480-L515) explicitly permits a non-discrete valuation domain. The residue dimension in the [prior overlap test](https://github.com/shacklefordjames60-coder/TRILLIONGDP-MASTER/commit/09abc3cf1c44360af15bd3d18eb2ca0974ea8239) must not be read as a fixed valuation saving there: a residue class can certify non-unit status without giving a uniform positive valuation gap. The following replaces the residue test by a certificate at one named principal ideal.
+
+Let R be a valuation domain with valuation ν, a a nonzero nonunit, M=(R/aR)^d and U,V square. Choose b dividing a. Find a column x and row w over R such that:
+1. Ux belongs to aR^d;
+2. wV has all entries in bR;
+3. wx is a unit.
+
+Then the correction to the independent sum of capped Smith valuations of U and V at a is at least ν(b). More generally take matrices X,W with h columns and rows respectively, UX in aR, WV in bR and WX invertible over R; the saving is at least h ν(b). In the source units a natural first query is a=p^m and b=sqrtPrime when m≥1. This is a candidate test, not a claim that any source witness passes it.
+
+Proof. Put I=im V and K=ker U in M. The rows W map (K+I)/I onto (R/bR)^h: they annihilate I modulo b and WX surjects onto that target. The earlier exact-sequence proof works with determinant valuation in place of DVR length. Here are the finiteness details. Finitely generated submodules of a finite free module over a valuation domain are finite free: diagonalize a finite generator matrix by choosing an entry dividing all the others, clearing row and column, and iterating. The preimage of K in R^d is the projection of the kernel of [U,−a Id], which is finite free by the same diagonalization and is therefore finitely generated. Every submodule used in the correction has finitely generated preimage in R^d containing aR^d, so the relevant quotients have a square presentation with nonzero determinant, after choosing bases of the two full lattices. For a short exact sequence of such finitely presented torsion modules, combine square presentations of outer terms by lifting generators and relations of the quotient; the resulting presentation is block triangular. Thus the determinant valuation adds and is nonnegative, and any quotient onto (R/bR)^h forces valuation at least h ν(b). The correction quotient is precisely that from im U / im UV. Alternatively over a DVR everything reduces to ordinary module lengths.
+
+Why this checkpoint matters: the source names w=sqrtPrime with w²=p, but it does not say that w generates the maximal ideal. Requiring containment modulo (w), rather than merely reduction into the residue field, is what justifies a saving of ν(w). An actual certificate therefore needs the source cutoff, selected endpoint columns, and principal-ideal containment of the tested rows of the weighted pairing; the abstract generator budget supplies none of those rows.
