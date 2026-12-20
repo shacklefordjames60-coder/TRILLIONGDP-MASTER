@@ -1,0 +1,11 @@
+# Native existence construction: explicit prime-size gate
+
+The earlier million-digit bound used the bare Filling parameter requirements. The particular *native existence construction* has a much stronger floor. This is a bound for witnesses following that construction, not a lower bound for every conceivable Filling or all Data constructors.
+
+* [IsLargeScale and hundred_le](https://github.com/leanprover-community/riemann-hypothesis/blob/7debf309b516d638efd26ab3da8f8975bae00ac5/src/New/Reduction/Data/Existence.lean#L428-L448) give W≥2,000,000 y with y=log x≥100 (see [hundred_le](https://github.com/leanprover-community/riemann-hypothesis/blob/7debf309b516d638efd26ab3da8f8975bae00ac5/src/New/Reduction/Data/Existence.lean#L490-L497)). Thus W≥200,000,000.
+* [The prime construction's L window and output](https://github.com/leanprover-community/riemann-hypothesis/blob/7debf309b516d638efd26ab3da8f8975bae00ac5/src/New/Reduction/Data/Existence.lean#L611-L623) use L≥W^6 and principal primes p_i≥exp(10L), as specified in [IsPrincipalLevelPrime](https://github.com/leanprover-community/riemann-hypothesis/blob/7debf309b516d638efd26ab3da8f8975bae00ac5/src/New/Reduction/Data/Existence.lean#L131-L137).
+* Since ln 10 < 3, each p_i has more than floor(10*(200000000)^6/3) decimal digits. Exact integer arithmetic gives 213333333333333333333333333333333333333333333333333 for that floor, already greater than 2×10^50. The comparison does not use floating point. For N the source lower endpoint is ≥m L, and the native m≥exp(y/2)≥exp(50)>10, so the same conservative digit floor applies to N.
+
+Even writing the digits of one prime as an ordinary explicit integer artifact exceeds any practical checkpoint budget. This does not bound the size of a symbolic description or rule out an exact symbolic argument. It also does not show that a different source-compatible construction achieves a smaller size.
+
+Treat the concrete-decimal run as blocked at this scale. The useful question is which identities for the actual selected evaluations can be certified using native symbolic witnesses, with residue computations exact only when supported by their defining equations. No primes, pairing values, Lean replay, or new bound were obtained.
