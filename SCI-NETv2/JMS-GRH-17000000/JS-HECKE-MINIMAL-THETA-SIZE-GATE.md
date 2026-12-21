@@ -1,0 +1,9 @@
+# JShackleford CMIE — eliminate theta from the native size screen
+
+[Previous native-cycle checkpoint](https://github.com/shacklefordjames60-coder/TRILLIONGDP-MASTER/blob/22aa8da56081c14c16e028956714c0d80f556734/SCI-NETv2/JMS-GRH-17000000/JS-HECKE-NATIVE-CYCLE-SCALING-INPUTS.md). The [pinned edge theorem](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/Divisibility/HeckeEdges.lean#L755-L787) assumes 0<θ≤1 and (N k log(q)/θ)^5 P^(3r) ≤ a, in addition to the other conditions. No θ search is necessary.
+
+For positive N,k,a and q>1, define L = N k log(q) and θ* = L (P^(3r)/a)^(1/5). The allowable θ are exactly [θ*,1] if θ*≤1, and empty otherwise: multiply by θ^5, divide by a, and use monotonicity of the positive fifth root. So the θ-dependent existence test alone is L^5 P^(3r) ≤ a. This does not replace a^4≤q, 0<r, 2r≤k, or anyone's marked-place, embedding, or class hypotheses.
+
+For the theorem's local bound (3c+θ j₀)dim, holding the other native inputs fixed, the smallest permitted bound from varying θ alone is (3c+θ* j₀)dim when feasible; if j₀=0 every permitted θ yields the same bound. This is about the source local theorem, not the project's fixed-grid benchmark; changing a shared θ across several places would instead require the maximum of their thresholds.
+
+Using the native substitutions q=p^O, N=O/d₀ and P=p^d₀, compare log θ* = log N + log k + log O + log(log p) + (3r d₀ log p − log a)/5 against zero using directed enclosures. A strictly positive lower endpoint rejects; a nonpositive upper endpoint certifies this gate; overlapping endpoints do not decide. If the gate passes, use a certified upper enclosure on θ* for a conservative bound, and do not choose a number below it. This avoids enumerating θ values and constructing huge powers. No admissible numerical record was instantiated, no Lean replay or actual pairing was verified, and the benchmark is unchanged.
