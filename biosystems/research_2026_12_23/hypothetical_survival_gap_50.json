@@ -1,0 +1,63 @@
+{
+  "project": "JMS BioSystems Master",
+  "date": "2026-12-23",
+  "status": "HYPOTHETICAL_ARITHMETIC_ONLY",
+  "endpoint": "10-year net survival scenario target; not cure, lifetime survival, prediction or clinical evidence",
+  "baseline_reference": "long_term_survival.json",
+  "baseline_note": "Inherited Belgian registry reference; breast stage I point estimate 102.7% is capped at 100% for this bounded illustrative exercise. Registry net survival estimates can exceed 100%.",
+  "assumed_gap_reduction_fraction": 0.5,
+  "formula": "target = baseline + 0.5 * (100 - baseline)",
+  "assumption_note": "50% gap closure chosen solely for illustration, not derived from biological simulation or treatment data.",
+  "rows": [
+    {
+      "cancer": "breast",
+      "stage": 1,
+      "baseline_percent": 100,
+      "hypothetical_target_percent": 100
+    },
+    {
+      "cancer": "breast",
+      "stage": 2,
+      "baseline_percent": 90.7,
+      "hypothetical_target_percent": 95.4
+    },
+    {
+      "cancer": "breast",
+      "stage": 3,
+      "baseline_percent": 68.5,
+      "hypothetical_target_percent": 84.3
+    },
+    {
+      "cancer": "breast",
+      "stage": 4,
+      "baseline_percent": 24.1,
+      "hypothetical_target_percent": 62.1
+    },
+    {
+      "cancer": "cervical",
+      "stage": 1,
+      "baseline_percent": 89.4,
+      "hypothetical_target_percent": 94.7
+    },
+    {
+      "cancer": "cervical",
+      "stage": 2,
+      "baseline_percent": 64.2,
+      "hypothetical_target_percent": 82.1
+    },
+    {
+      "cancer": "cervical",
+      "stage": 3,
+      "baseline_percent": 59.8,
+      "hypothetical_target_percent": 79.9
+    },
+    {
+      "cancer": "cervical",
+      "stage": 4,
+      "baseline_percent": 12.7,
+      "hypothetical_target_percent": 56.4
+    }
+  ],
+  "project_cure_probability": null,
+  "clinical_validation": false
+}
