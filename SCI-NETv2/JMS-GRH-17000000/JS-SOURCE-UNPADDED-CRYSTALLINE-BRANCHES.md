@@ -1,0 +1,20 @@
+# Keep the three crystalline proof branches separate — 2026-12-26 15:00 ET
+
+Status: conditional symbolic strengthening of the pinned source argument, not a Lean replay, actual Galois-lattice computation, or independent RH proof. Upstream lsernau/grh-lean 72fead102f663d5c7a407964a13dc0cf9d977207; extends 3564134ced1ff9377876953bbcb47004c1c6c043.
+
+Use Q=k*t, rho=rank L, divisor 1<=u<=t, v=crystallineLoss, K=floor(2v/Q), mu=floor(rho*m/(k*u)), h=r^8; x is the source scale, not u. The three branches in CrystallineCocycles.lean L621–647 are small prime, large prime & large loss, and large prime & small loss. Avoid the final padding 10^5*(rho*K*m+mu*v). Existing normLength_dualDefect_le_of_hasCupExponent pays twice the exponent times rho and the completion index; see L135, L615–636.
+
+1. Small prime l<=Q: L409–412 gives the unpadded cup exponent 1000*K*(2+(log_l(h^3)+1)), before monotonicity. Thus normalized cost per completion index <=2000*rho*K*(log_l(h^3)+3) <=4000*rho*v*(log_l(h^3)+3)/(k*t). From x<=m^2, r<=3x^5<=m^12 (m>=2), h^3<=m^288, so log_l(h^3)+3<=288*j+3 where m=2^j. The source sizes x>=B^100, B>=10^12 and m^2>=x imply j>=100. For every j>=100, 4000*(288*j+3)<=67*2^j: true at j=100, the RHS doubles and the LHS increases by less than a factor of two. Therefore the branch cost <=67*rho*m*v/(k*u).
+
+2. Large prime l>Q, v>=h^3: use the actual cup exponent at L445–448, 10000*(K+log_l(2(b+delta+W+4eta))). L449–450 bounds the logarithm by m. CrystallineSizes at L438–440 provides Q<=h and h>=99m; hence K=floor(2v/Q)>=2h^2>=m. Thus exponent <=20000*K, normalized cost <=40000*rho*K<=80000*rho*v/(k*t)<=67*rho*m*v/(k*u), since m>=2^100. The unpadded premise and conclusion of the source cup lemma are retained; no new hypotheses.
+
+3. Large prime l>Q, v<h^3: L519–545 uses a zero-defect case or 11*(k.f*(mu*(2(v+1)+1)+rho*(W+1))). In its nonzero branch L526–533, 2(v+1)+1<=6v and W+1<=K, with k.f equal to the completion index. Cost per index <=66*mu*v+11*rho*K <=(66+22/m)*rho*m*v/(k*u) <=67*rho*m*v/(k*u) by the exact floors. Zero-defect branch unchanged.
+
+Consequently in the previous split envelope one may replace 300000*(m/k)*v by 67*(m/k)*v, re-proving each interface, retaining the same tame polynomial t*C*1_{l|M} and all other error terms. All local hypotheses must still be supplied by the original source; no assumption that one branch's cost dominates a different branch is used. This proposal must be formally replayed starting at CrystallineCocycles and through CrystallineDefect, TraceRelations, RibetElement, DenominatorBound, FitTwistsExist and the later witness/height propagation.
+
+With the previously established crystalline weighted-sum bound <=3bB, m^2<=4x, a=xb and factor 4f, the crystalline contribution to mk*H <=4*67*3*4 faB=3216 faB. Tame cost <=faB and remaining terms <=faB as in previous checkpoint, so H_new<=3218faB/(mk); m(r+k)H_new<=6469faB. This replaces 28944005faB in the preceding height allowance. Retaining other terms yields
+  [48223/B + (896/15)/B^(2/3) +364/B^(5/3)+16/B^2]/(1-4/B^2)
+  <=0.000000646
+for B>=10^12, via decreasing numerator/increasing denominator and exact rational endpoint at B=10^12. Previous 0.00002959 -> 0.000000646 (~97.82% lower); conditional denominator allowance 14400002 ->3218 (~4475x tighter). These numbers refer only to the extension of the pinned SOURCE upper-bound argument, not to the independent reconstructed benchmark, still 1048.26974 vs 2.
+
+Validation: 603 exact integer small/large scale inequalities over j=100..300, 960 cube-threshold checks, 6600 small-loss floor-division comparisons, one rational endpoint, total 8164. Grid checks are illustrative arithmetic, not actual local representations. The surviving conditional envelope is now dominated by the conservative exceptional-prime summatory allowance (896/15)/B^(2/3), not the denominator height. Next examine that allowance's source inequality, or audit the revised interface chain. Reusable method: preserve separate proof-branch costs and exploit true scale relationships. No genuine weighted Hecke matrix, formal replay, or independent RH proof has been obtained.
