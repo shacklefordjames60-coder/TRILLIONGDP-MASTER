@@ -1,0 +1,15 @@
+# JShackleford — recover the source near-inverse slack instead of charging two full divisor constants
+
+Actual pinned source recovered: [ElementaryDivisorTheorem.lean L521–573](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean#L521-L573), and [L1080–1130](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean#L1080-L1130). In the genuine edge-pairing proof the two exterior determinant losses together cost at most c_div per dimension, the central near-inverse contributes c2=2N*c0, and the exceptional generators contribute θ*m. The final displayed bound replaces c2 by 2*c_div, i.e. 3*c_div+θ*m. No actual class enumeration is used for this part.
+
+Let u=N*k*log(q), P=p^frobExp, n=degree, c0=multinomialExponent k, c_div=N*n*(P^(-2r)+r²/(kP)). The cited proof has already established c0≤u² (before multiplying by P^(2r)), and the original large-degree hypothesis gives n≥u^5 P^(3r)/θ^5. Retain the actual powers rather than discarding them:
+c2/c_div ≤ 2*c0*P^(2r)/n ≤ 2*θ^5/(u³*P^r).
+Thus the exact source estimate in the proof can instead be bounded by (1+ε)c_div+θ*m, with ε=2*θ^5/(u³ P^r).
+
+In the candidate p=535919, assuming the actual source large-degree hypotheses, N≥2, k≥2, log(q)≥27 and r≥1, so u≥108 and P≥535919. As θ≤1:
+ε≤2/(108³*535919)=2/675103595328≈2.9625082933e−12.
+The central near-inverse contribution is therefore at most this fraction of the exterior divisor constant, rather than two full exterior constants. [MarkOperator.lean L105–134](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/Divisibility/MarkOperator.lean#L105-L134) proves 3*c_div≤12*A/(mp) for A=a times the number of even letters. It follows that c_div≤4*A/(mp); the candidate coefficient 12 in that coarse transfer can be replaced by 4*(1+ε)≤4.000000000011851 under the stated conditions. The separate θ*j term is unchanged. This is roughly a factor-three improvement in this particular local coefficient, not the full global bound.
+
+Exact rational arithmetic check: 2,880 equal/lower-bound comparisons on grids of admissible magnitude inequalities with u=N*k*L, N=2,4,8,16,32; k=2,4,8,16; L=27,32,64; P=p,p²; r=1,2,3; θ=1,1/2,1/5,1/10; saturated large-degree lower bound n=u^5*P^(3r)/θ^5. These checks validate the arithmetic, not the existence of concrete source Data or Lean replay. The inequality itself is symbolic and source-supported. It depends on the existing source near-inverse and exterior determinant theorems; it is not an independent RH proof.
+
+Next explicitly verify where the 12 coefficient enters the genuine fixed grid or subsequent global inequalities, use exact replacement only on applicable candidate terms, and regenerate the bound with independently checked rounding. Do not divide the whole 1048.26974 benchmark by three by fiat; other terms and primes may dominate. Actual benchmark remains unchanged until replay, and genuine weighted pairing still unresolved.
