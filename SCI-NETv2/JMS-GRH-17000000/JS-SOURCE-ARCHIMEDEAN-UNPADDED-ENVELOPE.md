@@ -1,0 +1,15 @@
+# Retain independent archimedean costs instead of two errorUnit paddings
+
+Keep B=log b, a=xb, H_new and the refined chain height L_height from the previous checkpoint. Source magnitudes [Magnitudes.lean L53–101,419–488,498–535](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Data/Magnitudes.lean) imply x>=4, m<=2sqrt(x)<=x, r<=3x^5, k<=r, h=halfGap=r^8, n_m<=e^12 x^(11/2), offWeight=a/x1<=b, b>=x^5000, B>=10^12. The last follows from log B>=10^12 constantBound. We use the very conservative polynomial exponent 5000, far below the source separation.
+
+**Short source.** [ShortColumns.lean L982–1011](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/Size/ShortColumns.lean#L982-L1011) uses 4^f [6(q1*d)(fk)^2]^(6f(k+a)) <= exp(errorUnit). Retain its logarithm S0. The divisibility q1*x1 | a gives q1<=a; d<=constantBound<=log B, log f<=11log x+(log B)/5+constantBound, log k<=5log x+3. Thus log[6(q1*d)(fk)^2] <= B+33log x+3.4 log B+8 <=2B, using log x<=B/10^12 and log B<=sqrt(B)<=B/10^6. Also k<=a. Hence S0<=25faB (24faB plus f log4). The same source spanning and ramifying-map proof therefore works with exp(25faB); only the magnitude cap changes.
+
+**Composite chain.** [ArchimedeanSize.lean L290–329,402–424](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/UpperBound/Size/ArchimedeanSize.lean) retains m*f*25B*(b+offWeight+n_m h²) as row slack before padding. Since n_m h²<=3^28 x^86<=b (e<3), this is <=75faB. The remaining exact bound before padding is
+x^70+fm h log N+2(m x^30+x^60+m x^50)+32faB.
+By [LevelAndTwists.lean L234–244](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Data/LevelAndTwists.lean#L234-L244), log N<=30mB, so fm h log N<=120 f x h B<=faB (120 h<=b). Polynomial terms total <=7x^70<=b<=faB. Thus the chain archimedean allowance is <=109faB.
+
+**Propagation.** [ShortAndEnough.lean L258–286](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/ShortAndEnough.lean#L258-L286) uses once the short-source allowance and once the chain allowance. Replace only those bounds, not errorUnit globally: L_short=x^99+134faB+2E_div+2b; E_div=310faB, I=10log(1+2b²)E_div. Earlier L_height<=fa(12B²+838170000B+9). Keeping the completion/scalar allowances gives
+m*totalRemainder <= (L_height+2b+L_short+2I)/(1-4/b²)
+<= faB² * (18612+838170754/B+14/B²)/(1-4/B²)
+<= 18612.001faB² for B>=10^12, using x^99<=a, b<=a, log(1+2b²)<=3B and b>=B.
+The last scalar ratio decreases in B; exact cross multiplication at 10^12 seals the arithmetic. Four rational comparisons and 20 polynomial bound comparisons passed. These are source-dependent magnitude refinements, not an executed Lean reproof. The dominant term becomes the index cost 20log(1+2b²)E_div, not the two archimedean terms. Next audit whether the source translates/index bound can use per-prime information. No change to historical 1048.26974 vs 2 benchmark or independent proof status.
