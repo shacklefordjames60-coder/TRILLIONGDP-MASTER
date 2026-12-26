@@ -1,0 +1,13 @@
+# Unramified p-adic Frobenius transport in the binomial basis
+
+Candidate p=535919, u²=-9239, base ring R_k=(Z/p^k Z)[u]/(u²+9239). Let A be the unique Hensel lift of alpha=324261+133865u with A^36960=1, reducing to alpha. Since p is odd and coprime to 36960, uniqueness of the lift gives A^p=conj(A). For L=T/2 with T an even 2,3-smooth multiplier, set S_k=R_k[B]/(B^L-A). The residue polynomial is irreducible in the candidate tower; the following transport identity also follows directly from the quotient relation.
+
+Define sigma on R_k by u→−u and on B by B→B^p. This respects B^L=A because (B^p)^L=A^p=conj(A). It is a ring automorphism: multiplication by p permutes exponents modulo L and all multipliers are units. On x=sum c_i B^i it is
+sigma(x)=sum conj(c_i) A^floor(pi/L) B^(pi mod L).
+This is NOT the map x→x^p on general coefficients modulo p^k for k>1.
+
+For p=qL+r, maintain j=0, z=1 at i=0. For each i write conj(c_i)*z to output coordinate j; advance j+=r, z*=A^q; if j>=L subtract L and multiply z by A. Precompute A^q once by repeated squaring. This uses O(L+log p) base-ring multiplications per transport (O(L) if cached), instead of independent exponentiations for each basis coordinate, O(L log(pL)) ring operations. This is an arithmetic count, not measured speed on genuine Hecke data. Since B has order 36960L and p^(2L)=1 modulo 36960L for the candidate tower, sigma^(2L)=id.
+
+Exact finite checks: k in {2,4,8}; L in {1,2,3,4,6,8,9,12,16,18,24,27,32,36,48}; 12 deterministic pseudorandom pairs per configuration. For each, compared recurrence against independent exponentiation of A, checked sigma(ab)=sigma(a)sigma(b) via schoolbook quotient multiplication, and checked sigma^(2L)(a)=a. All 1,620 comparisons passed in 45 configurations. Hensel-lifted A at k=2: (121757905547,244753805246); k=4: (40173470019247238392473,11982126143104155043300); k=8: (1022626801209899825297306970357847448765595117,449807695038686541384896917643362793244549012). Coefficient arithmetic is exact modular integer arithmetic.
+
+The lemma is proved algebraically under the stated candidate hypotheses; the finite tests are implementation checks, not source Hecke witnesses. Reuse: exact conjugate-coordinate transport and modular pairing calculations. Missing: actual integral representative weighted Hecke entries, a noncancellation/colength certificate, and the global inequality. Previous real benchmark 1048.26974 versus target 2 is unchanged; no independent RH proof. Next: exploit semilinear equivariance to reduce independent coordinate constraints in a genuine source pairing, or isolate the missing integral edge data if equivariance alone is insufficient.
