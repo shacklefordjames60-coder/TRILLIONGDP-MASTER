@@ -1,0 +1,15 @@
+# JShackleford candidate fixed-field trace projector by binary doubling
+
+Continue the candidate p=535919, u²=-9239, A^36960=1 Hensel lift and B^L=A with Frobenius sigma from the preceding checkpoint (commit 77a586685f1b688a26deab51cb4344f48e3f296e). Let n=2L and s>0; g=gcd(n,s), h=n/g. The automorphism tau=sigma^s has order h. Since p is coprime to h in the 2,3-smooth family, h is invertible modulo p^k.
+
+S_h(x)=sum_{j=0}^{h-1} tau^j(x), E_s(x)=h^{-1} S_h(x).
+
+Because tau^h=id, tau S_h=S_h, S_h(x)=h x for every tau-fixed x, and E_s²=E_s. Thus E_s is an exact projection onto the fixed subring as an additive module. Membership is equivalent to E_s(x)=x (or tau(x)=x if only membership is needed). Projection is not multiplicative in general; replacing a nonfixed coefficient by its projection is not licensed.
+
+Binary recurrence: S_0=0, S_1=x, S_(2a)=S_a + tau^a(S_a) and S_(2a+1)=S_(2a)+tau^(2a)(x). Each adjacent block is shifted using one sparse Frobenius power. The number of nontrivial power transports is floor(log2 h)+popcount(h)-1 for h>=1, compared to h-1 for the direct sum. E.g. h=96 uses 7 instead of 95 transports (13.57x fewer), without claiming wall-clock speed. A power sigma^t sends B to B^(p^t mod 36960L), and conjugates R_k coefficients iff t is odd. This avoids constructing p^t. Cached sparse coordinate maps give O(L log h) base-ring operations for trace summation, excluding precomputation. Independent powering or a naive repeated orbit walk uses O(L h).
+
+Exact tests at k=2,4,8 and L in {1,2,3,4,6,8,9,12,16,18,24,27,32,36,48}, with s in {1,2,3,4,6,8,12,2L} after removing duplicates/out-of-range values. Eight deterministic pseudorandom input vectors per configuration, 4 comparisons each: binary trace vs direct sum, trace fixedness, projector idempotence, projector fixedness. 312 configurations, 9,984 comparisons passed.
+
+Source relevance: in the pinned HeckeEdges lemma isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle, the edge term depends on the marked letter factors and the separate integral transition matrix on the remaining Weyl indices. A fixed-field descent requires checking the actual edge entries or proving equivariance of that full tensor expression. The Frobenius congruence on the marked embeddings alone does not establish descent of the transition matrices or equality of distinct class blocks. A uniform base change cannot reduce normalized truncated colength: by Smith diagonalization, each slope is unchanged under unramified scalar extension. Thus there is no legitimate improvement in the current global bound from simply projecting or counting fewer conjugate coefficients. Keep this shortcut for computing legitimate traces, not for removing a nonfixed contribution. The actual edge coordinates and weighted representative pairing remain required; the prior benchmark 1048.26974 versus target 2 is unchanged and no independent proof is established.
+
+Next: identify an actual source symmetry constraining the off-mark transition matrix, or obtain a concrete aggregate bound without enumerating principal-level class edges.
