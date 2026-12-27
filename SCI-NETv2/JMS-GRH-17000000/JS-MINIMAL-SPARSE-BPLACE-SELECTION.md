@@ -1,0 +1,24 @@
+# JShackleford / Miles — choose the minimal sparse b-place set before choosing the level
+2026-12-27 05:30 ET. Source-dependent construction refinement; not an independent RH proof or fresh Lean replay.
+
+Pinned upstream lsernau/grh-lean 72fead102f663d5c7a407964a13dc0cf9d977207:
+New/Reduction/Data/Existence.lean, Parameters.exists_isSparse_of_ranks, Parameters.IsLargeScale.exists_isAdmissibleData (places, scales and weights, then primes and level), eventually_exists_data; New/Reduction/Data/AdmissibleData.lean, Parameters.IsSparse. Earlier source height estimates 07f4f94f3d3202eb6ef20c941a7ad576a52995bf, 855307c3a73d725ed78f615e8c53c64d7b92df54, b6828e00393b333179b40a945e5bf1474b0bc4dc. This does not alter a fixed old admissible D; it strengthens the existence construction.
+
+## New admissible selection at every large x
+The source first obtains a sparse set S of class -1 modulo q0 with T0=towerDeg(s)<=|S| W^6. After b is chosen, B=log b>=W^6. In the actual IsAdmissibleData structure, the required cardinal condition is T0<=|T| log b. Sparsity is a universal exclusion of triples, hence hereditary under taking subsets; the class condition is hereditary too. Choose a subset T of S with exactly ceil(T0/B) elements, possible because ceil(T0/B)<=|S|. Then T0<=|T|B, so the original lower bound is retained. Choose this subset **before** building the weight function and selecting the level N; the source's level-prime window is quantified over the whole interval and works for any weights satisfying the same [1,b] bounds. Do not shrink T after N is selected. The rest of the source construction preserves the fields, prime windows and rank bounds; eventually_exists_data can thus carry the extra upper bound on |D.bPlaces| without restricting x to a sparse subsequence. This needs formal replay of the existence witness; the displayed source statement currently does not guarantee this upper bound for an arbitrary witness.
+
+At source scales T0>=m^22>=x^11, f=T0*phi(q0)>=3840*T0 and x>=B^100, B>=10^12. Thus 1<=T0/(1000B), so
+  |T|<=T0/B+1 <=1.001 T0/B.
+With off-weight b/x and gap contribution (m+1)gap <= b/x as in the earlier estimate, q_j=sum_tau card(DetIndex j tau) <= |T|b+2fb/x <= fb*(1.001/(3840B)+2/x) <= fb/(3800B).
+Unlike the earlier f b/3839 cap this saves a factor of order B, without requiring an actual list of the astronomical places. Main-amount lower cardinal requirement remains intact.
+
+## Propagate the height without carrying artificial B padding
+Keep the 04:30 chosen-generator and cleared-column estimates, conditional on their source interfaces: average hook and coordinate logarithms <= (20.022042004+45.001*11.5005)m q_bound B with q_bound=fb/(3800B), hence <=0.141462116449 fmb. For the residual first-factor terms 14x1+1584fm²B, use b>=x1^1000000, b>=x^5000, m<=2sqrt x, B<=x; each is <=0.001fmb (not .001fmbB). Thus average first-factor <=0.143462116449 fmb.
+
+For gluing, the source unpadded exponent e<=3m q_j+f t² gap and the expression 2e log M+2a_g+2R_g+5b+logG0 (16:00 checkpoint). Main term 6m q_j log M <=132 fmb/3800. At x>=10^28 and B<=x, t²gap*B<=50*3^10*x^51<=b/10^6, cardFirstFactorIndex*B<=13x^6<=b/10^6, and halfGap*(6m+1)<=7*3^8*x^41<=b/10^6. Hence the remaining terms are bounded respectively by 44,528,4 times fmb/10^6; 5b+logG0<=6b<=fmb/10^6 since f>=x^11. The gluing cap is (132/3800+577/10^6)fmb. Together first-factor and gluing average <=0.178775958554 fmb <0.18 fmb. Summing m lifts with m²<=4x replaces the prior **0.732faB** first/gluing term by **0.72fa**, a change in order of growth; its separate prior +fa remains. This bound is for the reselected data and previous conditional source interfaces, not a measured kernel.
+
+With A=21/100000000 from 02:30, the earlier normalization shifts the 0.732 coefficient out of the B^-1 term and adds 0.72 to the B^-2 term:
+  [(0.140593+(64/15)*A)/B+(16.72+26*A)/B²]/(1-4/B²) <=1.406e-13
+for B>=10^12. Previous conditional ceiling 8.726e-13, about 83.9% smaller. The independent reconstructed numerical benchmark remains 1048.26974 vs target 2. No new independently proved RH statement.
+
+Validation: 3200 finite ceiling-cardinality fixtures (6400 comparisons), 22 scale checks, six polynomial checks, one combined cap, 11 global endpoints; total 6440 exact rational/integer checks. General subset existence and hereditary sparsity are symbolic. Need formal replay of the existence witness, selected-data cap and downstream normalization, and the genuine principal-level matrix remains absent. Reusable method: choose the smallest admissible support before any dependent parameters are fixed, preserving all lower-bound conditions rather than weakening the quantifier. Next: audit whether additional costs (notably the gauge and short-chain bounds) pay for all places rather than the actual b-place subset, and whether retaining the exact support in those definitions is sound.
