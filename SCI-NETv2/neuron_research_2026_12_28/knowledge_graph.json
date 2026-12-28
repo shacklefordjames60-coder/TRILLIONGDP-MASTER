@@ -1,0 +1,37 @@
+{
+  "version": "2.1-proposed",
+  "nodes": [
+    {
+      "id": "HH",
+      "type": "membrane_equation",
+      "status": "established_model_not_simulated"
+    },
+    {
+      "id": "AI_N",
+      "type": "static_sigmoid_unit",
+      "status": "analytical_reference"
+    },
+    {
+      "id": "hybrid",
+      "type": "adaptive_spiking_candidate",
+      "status": "proposed"
+    }
+  ],
+  "edges": [
+    {
+      "from": "HH",
+      "to": "hybrid",
+      "rel": "candidate_dynamics_injection"
+    },
+    {
+      "from": "AI_N",
+      "to": "hybrid",
+      "rel": "candidate_weight_scaffold"
+    }
+  ],
+  "limitations": [
+    "no established causal isomorphism",
+    "no validated firing-rate mapping",
+    "no formal proof or biological calibration"
+  ]
+}
