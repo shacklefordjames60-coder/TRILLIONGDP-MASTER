@@ -1,0 +1,15 @@
+# JS-TRUNCATED-SATURATION-DETERMINANT-LOSS
+
+2026-12-28 14:00 ET. Conditional local algebra, not an independent RH proof.
+
+Continue the common-lift checkpoint 46a5e4a179d12a3386bf96b1436da228dbddbcbb, using the same source assumptions from pinned upstream leanprover-community/riemann-hypothesis 7debf309b516d638efd26ab3da8f8975bae00ac5 src/New/OneLift/TestedForms.lean. For fixed Z of dimension d, common nuisance intersection N, ambient DVR lattice L, choose saturated annihilator rows B of rank q and C basis for Z. Let S be any integral generating matrix for a full-rank submodule of ann_K(N) intersect L*, not necessarily saturated. Smith relative to B gives S=U [D;0] V B where U,V are integral unimodular (appropriate dimensions), D=diag(pi^t_i), 0<=t_1<=...<=t_q. Then J_B={a:BCa integral} subset J_S={a:SCa integral}. J_S is conservative even without full saturation.
+
+For a full-column-rank q-by-d matrix F=VBC over K, define m(F)=min_{|I|=d} v(det F_I) (zero minors have infinite valuation). Smith over the DVR gives determinant-coordinate lattice valuation v(det J_F)=-m(F) in the fixed projected coordinates. Direct row scaling yields exactly m(DF)=min_I [v(det F_I)+sum_{i in I} t_i]. Hence the index length of J_B inside J_S equals delta=m(DF)-m(F) and satisfies
+
+sum of smallest d t_i <= delta <= sum of largest d t_i.
+
+The result is invariant under the unimodular row-coordinate changes. It is sharper than charging the whole annihilator saturation defect sum_i t_i when d<q. If only some rows are known, retain the previously proven conservative enlargement; the rank-equality hypothesis above is required for this quantitative comparison. If available, the actual row-minor weighting gives exact delta, but full minor enumeration is not needed to compute the maximum possible loss from the d largest Smith exponents alone. This offers a bounded stopping rule: a weak unsaturated certificate that already passes the denominator budget suffices; if it fails by more than the top-d saturation loss, saturation alone cannot rescue that particular fixed certificate. This does not exclude other places or a stronger independent argument.
+
+Exact finite model: p=2,3,5, t0=0..3, t1=t0..3, t2=t1..4, F rows (p,0),(a,b),(x,y), each a,b,x,y=-2..2. 56,250 fixtures; 54,000 full-column-rank; 162,000 exact checks comparing directly scaled minors and the weighted valuation formula plus lower/upper bound; 48,156 strictly smaller losses than full saturation-defect charge; 19,144 attain the top-d upper bound; zero disagreements. No actual Hecke coordinates or new full-grid value. Integer arithmetic within safe range.
+
+Acceleration/application: compute or bound only the largest d relative Smith exponents to screen whether saturation costs enough to matter, rather than charge every nuisance direction. Actual Smith cost and speed are not measured; this is reusable in p-adic denominator and constrained lattice certificates, not a proof of RH. Actual benchmark 1048.26974 vs target 2 remains. Need genuine finite C, source-relevant B/S rows, local precision and pairing data to use this bound; no independent proof, deployment or certification.
