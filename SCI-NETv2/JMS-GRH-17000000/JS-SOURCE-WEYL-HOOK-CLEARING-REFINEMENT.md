@@ -1,0 +1,21 @@
+# JS-SOURCE-WEYL-HOOK-CLEARING-REFINEMENT
+
+2026-12-28 17:00 ET. Source-specific weight-space arithmetic refinement, following JS-DUAL-PAIRING-RANK-PIVOT-CLEARING (66873e26f9639bd0fcb43de0ee9066277ae5d167). Not a genuine Hecke operator evaluation or independent RH proof.
+
+Fetched and inspected pinned leanprover-community/riemann-hypothesis at 7debf309b516d638efd26ab3da8f8975bae00ac5: src/Lib/GLn/SchurModule/GramMatrix.lean and src/Lib/GLn/SchurModule/SchurNorm.lean. The first provides weylGram_mul_fockPairing (G H=h I with integer Weyl Gram G, integer Fock pairing H, hook number h), exists_toPoly_eq_hookNumber_smul and hookNumber_one_row (h=product of row-length factorials under its one-row hypotheses). The second establishes invariant Hermitian Gram forms. The previous checkpoint treated the dual-pairing/gauge rows as abstract inputs; here we isolate a specific source-defined weight-space inverse denominator.
+
+For any such nonsingular G over a local DVR, G^-1=H/h. Thus the exact scalar clearing exponent for this coordinate inverse is e=max(0,v(h)-min_{ij}v(H_ij)), where v(0)=infinity. If h is a unit, G is integral unimodular. The full hook valuation is sufficient but not necessary. This says nothing by itself about class weights, stabilizers, lattice changes or global pairing normalization.
+
+Under the source's one-row hypotheses, consider one embedding with row length k and d variable rows. The standard basis consists of degree-k monomials indexed by alpha=(alpha_1,...,alpha_d), sum alpha_i=k. Differentiation at zero gives H diagonal with entries product alpha_i!, and hook h=k!. Hence G diagonal with entries multinomial coefficients k!/(product alpha_i!). For rational prime p, define
+F_p(k)=sum_{j>=1} floor(k/p^j) = v_p(k!),
+D_0(0)=0, D_0(k>0)=infinity,
+D_j(k)=min_{0<=a<=k} [D_{j-1}(k-a)+F_p(a)].
+Then the exact scalar clearing exponent for the coordinate G inverse is e_d(k,p)=F_p(k)-D_d(k). Proof: D_d minimizes the sum of factorial valuations across all compositions of k; diagonal inverse denominators are exactly the multinomial valuations. For several independent CM-type places in the one-row specialization, tensor basis products give summed exponents at the rational prime (with appropriate ramification scaling if local uniformizer valuations differ). Do not use this formula for higher-column weights.
+
+For d=2, there is a closed form:
+e_2(k,p)=floor(log_p(k+1))-v_p(k+1).
+By Kummer's carry criterion (equivalently Legendre's digit-sum expression), the valuation of binomial(k,a) counts base-p borrows in k-a. Write L=floor(log_p(k+1)) and t=v_p(k+1). The bottom t digits of k are p-1, so no first borrow can start below t; at most L-t borrows can occur. When L>t, a=p^L-1<=k realizes exactly L-t borrows, starting at t and persisting through position L-1. When L=t, k=p^L-1, every binomial valuation is zero. This avoids factorial construction or all monomial enumeration.
+
+Exact validation on actual one-row formula instances, not genuine Hecke inputs: d=1..5, k=0..18, primes 2,3,5,7; 380 cases, 170012 exact multinomial coefficient valuations enumerated and compared to DP maxima, zero disagreements. 185 cases strictly improved the full hook bound, maximum saved exponent 16 in this grid. For d=2, k=0..256 and the same four primes, 1028 closed-form comparisons to exact binomial enumeration, zero disagreements; 998 cases strictly improve hook valuation. At p=2,k=30: full hook 26, exact inverse exponent 4; k=100: 97 vs 6; k=256: 255 vs 8. These are computed specialized weight examples, not the actual descent-pair weight.
+
+Acceleration: for one-row weight, O(d*k^2) dynamic program with O(k) two-row memory (or the rank-two logarithmic integer digit formula), versus enumerating binomial(k+d-1,d-1) monomials to maximize valuations or constructing full inverse. Potential exact savings are meaningful for the weight-space coordinate conversion only. Need actual source-specific weights, local prime and gauge normalization, class/stabilizer denominators, genuine Hecke operator and pairing. Do not subtract these sample savings from unrelated global benchmark. Prior reconstructed benchmark 1048.26974 vs target 2 remains unchanged. No independent proof or gate approval. Reusable for symmetric-power weight-space Gram denominator certification.
