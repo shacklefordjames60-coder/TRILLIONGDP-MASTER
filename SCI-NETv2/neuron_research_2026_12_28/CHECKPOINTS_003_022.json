@@ -1,0 +1,316 @@
+{
+  "version": "2.6",
+  "scope": "SCI-003–022",
+  "sourceBlobs": {
+    "spiking_network.mjs": "a6b252d6bfd5a80671ef4b325adf4c0637adb964",
+    "temporal_learning.mjs": "43e34c9ecab9f98c543885baf3d4c4e85688cc4e",
+    "integrated_learning.mjs": "1356a04b27a2cd8d1f64db2ddfb5cb3d030eed22",
+    "test_spiking_network.mjs": "4f20a1285075f20b2cd847bab60ddd9a37550429",
+    "test_temporal_learning.mjs": "6d5ea94847c628fb3f9996b3355219971e067e10",
+    "test_integrated_learning.mjs": "5dbe96186c0cd82dd378b15c62868f59256af5ac"
+  },
+  "replayedChecks": {
+    "test_spiking_network.mjs": 12,
+    "test_temporal_learning.mjs": 15,
+    "test_integrated_learning.mjs": 13
+  },
+  "newResults": {
+    "checks": [
+      "HH to LIF coupling",
+      "HH unchanged by one-way coupling",
+      "RK2/RK4 rate agreement",
+      "RK4 timestep refinement",
+      "coupled LIF count refinement",
+      "memory clean recall",
+      "memory two-bit recovery",
+      "partial recall",
+      "nonincreasing recurrent energy",
+      "fixed-point convergence observed",
+      "seeded repeatability",
+      "exact separated sums",
+      "rational sigmoid enclosure",
+      "32 neuron scaling",
+      "claim gate rejects certification",
+      "claim gate denies biological observation",
+      "invalid solver rejected"
+    ],
+    "hybrid": [
+      {
+        "dt": 0.02,
+        "method": "rk2",
+        "rateHz": 75.31866943624252,
+        "hhSpikes": 23,
+        "lifSpikes": 15
+      },
+      {
+        "dt": 0.01,
+        "method": "rk4",
+        "rateHz": 75.32313149687081,
+        "hhSpikes": 23,
+        "lifSpikes": 15
+      },
+      {
+        "dt": 0.005,
+        "method": "rk4",
+        "rateHz": 75.32313292727606,
+        "hhSpikes": 23,
+        "lifSpikes": 15
+      },
+      {
+        "dt": 0.01,
+        "method": "rk4",
+        "rateHz": 75.32313149687081,
+        "hhSpikes": 23,
+        "lifSpikes": 0
+      }
+    ],
+    "memory": {
+      "outcomes": [
+        {
+          "type": "flip",
+          "corrupted": 0,
+          "correct": 200,
+          "total": 200
+        },
+        {
+          "type": "flip",
+          "corrupted": 2,
+          "correct": 200,
+          "total": 200
+        },
+        {
+          "type": "flip",
+          "corrupted": 4,
+          "correct": 190,
+          "total": 200
+        },
+        {
+          "type": "flip",
+          "corrupted": 6,
+          "correct": 122,
+          "total": 200
+        },
+        {
+          "type": "flip",
+          "corrupted": 8,
+          "correct": 22,
+          "total": 200
+        },
+        {
+          "type": "mask",
+          "corrupted": 0,
+          "correct": 200,
+          "total": 200
+        },
+        {
+          "type": "mask",
+          "corrupted": 2,
+          "correct": 200,
+          "total": 200
+        },
+        {
+          "type": "mask",
+          "corrupted": 4,
+          "correct": 200,
+          "total": 200
+        },
+        {
+          "type": "mask",
+          "corrupted": 6,
+          "correct": 200,
+          "total": 200
+        },
+        {
+          "type": "mask",
+          "corrupted": 8,
+          "correct": 196,
+          "total": 200
+        }
+      ],
+      "monotonic": true,
+      "stable": true
+    },
+    "exact": {
+      "scaledSums": [
+        "27315",
+        "27555"
+      ],
+      "sigmoidLower": 0.93885999,
+      "sigmoidUpper": 0.93886001,
+      "exactBound": true
+    },
+    "scale": [
+      {
+        "neurons": 4,
+        "edges": 4,
+        "updates": 3200,
+        "events": 88,
+        "spikes": 88
+      },
+      {
+        "neurons": 8,
+        "edges": 8,
+        "updates": 6400,
+        "events": 176,
+        "spikes": 176
+      },
+      {
+        "neurons": 16,
+        "edges": 16,
+        "updates": 12800,
+        "events": 352,
+        "spikes": 352
+      },
+      {
+        "neurons": 32,
+        "edges": 32,
+        "updates": 25600,
+        "events": 704,
+        "spikes": 704
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "id": "SCI-003",
+      "status": "MODEL_SUPPORTED",
+      "metric": "Two exact experiment sums kept separate",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-004",
+      "status": "MODEL_SUPPORTED",
+      "metric": "HH implemented; new JS solver comparisons",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-005",
+      "status": "MODEL_SUPPORTED",
+      "metric": "Numerical rate only; 80 Hz not established",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-006",
+      "status": "MODEL_SUPPORTED",
+      "metric": "Synthetic hybrid one-way coupling",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-007",
+      "status": "MODEL_SUPPORTED",
+      "metric": "STDP previous regression replay",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-008",
+      "status": "PARTIAL",
+      "metric": "Bounded threshold feedback; no global stability",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-009",
+      "status": "MODEL_SUPPORTED",
+      "metric": "Temporal traces and classifier replay",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-010",
+      "status": "PARTIAL",
+      "metric": "Operation counts only; no measured energy",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-011",
+      "status": "PARTIAL",
+      "metric": "Exact rational constraints; no compiled Circom proof",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-012",
+      "status": "PARTIAL",
+      "metric": "Same-assistant replay; no external replication",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-013",
+      "status": "MODEL_SUPPORTED",
+      "metric": "One-way HH event to LIF; no live biology",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-014",
+      "status": "MODEL_SUPPORTED",
+      "metric": "Finite Hopfield reference",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-015",
+      "status": "PARTIAL",
+      "metric": "Decaying traces and stored weights; no biological LTM",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-016",
+      "status": "MODEL_SUPPORTED",
+      "metric": "Masked pattern reconstruction fixture",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-017",
+      "status": "MODEL_SUPPORTED",
+      "metric": "Seeded bit-flip benchmark; not general noise robustness",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-018",
+      "status": "MODEL_SUPPORTED",
+      "metric": "Symmetric asynchronous Hopfield energy monotonic; fixture only",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-019",
+      "status": "PARTIAL",
+      "metric": "RK2/RK4 numerical comparison with common RHS, not independent solver provider",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-020",
+      "status": "PARTIAL",
+      "metric": "Structured claim manifest; no persistent ledger integration",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-021",
+      "status": "PARTIAL",
+      "metric": "Scaling through 32 neurons, no measured runtime or energy",
+      "observedBiology": false,
+      "formalCertified": false
+    },
+    {
+      "id": "SCI-022",
+      "status": "PARTIAL",
+      "metric": "Exact fixed-point arithmetic and rational sigmoid bounds; Circom uncompiled",
+      "observedBiology": false,
+      "formalCertified": false
+    }
+  ],
+  "deployment": false
+}
