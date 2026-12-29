@@ -1,0 +1,12 @@
+{
+  "structural_status": "PASS",
+  "issues": [],
+  "gates": 8,
+  "requirements": 40,
+  "obligations": 16,
+  "approved_gates": 0,
+  "math_regression": "NOT_RUN",
+  "lean_build": "NOT_RUN",
+  "authorization": "DISABLED",
+  "certified_artifacts": 0
+}

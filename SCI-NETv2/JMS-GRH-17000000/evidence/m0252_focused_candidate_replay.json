@@ -1,0 +1,36 @@
+{
+  "project": "JMS-GRH-17000000",
+  "originator": "James Marcelle Shackelford | TrillionGDP",
+  "classification": "OBSERVED_FOCUSED_REGRESSION",
+  "date": "2026-12-02",
+  "candidate_merge_commit": "433040dbba34f8f776996bdfdf81a9176bafaeb1",
+  "method": "Retrieved UTF-8 files from candidate merge commit; reconstructed local copies and matched git hash-object against remote blob identities; executed unittest discovery restricted to the recovered module.",
+  "python": "3.13.5",
+  "source": {
+    "path": "src/kernel_cumulants_m0250.py",
+    "git_blob": "5e49933a471f6182ac9740cf6710ac453bdf1463",
+    "sha256": "bf9f1ab4186e2a5fbfe0a5db13880246775af460975929e3f037700cb0468daf"
+  },
+  "test": {
+    "path": "tests/test_kernel_cumulants_m0250.py",
+    "git_blob": "e077555f9cae740ecfcf32bb4334624df94cde88",
+    "sha256": "aab6e389f148a736d09ad5bb864154e2fc9e537c748ec7090c4a08366cd4618a"
+  },
+  "execution": {
+    "tests": 10,
+    "passed": 10,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 0.029,
+    "log_sha256": "295fc75559bd7c9b08caa8ad26cc7a6eb1b85a49356d0b21f029b4bc8ce9569b"
+  },
+  "full_checkout": "BLOCKED_DNS",
+  "full_regression": "NOT_EXECUTED",
+  "expected_consolidated_count": 606,
+  "local_lean_replay": false,
+  "actual_xi_evaluated": false,
+  "independent_gates_approved": 0,
+  "certified_artifacts": 0,
+  "authorization": "DISABLED",
+  "project_status": "NOT_CERTIFIED"
+}
