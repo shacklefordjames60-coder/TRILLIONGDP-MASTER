@@ -1,0 +1,81 @@
+{
+  "checks": [
+    {
+      "name": "004 nonlinear recovery",
+      "pass": true
+    },
+    {
+      "name": "004 improves over linear",
+      "pass": true
+    },
+    {
+      "name": "005 on-only narrowband review",
+      "pass": true
+    },
+    {
+      "name": "005 off-source rejection",
+      "pass": true
+    },
+    {
+      "name": "005 broad morphology",
+      "pass": true
+    },
+    {
+      "name": "005 no off-source stays unverified",
+      "pass": true
+    },
+    {
+      "name": "006 BPSK-like",
+      "pass": true
+    },
+    {
+      "name": "006 carrier",
+      "pass": true
+    },
+    {
+      "name": "006 diffuse phase",
+      "pass": true
+    },
+    {
+      "name": "007 signed frequency axes",
+      "pass": true
+    },
+    {
+      "name": "007 missing provenance rejection",
+      "pass": true
+    },
+    {
+      "name": "007 published DAT parse",
+      "pass": true
+    }
+  ],
+  "nonlinear": {
+    "f": 40,
+    "d": 0.5,
+    "c": 0.04,
+    "score": 36.467771204650184,
+    "trials": 833
+  },
+  "linear": {
+    "f": 40,
+    "d": 0.5,
+    "c": 0,
+    "score": 6.421384835884636,
+    "trials": 337
+  },
+  "clean": {
+    "widthRatio": -0.011029481461610207,
+    "occupancy": 1,
+    "offScore": -2.0210521849005842,
+    "label": "NARROWBAND_REVIEW"
+  },
+  "benchmark": {
+    "rank": 1,
+    "driftHzPerSecond": -0.392226,
+    "reportedSNR": 30.612128,
+    "frequencyMHz": 8419.319368,
+    "correctedMHz": 8419.319368,
+    "status": "PUBLISHED_BENCHMARK_NOT_INDEPENDENT_REPLAY"
+  },
+  "rawAstronomyDataAnalyzed": false
+}
