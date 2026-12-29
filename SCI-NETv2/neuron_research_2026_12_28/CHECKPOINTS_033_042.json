@@ -1,0 +1,255 @@
+{
+  "version": "2.8",
+  "checks": [
+    "recurrent feedback",
+    "two windows do not consolidate",
+    "third consecutive window writes",
+    "no ungated LTM writes",
+    "STM decay after input",
+    "memory bounds",
+    "attention ignores masked distractor",
+    "attention abstains on empty mask",
+    "context changes candidate set",
+    "clean template recall",
+    "0 dB energy normalization",
+    "noise sample accounting",
+    "adaptive error reduction",
+    "150 cycles completed",
+    "bounded learning",
+    "epoch continuity",
+    "frozen control unchanged",
+    "matched initial probe",
+    "deterministic noise replay",
+    "ledger sequence",
+    "ledger refuses certification",
+    "ledger duplicate rejection",
+    "no observed biology claim",
+    "cycle cap"
+  ],
+  "ledger": [
+    {
+      "sequence": 1,
+      "previousSequence": 0,
+      "id": "SCI-033",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Replayed pinned bidirectional HH/LIF reference",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 2,
+      "previousSequence": 1,
+      "id": "SCI-034",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Gated continuous-time first-order memory state",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 3,
+      "previousSequence": 2,
+      "id": "SCI-035",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Explicit masked signal selection, not learned attention",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 4,
+      "previousSequence": 3,
+      "id": "SCI-036",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Context-constrained fixed prototype lookup",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 5,
+      "previousSequence": 4,
+      "id": "SCI-037",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Scalar innovation-based estimator",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 6,
+      "previousSequence": 5,
+      "id": "SCI-038",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Adaptive scalar correction and template reconstruction",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 7,
+      "previousSequence": 6,
+      "id": "SCI-039",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Energy-normalized synthetic noise; not general fault tolerance",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 8,
+      "previousSequence": 7,
+      "id": "SCI-040",
+      "status": "PARTIAL",
+      "scope": "150 epoch simulation; no global stability proof",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 9,
+      "previousSequence": 8,
+      "id": "SCI-041",
+      "status": "PARTIAL",
+      "scope": "Structured in-memory evidence ledger, not durable tamper-proof storage",
+      "observedBiology": false,
+      "certified": false
+    },
+    {
+      "sequence": 10,
+      "previousSequence": 9,
+      "id": "SCI-042",
+      "status": "PARTIAL",
+      "scope": "Orchestrated separate experiments, not one jointly coupled neural system",
+      "observedBiology": false,
+      "certified": false
+    }
+  ],
+  "feedback": {
+    "oneWay": {
+      "hhSpikes": 23,
+      "lifSpikes": 15,
+      "rate": 75.32313149687081,
+      "maxFeedback": 0,
+      "firstHH": 1.612850522338703,
+      "lastHH": 294.07259377521393
+    },
+    "twoWay": {
+      "hhSpikes": 23,
+      "lifSpikes": 15,
+      "rate": 76.42135969993598,
+      "maxFeedback": 1.2476045261804973,
+      "firstHH": 1.612850522338703,
+      "lastHH": 289.87666800497533
+    }
+  },
+  "memory": {
+    "stm": 0.10826822642636712,
+    "ltm": 0.13945359266462487,
+    "writes": 98
+  },
+  "noise": [
+    {
+      "db": 0,
+      "total": 400,
+      "correct": 398,
+      "cosinePass": 398,
+      "contextCorrect": 398,
+      "abstain": 0,
+      "maxSNRerror": 1.9286549331065747e-15
+    },
+    {
+      "db": -3,
+      "total": 400,
+      "correct": 381,
+      "cosinePass": 381,
+      "contextCorrect": 391,
+      "abstain": 0,
+      "maxSNRerror": 3.1086244689504383e-15
+    },
+    {
+      "db": 3,
+      "total": 400,
+      "correct": 400,
+      "cosinePass": 400,
+      "contextCorrect": 400,
+      "abstain": 0,
+      "maxSNRerror": 2.6645352591003757e-15
+    }
+  ],
+  "predictive": {
+    "samples": 500,
+    "rawMSE": 0.02932714184446066,
+    "filteredMSE": 0.0031501486262457243,
+    "priorMSE": 0.0034974044285510297,
+    "finalEstimate": 0.6075599379628336
+  },
+  "learning": {
+    "initial": 0.2,
+    "final": 0.9858832207807797,
+    "cycles": 150,
+    "clipped": 35,
+    "initialProbe": [
+      19,
+      5
+    ],
+    "finalProbe": [
+      19,
+      18
+    ],
+    "history": [
+      {
+        "cycle": 1,
+        "before": 0.2,
+        "after": 0.2209919687949652,
+        "pre": 10,
+        "post": 3
+      },
+      {
+        "cycle": 25,
+        "before": 0.7397322412928388,
+        "after": 0.7550947167916835,
+        "pre": 9,
+        "post": 6
+      },
+      {
+        "cycle": 50,
+        "before": 0.9977394478242422,
+        "after": 0.9948143385652376,
+        "pre": 9,
+        "post": 9
+      },
+      {
+        "cycle": 75,
+        "before": 1,
+        "after": 0.9903880089828521,
+        "pre": 10,
+        "post": 8
+      },
+      {
+        "cycle": 100,
+        "before": 0.9861850016719309,
+        "after": 1,
+        "pre": 10,
+        "post": 9
+      },
+      {
+        "cycle": 125,
+        "before": 1,
+        "after": 1,
+        "pre": 10,
+        "post": 9
+      },
+      {
+        "cycle": 150,
+        "before": 0.9981139631613504,
+        "after": 0.9858832207807797,
+        "pre": 10,
+        "post": 8
+      }
+    ]
+  },
+  "control": {
+    "initial": 0.2,
+    "final": 0.2,
+    "finalProbe": [
+      19,
+      5
+    ]
+  },
+  "submittedClaims": "UNVERIFIED_SUBMITTED",
+  "deployment": false
+}
