@@ -1,0 +1,24 @@
+# JS-FOCK-MULTIDEGREE-CONTENT-CLEARING
+
+2026-12-28 20:30 ET. Continues JS-STRIP-HOOK-RUN-CONGRUENCE (904b9116a9cd02bc8ff5c3369e3db72c55b33766). New substantially smaller sufficient coordinate Gram clearing bound for general descent strips. Source-dependent derivation, not actual Hecke pairing or independent RH proof.
+
+Pinned upstream 7debf309b516d638efd26ab3da8f8975bae00ac5, Basic.lean: nablaBasis products of minors, monomial Fock pairing weighted by exponent factorial; GramMatrix.lean: fockPairingMatrix B is integer matrix of pairings of these basis polynomials and G B=Hook I. For one place with d rows and column degrees lambda_j=sum_{h>=j} c_h, every monomial in every basis polynomial has variable-column degree lambda_j, because a determinant of height h uses each of its first h variable-columns exactly once. Therefore each nonzero monomial term of a Fock pairing is weighted by product_{ij} alpha_ij!, with sum_i alpha_ij=lambda_j. Any common p-divisibility of these factorial products divides every entry of B.
+
+Exact closed formula for minimum factorial valuation over d summands:
+Q_s(k,d,p)=max(0,ceil((k+d)/p^s)-d), s>=0. For any alpha_i>=0 summing to k, sum_i floor(alpha_i/p^s)>=Q_s because sum of residues is <=d(p^s-1). Moreover these minima are simultaneously attainable. With q_0=k, set q_{s+1}=max(0,ceil((q_s-d(p-1))/p)). Iterated ceiling yields q_s=Q_s; the digit sum q_s-p*q_{s+1} lies in [0,d(p-1)] and is realizable by d digits in [0,p-1]. Choose each position independently and stop when q_s=0; the constructed integers alpha_i sum to k and have these floor sums. Legendre's formula gives
+u_p(k,d)=min_{sum alpha_i=k} sum_i v_p(alpha_i!)=sum_{s>=1} Q_s(k,d,p).
+Thus the earlier exact maximum multinomial valuation equals v_p(k!)-u_p(k,d) with no dynamic program or digit-state matrix at all.
+
+Define U_p(lambda,d)=sum_j u_p(lambda_j,d). This is a lower bound on v_p(content(B)), since the factorial content divides every term regardless of integer monomial coefficients and any cancellation. From G B=Hook I we get a rigorous sufficient clearing exponent
+e_p(G) <= v_p(Hook(lambda)) - U_p(lambda,d).
+The right side is nonnegative because G is integral and the common divisor of B divides Hook. Equality is not claimed for mixed weights. Apply both orientations independently and take minimum, then sum over places using the previously proved tensor factorization. At a ramified local prime convert rational p-valuation to the corresponding local normalization; this does not include any class-stabilizer, operator, gauge, or Selmer losses.
+
+For a compressed row-length run lambda=A+c*i, 0<=i<N, Q_s positive iff lambda>=d(p^s-1)+1. Filter to this end subrun by one integer threshold; its sum is a Euclidean floor-sum of floor((lambda+d-1)/p^s) minus (d-1) per row. Therefore U_p costs only O(R log_p(max lambda)) floor-sum calls for R<=8 runs. No ranks or partitions expanded.
+
+Validation: 7,260 exact comparisons against prior factorial-minimization DP, 7,260 constructive attainment checks (all digit vectors nonnegative and sum to k), 3,456 full compressed content bounds against explicit row sums for original/reflected strip fixtures. All matched. These checks validate the closed formula and compression; divisibility follows from the source polynomial structure and integer pairing, not from finite sampling. No fresh Lean replay.
+
+Same illustrative rank-120006 descent-strip parameters as prior checkpoints (not a verified admissible instance):
+p=2: old best hook exponent 6200719994996442476542260; original content lower bound 6200719994995746660133720, refined original e<=695816408540. Reflected content lower bound 15401800149007683159635581, refined reflected e<=660317116886. Best refined bound =660317116886 (over 9 trillion times smaller than prior hook bound).
+p=535919: old best hook exponent 11570277533123214971; original content lower bound 11570277504280886029, refined e<=28842328942; reflected content lower bound 28739098397152598352, refined e<=26502217836. Best refined bound=26502217836 (over 436 million times smaller). Only 800 and 32 run-level visits, respectively, to calculate both content bounds on this example. Crucially, before content correction the original orientation was better at both primes; after correction the reflected orientation is better. This is a real symbolic improvement of a sufficient coordinate bound, not a measured reduction of the global benchmark.
+
+Next: apply to actual admissible local weights and normalization, compare the resulting contribution with the source global denominator budget; then investigate additional row/content constraints or exact restricted pairing to tighten further. Global 1048.26974 vs target 2 remains unchanged. Reuse: exact multinomial valuation, factorial content of multihomogeneous polynomial pairings, efficient p-adic lattice denominator certificates.
