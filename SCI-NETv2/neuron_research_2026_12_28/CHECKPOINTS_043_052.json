@@ -1,0 +1,965 @@
+{
+  "version": "2.9",
+  "checks": [
+    "baseline saturation reproduced",
+    "regularized hard cap",
+    "frozen control",
+    "budget respected",
+    "budget preserves proportions",
+    "zero budget",
+    "recurrent contraction",
+    "memory retrieval",
+    "memory persists longer than short state",
+    "orthogonal codebook",
+    "all clean codewords",
+    "noise power exact",
+    "noise trials accounted",
+    "sha empty",
+    "sha abc",
+    "sha multiblock",
+    "chain verifies",
+    "tamper rejection",
+    "truncation rejection",
+    "reordered chain rejection",
+    "rewritten chain anchor rejection",
+    "certification rejected",
+    "integer invariant exhaustive",
+    "resource scaling"
+  ],
+  "learningResults": [
+    {
+      "seed": 150,
+      "baseline": {
+        "mode": "baseline",
+        "seed": 150,
+        "final": 0.9858832207807797,
+        "min": 0.2,
+        "max": 1,
+        "atUpper": 35,
+        "rawBoundary": 35,
+        "probe": [
+          19,
+          18
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.2209919687949652
+          },
+          {
+            "cycle": 25,
+            "w": 0.7550947167916835
+          },
+          {
+            "cycle": 50,
+            "w": 0.9948143385652376
+          },
+          {
+            "cycle": 75,
+            "w": 0.9903880089828521
+          },
+          {
+            "cycle": 100,
+            "w": 1
+          },
+          {
+            "cycle": 125,
+            "w": 1
+          },
+          {
+            "cycle": 150,
+            "w": 0.9858832207807797
+          }
+        ]
+      },
+      "regularized": {
+        "mode": "regularized",
+        "seed": 150,
+        "final": 0.6051618121957375,
+        "min": 0.2,
+        "max": 0.635266588154107,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          12
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.21434518127697913
+          },
+          {
+            "cycle": 25,
+            "w": 0.42795082939310275
+          },
+          {
+            "cycle": 50,
+            "w": 0.5863132620967163
+          },
+          {
+            "cycle": 75,
+            "w": 0.6094286569441248
+          },
+          {
+            "cycle": 100,
+            "w": 0.6017242971479664
+          },
+          {
+            "cycle": 125,
+            "w": 0.5872186915332462
+          },
+          {
+            "cycle": 150,
+            "w": 0.6051618121957375
+          }
+        ]
+      },
+      "frozen": {
+        "mode": "frozen",
+        "seed": 150,
+        "final": 0.2,
+        "min": 0.2,
+        "max": 0.2,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          5
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.2
+          },
+          {
+            "cycle": 25,
+            "w": 0.2
+          },
+          {
+            "cycle": 50,
+            "w": 0.2
+          },
+          {
+            "cycle": 75,
+            "w": 0.2
+          },
+          {
+            "cycle": 100,
+            "w": 0.2
+          },
+          {
+            "cycle": 125,
+            "w": 0.2
+          },
+          {
+            "cycle": 150,
+            "w": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "seed": 151,
+      "baseline": {
+        "mode": "baseline",
+        "seed": 151,
+        "final": 1,
+        "min": 0.2,
+        "max": 1,
+        "atUpper": 33,
+        "rawBoundary": 33,
+        "probe": [
+          19,
+          18
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.21005069365944495
+          },
+          {
+            "cycle": 25,
+            "w": 0.7123161937217284
+          },
+          {
+            "cycle": 50,
+            "w": 0.9914407380432855
+          },
+          {
+            "cycle": 75,
+            "w": 0.9902564966237936
+          },
+          {
+            "cycle": 100,
+            "w": 1
+          },
+          {
+            "cycle": 125,
+            "w": 0.9901128530849721
+          },
+          {
+            "cycle": 150,
+            "w": 1
+          }
+        ]
+      },
+      "regularized": {
+        "mode": "regularized",
+        "seed": 151,
+        "final": 0.6530107647750678,
+        "min": 0.2,
+        "max": 0.653444108020669,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          12
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.20778041619566698
+          },
+          {
+            "cycle": 25,
+            "w": 0.4381255169099041
+          },
+          {
+            "cycle": 50,
+            "w": 0.5838664207719445
+          },
+          {
+            "cycle": 75,
+            "w": 0.6193711873341108
+          },
+          {
+            "cycle": 100,
+            "w": 0.6020353475939058
+          },
+          {
+            "cycle": 125,
+            "w": 0.6360166627026617
+          },
+          {
+            "cycle": 150,
+            "w": 0.6530107647750678
+          }
+        ]
+      },
+      "frozen": {
+        "mode": "frozen",
+        "seed": 151,
+        "final": 0.2,
+        "min": 0.2,
+        "max": 0.2,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          5
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.2
+          },
+          {
+            "cycle": 25,
+            "w": 0.2
+          },
+          {
+            "cycle": 50,
+            "w": 0.2
+          },
+          {
+            "cycle": 75,
+            "w": 0.2
+          },
+          {
+            "cycle": 100,
+            "w": 0.2
+          },
+          {
+            "cycle": 125,
+            "w": 0.2
+          },
+          {
+            "cycle": 150,
+            "w": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "seed": 152,
+      "baseline": {
+        "mode": "baseline",
+        "seed": 152,
+        "final": 0.9840954240433935,
+        "min": 0.2,
+        "max": 1,
+        "atUpper": 38,
+        "rawBoundary": 38,
+        "probe": [
+          19,
+          18
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.21424448743415
+          },
+          {
+            "cycle": 25,
+            "w": 0.7399684753793792
+          },
+          {
+            "cycle": 50,
+            "w": 0.9829553712562803
+          },
+          {
+            "cycle": 75,
+            "w": 1
+          },
+          {
+            "cycle": 100,
+            "w": 0.9750653481718679
+          },
+          {
+            "cycle": 125,
+            "w": 0.9994716967062948
+          },
+          {
+            "cycle": 150,
+            "w": 0.9840954240433935
+          }
+        ]
+      },
+      "regularized": {
+        "mode": "regularized",
+        "seed": 152,
+        "final": 0.6115410768559904,
+        "min": 0.2,
+        "max": 0.6511806359126564,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          12
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.21029669246049001
+          },
+          {
+            "cycle": 25,
+            "w": 0.410022213505381
+          },
+          {
+            "cycle": 50,
+            "w": 0.5879152115103956
+          },
+          {
+            "cycle": 75,
+            "w": 0.6145809778795182
+          },
+          {
+            "cycle": 100,
+            "w": 0.6091832179635529
+          },
+          {
+            "cycle": 125,
+            "w": 0.6009027341912023
+          },
+          {
+            "cycle": 150,
+            "w": 0.6115410768559904
+          }
+        ]
+      },
+      "frozen": {
+        "mode": "frozen",
+        "seed": 152,
+        "final": 0.2,
+        "min": 0.2,
+        "max": 0.2,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          5
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.2
+          },
+          {
+            "cycle": 25,
+            "w": 0.2
+          },
+          {
+            "cycle": 50,
+            "w": 0.2
+          },
+          {
+            "cycle": 75,
+            "w": 0.2
+          },
+          {
+            "cycle": 100,
+            "w": 0.2
+          },
+          {
+            "cycle": 125,
+            "w": 0.2
+          },
+          {
+            "cycle": 150,
+            "w": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "seed": 153,
+      "baseline": {
+        "mode": "baseline",
+        "seed": 153,
+        "final": 1,
+        "min": 0.2,
+        "max": 1,
+        "atUpper": 36,
+        "rawBoundary": 36,
+        "probe": [
+          19,
+          18
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.21982440420907362
+          },
+          {
+            "cycle": 25,
+            "w": 0.7440094042655422
+          },
+          {
+            "cycle": 50,
+            "w": 1
+          },
+          {
+            "cycle": 75,
+            "w": 1
+          },
+          {
+            "cycle": 100,
+            "w": 1
+          },
+          {
+            "cycle": 125,
+            "w": 0.9872472317924291
+          },
+          {
+            "cycle": 150,
+            "w": 1
+          }
+        ]
+      },
+      "regularized": {
+        "mode": "regularized",
+        "seed": 153,
+        "final": 0.6130707553062985,
+        "min": 0.2,
+        "max": 0.6485901675326865,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          12
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.21364464252544418
+          },
+          {
+            "cycle": 25,
+            "w": 0.4088408611671245
+          },
+          {
+            "cycle": 50,
+            "w": 0.5813753895014019
+          },
+          {
+            "cycle": 75,
+            "w": 0.6200323863322621
+          },
+          {
+            "cycle": 100,
+            "w": 0.6153675807397628
+          },
+          {
+            "cycle": 125,
+            "w": 0.617047728882584
+          },
+          {
+            "cycle": 150,
+            "w": 0.6130707553062985
+          }
+        ]
+      },
+      "frozen": {
+        "mode": "frozen",
+        "seed": 153,
+        "final": 0.2,
+        "min": 0.2,
+        "max": 0.2,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          5
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.2
+          },
+          {
+            "cycle": 25,
+            "w": 0.2
+          },
+          {
+            "cycle": 50,
+            "w": 0.2
+          },
+          {
+            "cycle": 75,
+            "w": 0.2
+          },
+          {
+            "cycle": 100,
+            "w": 0.2
+          },
+          {
+            "cycle": 125,
+            "w": 0.2
+          },
+          {
+            "cycle": 150,
+            "w": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "seed": 154,
+      "baseline": {
+        "mode": "baseline",
+        "seed": 154,
+        "final": 0.9866203728774426,
+        "min": 0.2,
+        "max": 1,
+        "atUpper": 31,
+        "rawBoundary": 31,
+        "probe": [
+          19,
+          18
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.208685544484954
+          },
+          {
+            "cycle": 25,
+            "w": 0.729851834060916
+          },
+          {
+            "cycle": 50,
+            "w": 0.9912214857565652
+          },
+          {
+            "cycle": 75,
+            "w": 1
+          },
+          {
+            "cycle": 100,
+            "w": 0.9833817451743049
+          },
+          {
+            "cycle": 125,
+            "w": 0.9576451620011415
+          },
+          {
+            "cycle": 150,
+            "w": 0.9866203728774426
+          }
+        ]
+      },
+      "regularized": {
+        "mode": "regularized",
+        "seed": 154,
+        "final": 0.6230267665795046,
+        "min": 0.2,
+        "max": 0.650302529270897,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          12
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.2069613266909724
+          },
+          {
+            "cycle": 25,
+            "w": 0.44319878427869214
+          },
+          {
+            "cycle": 50,
+            "w": 0.6011539693103252
+          },
+          {
+            "cycle": 75,
+            "w": 0.6160821829623184
+          },
+          {
+            "cycle": 100,
+            "w": 0.6076884406958943
+          },
+          {
+            "cycle": 125,
+            "w": 0.6269380847334626
+          },
+          {
+            "cycle": 150,
+            "w": 0.6230267665795046
+          }
+        ]
+      },
+      "frozen": {
+        "mode": "frozen",
+        "seed": 154,
+        "final": 0.2,
+        "min": 0.2,
+        "max": 0.2,
+        "atUpper": 0,
+        "rawBoundary": 0,
+        "probe": [
+          19,
+          5
+        ],
+        "history": [
+          {
+            "cycle": 1,
+            "w": 0.2
+          },
+          {
+            "cycle": 25,
+            "w": 0.2
+          },
+          {
+            "cycle": 50,
+            "w": 0.2
+          },
+          {
+            "cycle": 75,
+            "w": 0.2
+          },
+          {
+            "cycle": 100,
+            "w": 0.2
+          },
+          {
+            "cycle": 125,
+            "w": 0.2
+          },
+          {
+            "cycle": 150,
+            "w": 0.2
+          }
+        ]
+      }
+    }
+  ],
+  "budget": [
+    0.3333333333333333,
+    0.4444444444444445,
+    0.22222222222222224
+  ],
+  "stability": {
+    "q": 0.5,
+    "dist": [
+      2,
+      0.8165886284888264,
+      0.2255484526681167,
+      0.08470749458792876,
+      0.02770480368588603,
+      0.005893455278193141,
+      0.0012299733451934802,
+      0.0004371418755816925,
+      0.00014958393978299622,
+      0.00004321501366910674,
+      0.000011095294852880855,
+      0.000003451063505577334,
+      0.0000010650624869268377,
+      4.119051988937805e-7,
+      1.0103478961798196e-7,
+      2.0691631075209216e-8,
+      5.950010040223219e-9,
+      2.2680602257407756e-9,
+      7.682401104158743e-10,
+      1.5113003903888256e-10,
+      5.2980453357776014e-11
+    ],
+    "final": 5.2980453357776014e-11,
+    "bounded": true
+  },
+  "memory": {
+    "writes": 98,
+    "ungated": 0,
+    "stmNorm": 0.00003475691368906884,
+    "ltmNorm": 0.9784087427890583,
+    "retrieved": 7,
+    "target": 7
+  },
+  "noise": [
+    {
+      "kind": "gaussian",
+      "db": -6,
+      "correct": 325,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 3.552713678800501e-15
+    },
+    {
+      "kind": "gaussian",
+      "db": -3,
+      "correct": 386,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 3.1086244689504383e-15
+    },
+    {
+      "kind": "gaussian",
+      "db": 0,
+      "correct": 400,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 3.857309866213147e-15
+    },
+    {
+      "kind": "gaussian",
+      "db": 3,
+      "correct": 400,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 3.9968028886505635e-15
+    },
+    {
+      "kind": "uniform",
+      "db": -6,
+      "correct": 326,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 5.329070518200751e-15
+    },
+    {
+      "kind": "uniform",
+      "db": -3,
+      "correct": 396,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 4.440892098500626e-15
+    },
+    {
+      "kind": "uniform",
+      "db": 0,
+      "correct": 400,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 2.892982399659862e-15
+    },
+    {
+      "kind": "uniform",
+      "db": 3,
+      "correct": 400,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 4.440892098500626e-15
+    },
+    {
+      "kind": "impulse",
+      "db": -6,
+      "correct": 351,
+      "total": 400,
+      "abstain": 18,
+      "maxError": 1.7763568394002505e-15
+    },
+    {
+      "kind": "impulse",
+      "db": -3,
+      "correct": 397,
+      "total": 400,
+      "abstain": 2,
+      "maxError": 1.7763568394002505e-15
+    },
+    {
+      "kind": "impulse",
+      "db": 0,
+      "correct": 400,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 9.643274665532873e-16
+    },
+    {
+      "kind": "impulse",
+      "db": 3,
+      "correct": 400,
+      "total": 400,
+      "abstain": 0,
+      "maxError": 1.3322676295501878e-15
+    }
+  ],
+  "invariant": {
+    "cases": 1030301,
+    "domain": "integer hundredths; all a,x,y in [0,100]",
+    "proof": "nonnegative coefficients sum to 100, hence convex combination in [0,100]"
+  },
+  "resources": [
+    {
+      "n": 4,
+      "updates": 3200,
+      "events": 88,
+      "spikes": 88
+    },
+    {
+      "n": 8,
+      "updates": 6400,
+      "events": 176,
+      "spikes": 176
+    },
+    {
+      "n": 16,
+      "updates": 12800,
+      "events": 352,
+      "spikes": 352
+    },
+    {
+      "n": 32,
+      "updates": 25600,
+      "events": 704,
+      "spikes": 704
+    }
+  ],
+  "ledger": [
+    {
+      "seq": 1,
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "id": "SCI-043",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Soft regularization and hard cap on one plastic weight",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "af6a5d0aa019604163c9ad60a4087e168a5ac45c9bfbc6744209e4db4ec8ef15"
+    },
+    {
+      "seq": 2,
+      "prev": "af6a5d0aa019604163c9ad60a4087e168a5ac45c9bfbc6744209e4db4ec8ef15",
+      "id": "SCI-044",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Nonnegative proportional budget projection",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "44861814463e884edf3ca14d9c089b3dffa8cede479afa72f6bbaf8d94871bb3"
+    },
+    {
+      "seq": 3,
+      "prev": "44861814463e884edf3ca14d9c089b3dffa8cede479afa72f6bbaf8d94871bb3",
+      "id": "SCI-045",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Contractive tanh rate map with fixed matrix only",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "66bdfdaf627ebb50fcae5aac7ff7572e485f87675452842ddf51446059d2b533"
+    },
+    {
+      "seq": 4,
+      "prev": "66bdfdaf627ebb50fcae5aac7ff7572e485f87675452842ddf51446059d2b533",
+      "id": "SCI-046",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Gated vector memory and prototype readout",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "4971e6e43d255b918a3f6eaba18b7ff565c6078e16d2007db1c746c723a81312"
+    },
+    {
+      "seq": 5,
+      "prev": "4971e6e43d255b918a3f6eaba18b7ff565c6078e16d2007db1c746c723a81312",
+      "id": "SCI-047",
+      "status": "MODEL_SUPPORTED",
+      "scope": "16 orthogonal templates of length 32; not learned capacity",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "11e5daab07e3f54c3a2940afb46836c0e0f3f73adb7c0859c6ad3e082bf5923b"
+    },
+    {
+      "seq": 6,
+      "prev": "11e5daab07e3f54c3a2940afb46836c0e0f3f73adb7c0859c6ad3e082bf5923b",
+      "id": "SCI-048",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Seeded Gaussian uniform impulse perturbations",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "af6b5f915e03b2710afc2bbbdd3153906ac13f7401868c6e519751571747d280"
+    },
+    {
+      "seq": 7,
+      "prev": "af6b5f915e03b2710afc2bbbdd3153906ac13f7401868c6e519751571747d280",
+      "id": "SCI-049",
+      "status": "PARTIAL",
+      "scope": "SHA-256 linked records with externally supplied expected head; no durable storage or signature",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "090bf78a902881b670e8e4514011173726f6c2b8e5ac861ef17941696c924d4b"
+    },
+    {
+      "seq": 8,
+      "prev": "090bf78a902881b670e8e4514011173726f6c2b8e5ac861ef17941696c924d4b",
+      "id": "SCI-050",
+      "status": "PARTIAL",
+      "scope": "Exact finite convex invariant and analytic inequality; no proof assistant or Circom",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "94d7ffa05e9abc6b78dc76f20c2687d56409051dde98d7bfb17dc26949d4f4fd"
+    },
+    {
+      "seq": 9,
+      "prev": "94d7ffa05e9abc6b78dc76f20c2687d56409051dde98d7bfb17dc26949d4f4fd",
+      "id": "SCI-051",
+      "status": "PARTIAL",
+      "scope": "Operation counts not wall time memory or hardware energy",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "35aa451d343baa65a1ae7ebe622dfd3d0b6a10a1d6d5c3555733033fe7d2cdac"
+    },
+    {
+      "seq": 10,
+      "prev": "35aa451d343baa65a1ae7ebe622dfd3d0b6a10a1d6d5c3555733033fe7d2cdac",
+      "id": "SCI-052",
+      "status": "PARTIAL",
+      "scope": "Unified research runner with separate subsystems",
+      "observedBiology": false,
+      "certified": false,
+      "hash": "73ace9011fd9d09b16018e9e3b44b4338576c0d4b878422e2f13f0919e78e598"
+    }
+  ],
+  "head": "73ace9011fd9d09b16018e9e3b44b4338576c0d4b878422e2f13f0919e78e598",
+  "deployment": false
+}
