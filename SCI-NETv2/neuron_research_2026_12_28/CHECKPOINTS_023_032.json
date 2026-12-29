@@ -1,0 +1,177 @@
+{
+  "version": "2.7",
+  "checkpoints": [
+    {
+      "id": "SCI-023",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Bidirectional simulated HH/LIF, bounded feedback"
+    },
+    {
+      "id": "SCI-024",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Online STDP at each simulation step for one excitatory edge"
+    },
+    {
+      "id": "SCI-025",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Toy dual-timescale rehearsal state, no biological consolidation"
+    },
+    {
+      "id": "SCI-026",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Two-level fixed-template recall with tie abstention"
+    },
+    {
+      "id": "SCI-027",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Scalar write/hold/clear memory reference"
+    },
+    {
+      "id": "SCI-028",
+      "status": "PARTIAL",
+      "scope": "Scalar linear controller contraction only, not network-level proof"
+    },
+    {
+      "id": "SCI-029",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Seeded uniform perturbations on one sinusoid; recursive filter"
+    },
+    {
+      "id": "SCI-030",
+      "status": "MODEL_SUPPORTED",
+      "scope": "Three-neuron feedforward fixture, one per layer"
+    },
+    {
+      "id": "SCI-031",
+      "status": "PARTIAL",
+      "scope": "One weak edge removed; count preserved but timing changed"
+    },
+    {
+      "id": "SCI-032",
+      "status": "PARTIAL",
+      "scope": "Analytic convolution comparison and replay framework, not external independent verification"
+    }
+  ],
+  "checks": [
+    "feedback causal control",
+    "feedback bounded",
+    "coupling timestep comparison",
+    "online plasticity",
+    "plasticity bounds",
+    "multilayer signal",
+    "consolidation control",
+    "memory state bounds",
+    "hierarchical partial recall",
+    "hierarchical ambiguity abstains",
+    "working memory decay",
+    "working memory reset",
+    "scalar controller contraction",
+    "unstable scalar gain rejected",
+    "seeded filter error reduction",
+    "filter convolution reference",
+    "pruning reduces event deliveries",
+    "pruning preserves counts in fixture",
+    "pruning timing loss disclosed",
+    "deterministic repeat",
+    "invalid coupling rejected",
+    "invalid memory command rejected"
+  ],
+  "results": {
+    "one": {
+      "hhSpikes": 23,
+      "lifSpikes": 15,
+      "rate": 75.32313149687081,
+      "maxFeedback": 0,
+      "firstHH": 1.612850522338703,
+      "lastHH": 294.07259377521393
+    },
+    "two": {
+      "hhSpikes": 23,
+      "lifSpikes": 15,
+      "rate": 76.42135969993598,
+      "maxFeedback": 1.2476045261804973,
+      "firstHH": 1.612850522338703,
+      "lastHH": 289.87666800497533
+    },
+    "fine": {
+      "hhSpikes": 23,
+      "lifSpikes": 15,
+      "rate": 76.42252110399023,
+      "maxFeedback": 1.2478607265989936,
+      "firstHH": 1.612873025149148,
+      "lastHH": 289.8734041518523
+    },
+    "plastic": {
+      "counts": [
+        19,
+        11,
+        11
+      ],
+      "final": 0.5517549793485809,
+      "updates": 28,
+      "events": 49,
+      "edges": 3
+    },
+    "frozen": {
+      "counts": [
+        19,
+        10,
+        10
+      ],
+      "final": 0.5,
+      "updates": 0
+    },
+    "compressed": {
+      "counts": [
+        19,
+        11,
+        11
+      ],
+      "events": 30,
+      "edges": 2,
+      "identicalSpikes": false
+    },
+    "consolidation": {
+      "rehearsal": {
+        "short": 1,
+        "long": 0.6468380143849548
+      },
+      "control": {
+        "short": 0.0017970102999144335,
+        "long": 0
+      }
+    },
+    "hierarchy": {
+      "recall": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "ambiguous": null
+    },
+    "working": [
+      0.8,
+      0.784,
+      0.76832,
+      0,
+      0
+    ],
+    "homeostasis": {
+      "initialError": 0.6,
+      "finalError": 0.000002843028802934633,
+      "monotone": true
+    },
+    "filter": {
+      "samples": 1000,
+      "rawMSE": 0.32778029305729056,
+      "filteredMSE": 0.03560581654789897,
+      "maxDifference": 4.440892098500626e-16
+    }
+  },
+  "deployment": false
+}
