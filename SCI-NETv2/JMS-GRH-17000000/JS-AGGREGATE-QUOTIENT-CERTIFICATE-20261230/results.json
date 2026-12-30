@@ -1,0 +1,8 @@
+{
+  "status": "ABSTRACT_FINITE_DVR_MODEL_ONLY",
+  "matrices": 11010,
+  "exact_assertions": 34705,
+  "valid_certificates": 11010,
+  "tampered_certificates_rejected": 11005,
+  "genuine_hecke_certificates": 0
+}
