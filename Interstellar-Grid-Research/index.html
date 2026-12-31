@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>JShackleford Grid Laboratory</title><style>
+:root{color-scheme:dark;font:17px system-ui;background:#101a2a;color:#eef5ff}body{max-width:760px;margin:auto;padding:20px}h1{font-size:1.7rem}section{background:#1b2940;border:1px solid #536683;border-radius:12px;padding:16px;margin:16px 0}label{display:block;margin:12px 0}button,select,input,textarea{font:inherit;color:inherit;background:#273d5b;border:1px solid #859abd;border-radius:6px;padding:10px;box-sizing:border-box;max-width:100%}button{min-height:48px;cursor:pointer;margin:5px 0}textarea{width:100%;min-height:200px;font:14px monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere}p{line-height:1.5}.notice{color:#ffd795}#grid{font:20px monospace;letter-spacing:3px;line-height:1.1;white-space:pre}</style></head>
+<body><h1>JShackleford Grid Laboratory</h1><p class="notice">Offline research simulation. No telescope, network, live radio, extraterrestrial contact, or AI self-modification. The shared codebook and vocabulary are assumed.</p>
+<section><h2>1. Compose and simulate</h2><label for="kind">Message example</label><select id="kind"><option value="1">Prime sequence: 2, 3, 5, 7, 11, 13</option><option value="2">Square: four coordinate pairs</option><option value="3">Arithmetic: 2 + 3 = 5</option></select>
+<label for="noise">Simulated flipped cells per grid (0–8 guaranteed correction)</label><input id="noise" type="number" min="0" max="64" value="3">
+<button id="make">Generate synthetic packet</button><p>Each line is an 8×8 grid flattened into 64 bits. Rotations, reflection and polarity are simulated automatically.</p><pre id="grid" aria-label="First generated grid"></pre></section>
+<section><h2>2. Decode a packet</h2><label for="packet">Binary packet (editable)</label><textarea id="packet" spellcheck="false" autocomplete="off"></textarea><button id="decode">Decode locally</button><pre id="result" role="status" aria-live="polite">No packet generated yet.</pre></section>
+<section><h2>Limitations</h2><p>Frames must already be separated and ordered; CRC detects accidental errors, not identity or intent. Error rates above eight cells can yield undetected incorrect messages. This is not a universal language or an extraterrestrial signal detector.</p><p>Verified computational core: 221 tests, 0 failures. Browser layout and real device operation not independently verified.</p></section>
+<script>// JShackleford Grid Communication Simulator v0.1
+// Educational offline experiment; not an extraterrestrial detection system.
+// No network, hardware or AI self-modification. Deterministic synthetic codebook.
+// 8x8 cells; four payload bits; D4 * polarity; d_H(a,b)=popcount(a XOR b).
+// Unique recovery when errors <= floor((d_min-1)/2); larger errors may misdecode.
+// Shared codebook is required; mathematical patterns alone do not teach semantics.
+// Run: node grid-protocol.js
+function buildGridProtocol(){
+  // 64 cells, 4 bits per symbol. D4 rotations/reflections and bit complement.
+  const pop=x=>{x=x>>>0;x=x-((x>>>1)&0x55555555);x=(x&0x33333333)+((x>>>2)&0x33333333);return (((x+(x>>>4))&0x0f0f0f0f)*0x01010101)>>>24};
+  const distance=(a,b)=>pop(a[0]^b[0])+pop(a[1]^b[1]);
+  const bit=(a,i)=>(a[i>>>5]>>>(i&31))&1;
+  const put=(a,i)=>{a[i>>>5]=(a[i>>>5]|(1<<(i&31)))>>>0;};
+  const flip=(a,i)=>{a[i>>>5]=(a[i>>>5]^(1<<(i&31)))>>>0;};
+  const transform=(a,t)=>{
+    if(!Number.isInteger(t)||t<0||t>15)throw Error("Invalid orientation");
+    const b=[0,0];
+    for(let r=0;r<8;r++)for(let c=0;c<8;c++){
+      let x=r,y=c;
+      if(t&4)y=7-y;
+      for(let k=0;k<(t&3);k++)[x,y]=[y,7-x];
+      if(bit(a,8*r+c)^((t>>>3)&1))put(b,8*x+y);
+    }
+    return b;
+  };
+  let state=0x1234abcd;
+  const rand=()=>{state^=state<<13;state^=state>>>17;state^=state<<5;return state>>>0};
+  const book=[];const entries=[];let attempts=0;
+  while(book.length<16&&attempts++<100000){
+    const a=[rand(),rand()],orbit=Array.from({length:16},(_,t)=>transform(a,t));
+    if(orbit.some((x,i)=>orbit.slice(0,i).some(y=>distance(x,y)<18)||entries.some(y=>distance(x,y.frame)<18)))continue;
+    const symbol=book.length;book.push(a);
+    orbit.forEach((frame,orientation)=>entries.push({frame,symbol,orientation}));
+  }
+  if(book.length!==16)throw Error("Codebook generation failed");
+  let dmin=64;
+  for(let i=0;i<entries.length;i++)for(let j=0;j<i;j++)dmin=Math.min(dmin,distance(entries[i].frame,entries[j].frame));
+  const radius=Math.floor((dmin-1)/2);
+  const encode=(n,t=0)=>{if(!Number.isInteger(n)||n<0||n>=16)throw Error("Symbol must be 0..15");return transform(book[n],t)};
+  const decode=a=>{
+    if(!Array.isArray(a)||a.length!==2||a.some(x=>!Number.isInteger(x)||x<0||x>0xffffffff))throw Error("Expected two unsigned 32-bit words");
+    let best=65,winner=null,ties=0;
+    for(const e of entries){const d=distance(a,e.frame);if(d<best){best=d;winner=e;ties=1;}else if(d===best)ties++;}
+    if(best>radius||ties!==1)return {status:"REJECT",distance:best};
+    return {status:"DECODED",symbol:winner.symbol,orientation:winner.orientation,distance:best};
+  };
+  const render=a=>Array.from({length:8},(_,r)=>Array.from({length:8},(_,c)=>bit(a,r*8+c)).join("")).join("\n");
+  function benchmark(){
+    let checked=0;let failures=0;
+    const verify=(a,n,t,d)=>{checked++;const b=decode(a);if(b.status!=="DECODED"||b.symbol!==n||b.orientation!==t||b.distance!==d)failures++};
+    for(let n=0;n<16;n++)for(let t=0;t<16;t++){
+      const a=encode(n,t);verify(a,n,t,0);
+      for(let i=0;i<64;i++){const b=a.slice();flip(b,i);verify(b,n,t,1);}
+      // All two-cell corruptions for every orientation.
+      for(let i=0;i<64;i++)for(let j=i+1;j<64;j++){const b=a.slice();flip(b,i);flip(b,j);verify(b,n,t,2);}
+    }
+    let rng=0x49a71a31;
+    const next=()=>{rng^=rng<<13;rng^=rng>>>17;rng^=rng<<5;return rng>>>0};
+    for(let n=0;n<16;n++)for(let t=0;t<16;t++)for(let e=3;e<=radius;e++)for(let sample=0;sample<16;sample++){
+      const a=encode(n,t),used=new Set();while(used.size<e)used.add(next()%64);for(const i of used)flip(a,i);verify(a,n,t,e);
+    }
+    let rejected=0;const noise=4096;
+    for(let i=0;i<noise;i++)if(decode([next(),next()]).status==="REJECT")rejected++;
+    return {symbols:16,orientations_and_polarities:16,codebook_pairs:entries.length*(entries.length-1)/2,minimum_hamming_distance:dmin,guaranteed_error_radius:radius,decode_cases:checked,failures,random_noise_cases:noise,random_noise_rejections:rejected,random_noise_false_accepts:noise-rejected,rate_bits_per_cell:4/64};
+  }
+  return {encode,decode,render,benchmark,distance,dmin,radius};
+}
+// JShackleford Grid Message Protocol v0.2
+// Offline synthetic packets only; no radio transmission or contact claims.
+// Requires agreed grid codebook, frame boundaries, serialization and vocabulary.
+// CRC-16/CCITT-FALSE detects accidental errors; it is not authentication.
+// Grammar: magic bytes, version, kind, payload length, payload, CRC16.
+// Geometry payload is four ordered (x,y) pairs; type 3 is an addition statement.
+// Numeric sequences are conventional examples, not evidence of universal comprehension.
+// Run: node message-protocol.js
+function createMessages(grid){
+  const crc=bytes=>{let v=0xffff;for(const b of bytes){v^=b<<8;for(let i=0;i<8;i++)v=((v&0x8000)?(v<<1)^0x1021:v<<1)&0xffff;}return v};
+  const checkPayload=(kind,payload)=>{
+    if(!Array.isArray(payload)||payload.length>255||payload.some(n=>!Number.isInteger(n)||n<0||n>255))throw Error("Invalid payload");
+    // Explicitly conventional types, not universal or self-describing semantics.
+    if(kind===1){if(payload.length<1)throw Error("Empty number sequence");}
+    else if(kind===2){if(payload.length!==8||payload.some(x=>x>7))throw Error("Geometry: four ordered coordinate pairs 0..7");}
+    else if(kind===3){if(payload.length!==3||payload[0]+payload[1]!==payload[2])throw Error("Invalid addition relation");}
+    else throw Error("Unknown message kind");
+  };
+  function encode(kind,payload){
+    checkPayload(kind,payload);const b=[0x47,0x52,1,kind,payload.length,...payload];
+    const c=crc(b);b.push(c>>>8,c&255);
+    return b.flatMap(x=>[grid.encode(x>>>4),grid.encode(x&15)]);
+  }
+  function decode(frames){
+    try{
+      if(!Array.isArray(frames)||frames.length<14||frames.length>524||frames.length%2)return {status:"REJECT",reason:"frame_count"};
+      const n=frames.map(f=>grid.decode(f));
+      if(n.some(x=>x.status!=="DECODED"))return {status:"REJECT",reason:"grid_distance"};
+      const b=[];for(let i=0;i<n.length;i+=2)b.push(n[i].symbol*16+n[i+1].symbol);
+      if(b[0]!==0x47||b[1]!==0x52||b[2]!==1||b.length!==7+b[4])return {status:"REJECT",reason:"header_or_length"};
+      if(crc(b.slice(0,-2))!==256*b[b.length-2]+b[b.length-1])return {status:"REJECT",reason:"crc"};
+      const kind=b[3],payload=b.slice(5,-2);checkPayload(kind,payload);
+      return {status:"DECODED",kind,payload};
+    }catch{return {status:"REJECT",reason:"invalid_frame_or_payload"};}
+  }
+  function benchmark(){
+    const tests=[[1,[1,2,3,4,5]],[1,[2,3,5,7,11,13,17,19]],[2,[1,1,6,1,6,6,1,6]],[3,[2,3,5]],[3,[127,128,255]]];
+    let valid=0,rejected=0,failures=0;let state=0xabcdef12;
+    const rnd=()=>{state^=state<<13;state^=state>>>17;state^=state<<5;return state>>>0};
+    for(const [kind,payload] of tests){
+      const packet=encode(kind,payload);
+      for(let sample=0;sample<128;sample++){
+        const frames=packet.map(f=>{const a=grid.encode(grid.decode(f).symbol,rnd()%16),used=new Set(),count=rnd()%9;while(used.size<count)used.add(rnd()%64);for(const i of used)a[i>>>5]=(a[i>>>5]^(1<<(i&31)))>>>0;return a;});
+        const d=decode(frames);valid++;if(d.status!=="DECODED"||d.kind!==kind||JSON.stringify(d.payload)!==JSON.stringify(payload))failures++;
+      }
+      for(let i=0;i<packet.length;i++){
+        rejected++;if(decode(packet.slice(0,i)).status!=="REJECT")failures++;
+        for(let j=0;j<16;j++){if(j===grid.decode(packet[i]).symbol)continue;const m=packet.slice();m[i]=grid.encode(j);rejected++;if(decode(m).status!=="REJECT")failures++;}
+      }
+    }
+    return {valid_packets:valid,invalid_packets_expected_rejected:rejected,failures,examples:tests.length};
+  }
+  return {encode,decode,benchmark,crc};
+}
+function createConsole(grid,messages){
+  const serialize=frames=>frames.map(a=>grid.render(a).replace(/\n/g,"")).join("\n");
+  const parse=text=>{
+    if(typeof text!=="string"||text.length>35000)throw Error("Packet too large");
+    const lines=text.trim().split(/\r?\n/);
+    if(lines.length<14||lines.length>524||lines.some(s=>!/^[01]{64}$/.test(s)))throw Error("Each line must contain exactly 64 binary cells");
+    return lines.map(line=>{const a=[0,0];for(let i=0;i<64;i++)if(line[i]==="1")a[i>>>5]=(a[i>>>5]|(1<<(i&31)))>>>0;return a;});
+  };
+  const simulate=(kind,payload,errors,seed=123456)=>{
+    if(!Number.isInteger(errors)||errors<0||errors>64)throw Error("Flipped cells must be 0 to 64");
+    if(!Number.isInteger(seed)||seed===0)throw Error("Seed must be nonzero integer");
+    let s=seed|0;if(!s)throw Error("Seed cannot reduce to zero");
+    const next=()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return s>>>0};
+    const frames=messages.encode(kind,payload).map(f=>{
+      const d=grid.decode(f);const a=grid.encode(d.symbol,next()%16);const used=new Set();while(used.size<errors)used.add(next()%64);for(const i of used)a[i>>>5]=(a[i>>>5]^(1<<(i&31)))>>>0;return a;
+    });return serialize(frames);
+  };
+  const read=text=>{try{return messages.decode(parse(text));}catch(e){return {status:"REJECT",reason:e.message}}};
+  function test(){
+    const examples=[[1,[2,3,5,7,11,13]],[2,[1,1,6,1,6,6,1,6]],[3,[2,3,5]]];
+    let n=0,failures=0;
+    for(const [k,p] of examples)for(let err=0;err<=8;err++)for(let seed=1;seed<=8;seed++){
+      const t=simulate(k,p,err,seed);const d=read(t);n++;if(d.status!=="DECODED"||d.kind!==k||JSON.stringify(d.payload)!==JSON.stringify(p))failures++;
+    }
+    for(const invalid of ["","hello",Array(14).fill("0".repeat(63)).join("\n"),Array(525).fill("0".repeat(64)).join("\n"),simulate(1,[1,2],0).split("\n").slice(1).join("\n")]){
+      n++;if(read(invalid).status!=="REJECT")failures++;
+    }
+    return {checks:n,failures};
+  }
+  return {serialize,parse,simulate,read,test};
+}
+const grid=buildGridProtocol();const messages=createMessages(grid);const consoleAPI=createConsole(grid,messages);
+const $=id=>document.getElementById(id);
+const presets={1:[2,3,5,7,11,13],2:[1,1,6,1,6,6,1,6],3:[2,3,5]};
+$("make").addEventListener("click",()=>{try{const k=Number($("kind").value),n=Number($("noise").value);const packet=consoleAPI.simulate(k,presets[k],n);$("packet").value=packet;$("grid").textContent=packet.split("\n")[0].match(/.{8}/g).join("\n");$("result").textContent="Synthetic packet ready; nothing sent."}catch(e){$("result").textContent=e.message}});
+$("decode").addEventListener("click",()=>{$("result").textContent=JSON.stringify(consoleAPI.read($("packet").value),null,2)});
+</script></body></html>
