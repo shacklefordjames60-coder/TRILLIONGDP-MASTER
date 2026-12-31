@@ -1,0 +1,199 @@
+{
+  "project": "D14",
+  "evidence": "THEORETICAL_AND_SYNTHETIC_ONLY",
+  "tests_passed": 58,
+  "checks": [
+    "009 14D polarizations",
+    "009 zero mode field count",
+    "009 nonzero mode field count",
+    "009 spin-2 factor",
+    "009 full tower factor",
+    "009 scalar trace contribution",
+    "009 convergence r>=3",
+    "010 geometric moduli",
+    "010 bare flat potential has zero curvature",
+    "010 illustrative Hessian positive",
+    "011 translation generators",
+    "011 zero mode dof consistency",
+    "012 isotropic first shells",
+    "012 anisotropic first shell",
+    "012 anisotropic empty shells",
+    "012 anisotropic fourth shell",
+    "012 independent small lattice enumeration",
+    "013 sphere area",
+    "013 volume",
+    "013 toy scaling",
+    "013 EFT guard",
+    "014 Planck relation",
+    "014 radius decreases",
+    "015 injected slope recovered",
+    "015 finite scores",
+    "016 evidence mask 0",
+    "016 evidence mask 1",
+    "016 evidence mask 2",
+    "016 evidence mask 3",
+    "016 evidence mask 4",
+    "016 evidence mask 5",
+    "016 evidence mask 6",
+    "016 evidence mask 7",
+    "016 evidence mask 8",
+    "016 evidence mask 9",
+    "016 evidence mask 10",
+    "016 evidence mask 11",
+    "016 evidence mask 12",
+    "016 evidence mask 13",
+    "016 evidence mask 14",
+    "016 evidence mask 15",
+    "016 evidence mask 16",
+    "016 evidence mask 17",
+    "016 evidence mask 18",
+    "016 evidence mask 19",
+    "016 evidence mask 20",
+    "016 evidence mask 21",
+    "016 evidence mask 22",
+    "016 evidence mask 23",
+    "016 evidence mask 24",
+    "016 evidence mask 25",
+    "016 evidence mask 26",
+    "016 evidence mask 27",
+    "016 evidence mask 28",
+    "016 evidence mask 29",
+    "016 evidence mask 30",
+    "016 evidence mask 31",
+    "016 current gate"
+  ],
+  "checkpoints": {
+    "009": "conditional linear tensor exchange; not stabilized full theory",
+    "010": "55 flat moduli; microscopic and quantum stabilization unresolved",
+    "011": "U(1)^10 translation isometry; no Standard Model unification",
+    "012": "exact isotropic and anisotropic shell counts",
+    "013": "KK density and toy rate, not collider cross section",
+    "014": "scale-radius map; no experimental n=10 exclusion inferred",
+    "015": "synthetic dimension discrimination with fitted intercept",
+    "016": "evidence gate; independent physical replication pending"
+  },
+  "polarizations": 77,
+  "moduli": 55,
+  "tensor_weight": 1.8333333333333333,
+  "forceTable": [
+    {
+      "r_over_R": 2,
+      "scalar": 99409.05798152635,
+      "conditional_tensor": 182249.10629946497,
+      "relative_cutoff_change": 1.4820426008885443e-8
+    },
+    {
+      "r_over_R": 3,
+      "scalar": 1724.7920111289422,
+      "conditional_tensor": 3161.285353736394,
+      "relative_cutoff_change": 7.909603267274202e-16
+    },
+    {
+      "r_over_R": 5,
+      "scalar": 11.53490972557156,
+      "conditional_tensor": 20.314001163547857,
+      "relative_cutoff_change": 0
+    },
+    {
+      "r_over_R": 10,
+      "scalar": 1.0126804208697615,
+      "conditional_tensor": 1.0232474382612295,
+      "relative_cutoff_change": 0
+    },
+    {
+      "r_over_R": 20,
+      "scalar": 1.0000008684588775,
+      "conditional_tensor": 1.0000015921746088,
+      "relative_cutoff_change": 0
+    }
+  ],
+  "first_shells": [
+    "1",
+    "20",
+    "180",
+    "960",
+    "3380",
+    "8424",
+    "16320",
+    "28800",
+    "52020",
+    "88660",
+    "129064"
+  ],
+  "cumulative_Q100": "26107328109",
+  "anisotropic_first_shells": [
+    "1",
+    "2",
+    "0",
+    "0",
+    "20",
+    "36",
+    "0",
+    "0",
+    "180",
+    "290",
+    "0"
+  ],
+  "scales": [
+    {
+      "MD_GeV": 1000,
+      "R_m": 3.7523763915217183e-17,
+      "first_KK_GeV": 5.258720336420652
+    },
+    {
+      "MD_GeV": 10000,
+      "R_m": 2.3675894434847107e-18,
+      "first_KK_GeV": 83.34510062249916
+    },
+    {
+      "MD_GeV": 100000,
+      "R_m": 1.493847948080454e-19,
+      "first_KK_GeV": 1320.930826015852
+    }
+  ],
+  "toy_rate_GeV_minus2": 1e-18,
+  "synthetic_fit": [
+    {
+      "extra_dimensions": 10,
+      "spacetime_dimensions": 14,
+      "chi2": 0.3049999999999979
+    },
+    {
+      "extra_dimensions": 11,
+      "spacetime_dimensions": 15,
+      "chi2": 33.67414615357086
+    },
+    {
+      "extra_dimensions": 9,
+      "spacetime_dimensions": 13,
+      "chi2": 34.18342758143787
+    },
+    {
+      "extra_dimensions": 8,
+      "spacetime_dimensions": 12,
+      "chi2": 135.30942889788423
+    },
+    {
+      "extra_dimensions": 7,
+      "spacetime_dimensions": 11,
+      "chi2": 303.68300394933954
+    },
+    {
+      "extra_dimensions": 6,
+      "spacetime_dimensions": 10,
+      "chi2": 539.3041527358032
+    }
+  ],
+  "discovery_gate": "NO_DISCOVERY_CLAIM",
+  "references": [
+    "https://doi.org/10.1016/S0550-3213(99)00044-9",
+    "https://arxiv.org/abs/2102.10874"
+  ],
+  "limitations": [
+    "Nonzero KK tensor factor assumes unmodified higher-dimensional propagator with pure 4D spin-2 normalization; a stabilization sector may change it.",
+    "Shell truncation comparison is empirical convergence, not a rigorous tail bound.",
+    "Toy rate omits matrix elements, PDFs and detector effects.",
+    "ATLAS reference covers n=2 through 6, not n=10.",
+    "Synthetic fit does not constrain real data."
+  ]
+}
