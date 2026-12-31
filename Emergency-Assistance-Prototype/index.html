@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Emergency communication aid — prototype</title>
+<style>body{font:18px system-ui,sans-serif;max-width:740px;margin:auto;padding:1rem;color:#15252d;background:#fff}h1{font-size:1.7rem}section{border:3px solid #96231b;background:#fff6ee;padding:1rem}label{display:block;font-weight:bold;margin-top:1rem}input,textarea,button{font:inherit}input,textarea{box-sizing:border-box;width:100%;padding:.8rem;border:2px solid #34434a;border-radius:6px}button{margin:1rem .5rem 0 0;padding:.8rem;background:#154f61;color:#fff;border:0;border-radius:6px}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:4px solid #e4b50c;outline-offset:3px}small{display:block;margin-top:1rem}.status{min-height:1.5rem}</style>
+<main><h1>Emergency communication aid</h1>
+<section role="alert"><strong>Emergency now? Call 911 directly in the United States.</strong><p>If you cannot make a voice call, ask someone nearby to call or use text-to-911 where available. If a text fails, seek another way to reach emergency help immediately. Do not wait to complete this page.</p><p>This offline prototype does not call, text, email or dispatch responders.</p></section>
+<p>Use this form to prepare an editable message for a responder or nearby helper. No fields are required and only enter facts you know.</p>
+<label for="loc">Exact location</label><input id="loc" autocomplete="off">
+<label for="event">What happened / symptoms observed</label><textarea id="event" rows="3"></textarea>
+<label for="need">Communication needs</label><input id="need" placeholder="For example: I cannot speak">
+<label for="callback">Callback number (optional)</label><input id="callback" autocomplete="off" inputmode="tel">
+<button id="prepare" type="button">Prepare message</button>
+<label for="out">Message to show or copy</label><textarea id="out" rows="5"></textarea>
+<button id="copy" type="button">Copy message</button><button id="speak" type="button">Read aloud on this device</button><button id="stop" type="button">Stop speech</button><button id="clear" type="button">Clear</button>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<small>Speech is optional and uses a device voice reported as local. Output is audible nearby and is not transmitted to a phone call. This page does not store or collect your information. Clipboard contents may remain until overwritten.</small>
+<p>Official guidance: <a href="https://www.911.gov/calling-911/">911.gov</a>; <a href="https://www.durhamnc.gov/435/Emergency-Communications">Durham Emergency Communications</a>.</p>
+</main><script src="message.js"></script><script>
+"use strict";
+const q=id=>document.getElementById(id);
+const say=m=>q("status").textContent=m;
+q("prepare").onclick=()=>{q("out").value=composeEmergencyMessage(q("loc").value,q("event").value,q("callback").value,q("need").value);say("Message prepared locally. No message has been sent.");};
+q("copy").onclick=async()=>{try{await navigator.clipboard.writeText(q("out").value);say("Copied. No message has been sent.");}catch{q("out").focus();q("out").select();say("Select and copy the message manually. No message has been sent.");}};
+q("speak").onclick=()=>{if(!("speechSynthesis" in window)){say("Local speech is unavailable. Show or copy your message.");return;}const v=speechSynthesis.getVoices().find(voice=>voice.localService===true&&voice.lang.startsWith("en"));if(!v||!q("out").value.trim()){say("Local speech or a prepared message is unavailable. Show or copy your message.");return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q("out").value);u.voice=v;u.lang=v.lang;speechSynthesis.speak(u);say("Reading aloud on this device only. No call or message has been sent.");};
+q("stop").onclick=()=>{if("speechSynthesis" in window)speechSynthesis.cancel();say("Speech stopped.");};
+q("clear").onclick=()=>{if("speechSynthesis" in window)speechSynthesis.cancel();for(const id of ["loc","event","need","callback","out"])q(id).value="";say("Fields cleared. Clipboard content is separate.");};
+</script></html>
