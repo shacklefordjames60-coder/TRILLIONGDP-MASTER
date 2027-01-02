@@ -1,0 +1,224 @@
+{
+  "scope": "Exact rational final-comparison regression and scalar constant checks, not a Lean replay or master instance.",
+  "profiles": 4000000,
+  "checks": 16000007,
+  "strict": 4000000,
+  "baseStrict": 4000000,
+  "witness": {
+    "L": 56,
+    "j": 1000,
+    "checkpoint": 6001000,
+    "slack": "3920298304000"
+  },
+  "groups": [
+    {
+      "L": 155,
+      "minSlack": "230292968575000",
+      "checksum": "384514420"
+    },
+    {
+      "L": 255,
+      "minSlack": "1687055438575000",
+      "checksum": "987154828"
+    },
+    {
+      "L": 355,
+      "minSlack": "6337014908575000",
+      "checksum": "237416383"
+    },
+    {
+      "L": 455,
+      "minSlack": "17100851378575000",
+      "checksum": "690539246"
+    },
+    {
+      "L": 555,
+      "minSlack": "37856844848575000",
+      "checksum": "198563592"
+    },
+    {
+      "L": 655,
+      "minSlack": "73440875318575000",
+      "checksum": "910329673"
+    },
+    {
+      "L": 755,
+      "minSlack": "129646422788575000",
+      "checksum": "271477755"
+    },
+    {
+      "L": 855,
+      "minSlack": "213224567258575000",
+      "checksum": "24448181"
+    },
+    {
+      "L": 955,
+      "minSlack": "331883988728575000",
+      "checksum": "208481329"
+    },
+    {
+      "L": 1055,
+      "minSlack": "494290967198575000",
+      "checksum": "159617619"
+    },
+    {
+      "L": 1155,
+      "minSlack": "710069382668575000",
+      "checksum": "510697527"
+    },
+    {
+      "L": 1255,
+      "minSlack": "989800715138575000",
+      "checksum": "191361564"
+    },
+    {
+      "L": 1355,
+      "minSlack": "1345024044608575000",
+      "checksum": "428050304"
+    },
+    {
+      "L": 1455,
+      "minSlack": "1788236051078575000",
+      "checksum": "744004356"
+    },
+    {
+      "L": 1555,
+      "minSlack": "2332891014548575000",
+      "checksum": "959264378"
+    },
+    {
+      "L": 1655,
+      "minSlack": "2993400815018575000",
+      "checksum": "190671070"
+    },
+    {
+      "L": 1755,
+      "minSlack": "3785134932488575000",
+      "checksum": "851865202"
+    },
+    {
+      "L": 1855,
+      "minSlack": "4724420446958575000",
+      "checksum": "653287558"
+    },
+    {
+      "L": 1955,
+      "minSlack": "5828542038428575000",
+      "checksum": "602178992"
+    },
+    {
+      "L": 2055,
+      "minSlack": "7115741986898575000",
+      "checksum": "2580393"
+    },
+    {
+      "L": 2155,
+      "minSlack": "8605220172368575000",
+      "checksum": "455332713"
+    },
+    {
+      "L": 2255,
+      "minSlack": "10317134074838575000",
+      "checksum": "858076932"
+    },
+    {
+      "L": 2355,
+      "minSlack": "12272598774308575000",
+      "checksum": "405254079"
+    },
+    {
+      "L": 2455,
+      "minSlack": "14493686950778575000",
+      "checksum": "588105246"
+    },
+    {
+      "L": 2555,
+      "minSlack": "17003428884248575000",
+      "checksum": "194671553"
+    },
+    {
+      "L": 2655,
+      "minSlack": "19825812454718575000",
+      "checksum": "309794183"
+    },
+    {
+      "L": 2755,
+      "minSlack": "22985783142188575000",
+      "checksum": "315114354"
+    },
+    {
+      "L": 2855,
+      "minSlack": "26509244026658575000",
+      "checksum": "889073340"
+    },
+    {
+      "L": 2955,
+      "minSlack": "30423055788128575000",
+      "checksum": "6912443"
+    },
+    {
+      "L": 3055,
+      "minSlack": "34755036706598575000",
+      "checksum": "940673049"
+    },
+    {
+      "L": 3155,
+      "minSlack": "39533962662068575000",
+      "checksum": "259196544"
+    },
+    {
+      "L": 3255,
+      "minSlack": "44789567134538575000",
+      "checksum": "828124405"
+    },
+    {
+      "L": 3355,
+      "minSlack": "50552541204008575000",
+      "checksum": "809898123"
+    },
+    {
+      "L": 3455,
+      "minSlack": "56854533550478575000",
+      "checksum": "663759252"
+    },
+    {
+      "L": 3555,
+      "minSlack": "63728150453948575000",
+      "checksum": "145749388"
+    },
+    {
+      "L": 3655,
+      "minSlack": "71206955794418575000",
+      "checksum": "308710183"
+    },
+    {
+      "L": 3755,
+      "minSlack": "79325471051888575000",
+      "checksum": "502283324"
+    },
+    {
+      "L": 3855,
+      "minSlack": "88119175306358575000",
+      "checksum": "372910547"
+    },
+    {
+      "L": 3955,
+      "minSlack": "97624505237828575000",
+      "checksum": "863833644"
+    },
+    {
+      "L": 4055,
+      "minSlack": "107878855126298575000",
+      "checksum": "215094435"
+    }
+  ],
+  "constants": {
+    "projectionAllowance": "Q/1250",
+    "untwistedAllowance": "x^33+8f",
+    "conditionalLiftCoefficient": "1/400",
+    "unchangedSourceLiftCoefficient": "5",
+    "conditionalFinalCoefficient": "41+23/L",
+    "unchangedSourceFinalCoefficient": "41+28/L"
+  },
+  "encoding": "checkpoint 6000001+(L-56)*1000+j-1; L=56..4055, j=1..1000, u=4j/(1000 L^4). L values are rational surrogates, not admissible source parameters. Each profile tests both comparison coefficients."
+}
