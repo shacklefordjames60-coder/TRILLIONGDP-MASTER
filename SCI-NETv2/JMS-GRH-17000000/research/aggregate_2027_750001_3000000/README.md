@@ -1,0 +1,26 @@
+# JMS-GRH-17000000 — Checkpoints 750001–3000000
+JShackleford project attribution | 2027-01-02 | NOT_CERTIFIED
+
+## Source audit and scope
+Pinned upstream leanprover-community/riemann-hypothesis commit 7debf309b516d638efd26ab3da8f8975bae00ac5. In this phase inspected src/New/Congruences/FirstOrder/TraceRelations.lean: oddClassBound and oddClassBound_le (around lines 92–104), clearingBound (around 143–160), sum_index_mul_defectBound_le (around 767–790), and the use of the latter around line 960. Also inspected FirstOrder/EvenClasses.lean. LocalLoss/Basic.lean, SelmerHypotheses.lean and DenominatorBound.lean definitions are retained from the preceding phase. Source text read, not Lean compiled. These identities and refinements are mathematical derivations, not claims of new classical theorems.
+
+## Exact aggregate identity
+Let G=D.chosenGroupOrder, O=oddClassBound D, M=D.M, H=h^3, A=max(b-5H,0), B=b+5H, F=(2b)!*(B!/A!)^H, where h=D.halfGap and b=D.natB. All these integers are positive. Define K=4*10^6*f*m/k, U=(4f+3)*r, V=8*f*t+3+(4*t+1)*h^22+h, and C=sum_{ell prime}2^(-ell)*log ell. Then for the uniform source budget beta_ell,
+sum_{ell prime} beta_ell log ell
+= K*(b log M+log F)+t log O+[(1+2t)U+V] log G+(1+2t)C.
+This is exact by unique prime factorization and linearity. All integer valuation terms have finite support; the dyadic term converges. For finite subsets of primes the right side remains an upper bound by nonnegativity. The inequality log ell <= (ell-1)log 2 for integers ell>=2 gives C <= (25/36)log 2: prime 2 contributes 1/4 and the sum over all odd integers 2j+1>=3 is sum_{j>=1}j/4^j=4/9. Inclusion of odd composites only enlarges the sum.
+For b>=1, log F <= 2b log(2b)+10h^6 log B because B-A<=10H. A sharper factorial term follows from monotonicity of log: log n! <= n log n-n+1+log n for n>=1. The source oddClassBound_le gives O <= 2^(4*(N+t+3)^27)*classNumber(E), where N is the cyclotomic conductor, NOT the auxiliary level prime; the preceding source Sizes.lean bound log(classNumber E)<=x^30 gives log O <= 4*(N+t+3)^27 log 2+x^30. No actual odd-class valuation recovered. For G a product over chosen places of |GL_n(F_qv)| with n=r*t, log G <= n^2 sum_v log qv, by the finite group formula. No need to expand G or factor O for this aggregate upper bound; actual source parameters and chosen places remain uninstantiated.
+
+## Conditional rank and local-degree refinement
+For actual descent rank r'>=1 and gap t'<=t, the preceding source-derived sufficient bound is beta_specific=loc+[(1+2t')tw+err+g]/r', keeping the source localDefectBound loc. In the proof of sum_index_mul_defectBound_le, the actual block sum is (r'+t'/t)*defectBound, and the local degree sum is <=2f. Thus the intermediate upper bound is 2f*(r'+t'/t)*defectBound, instead of 4f*r'*defectBound. If the downstream lift and denominator proofs are replayed with this sharper local term, the resulting sufficient per-rank aggregate budget becomes
+( K/2)*(1+t'/(r'*t))*(b log M+log F)
++ (t/r') log O
++ ([(1+2t')U+V]/r') log G
++ ((1+2t')/r') C.
+Each coefficient is nonnegative and at most that of the uniform bound. At r'=1,t'=t the coefficients coincide. At r'=100,t'=t, the local multiplier ratio is 101/200, and the remaining coefficient ratios are 1/100. This is not a measured improvement to the original benchmark. The new local refinement is conditional on proof replay; the existing source theorem uses the larger localDefectBound, and a downstream argument requiring a single uniform beta may not gain anything.
+
+## Executed verification and reproducibility
+Run node verify.cjs and compare parsed JSON to summary.json. 2250 distinct exact factorial product fixtures h=0..4,b=1..450, complete prime support up to max(2b,B), 200589 digit-sum/prime-factor checks. Each exact integer product reconstructed independently from factorial valuations, and compared with the integer exponential upper bound. Maximum factor bit length 362636. For each fixture, test 1000 symbolic rank/gap profiles (r'=1..100 and t'=floor(j*t/9), j=0..9), with model r=3^u,t=5r,m=2^u,f=m^22,k=r+1-m. They are not source-admissible records. Three exact coefficient assertions per profile (domination, local saving identity, rank/gap saving identity). 2250000 profiles, 2247750 strict coefficient refinements and 2250 equal profiles. Strictness is coefficient-level; actual reduction depends on the corresponding positive logarithmic terms. 6955091 recorded assertions in total, all passed. Cumulative 8776163+6955091=15731254. Counts are overlapping finite regressions, not proof progress. Summary stores deterministic group checksums and ranges, not 2250000 individual records; all profiles replayable via indexed loops. Executed in JS before upload; not CI/Lean replay.
+
+## Open master obligations
+The authenticated marked arithmetic record D, actual chosen-place data, full operator correspondence and source-specific application of the refined budget remain open. Original historical 1048.26974 vs 2 benchmark unreproduced and unchanged. No independent RH/GRH proof, gate changes, deployment, main-branch merge, or formal replay. Next step: audit the downstream global inequality and determine whether its needed uniform bound can be replaced by the rank/gap-dependent one; verify the reproof rather than multiplying finite test counts.
