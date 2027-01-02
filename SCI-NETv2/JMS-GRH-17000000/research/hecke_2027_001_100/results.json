@@ -1,0 +1,1057 @@
+{
+  "project": "JMS-GRH-17000000",
+  "date": "2027-01-01",
+  "scope": "finite arithmetic verification; independent RH/GRH proof not claimed",
+  "baseline": {
+    "N": 10000,
+    "positive": 1116,
+    "negative": 1179,
+    "zero": 7705,
+    "secondMoment": 4210,
+    "maxAbs": 4,
+    "primes": 1229,
+    "primeSum": -21,
+    "primeTypes": {
+      "inert": 627,
+      "nonprincipal": 408,
+      "principal": 193,
+      "ramified": 1
+    }
+  },
+  "extended": {
+    "N": 20000,
+    "positive": 2142,
+    "negative": 2264,
+    "zero": 15594,
+    "secondMoment": 8413,
+    "maxAbs": 4,
+    "primes": 2262,
+    "primeSum": -29,
+    "primeTypes": {
+      "inert": 1133,
+      "nonprincipal": 762,
+      "principal": 366,
+      "ramified": 1
+    }
+  },
+  "a23": 1,
+  "a59": 2,
+  "checks": 182577,
+  "records": [
+    {
+      "id": 21,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2000
+      }
+    },
+    {
+      "id": 22,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2001,
+        "hi": 4000
+      }
+    },
+    {
+      "id": 23,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 4001,
+        "hi": 6000
+      }
+    },
+    {
+      "id": 24,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 6001,
+        "hi": 8000
+      }
+    },
+    {
+      "id": 25,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 8001,
+        "hi": 10000
+      }
+    },
+    {
+      "id": 26,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12000
+      }
+    },
+    {
+      "id": 27,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12001,
+        "hi": 14000
+      }
+    },
+    {
+      "id": 28,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 14001,
+        "hi": 16000
+      }
+    },
+    {
+      "id": 29,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 16001,
+        "hi": 18000
+      }
+    },
+    {
+      "id": 30,
+      "topic": "Three independent coefficient algorithms",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 18001,
+        "hi": 20000
+      }
+    },
+    {
+      "id": 31,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 606,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2000,
+        "types": {
+          "inert": 157,
+          "nonprincipal": 99,
+          "principal": 46,
+          "ramified": 1
+        }
+      }
+    },
+    {
+      "id": 32,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 494,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2001,
+        "hi": 4000,
+        "types": {
+          "inert": 119,
+          "nonprincipal": 87,
+          "principal": 41,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 33,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 466,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 4001,
+        "hi": 6000,
+        "types": {
+          "inert": 120,
+          "nonprincipal": 77,
+          "principal": 36,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 34,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 448,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 6001,
+        "hi": 8000,
+        "types": {
+          "inert": 115,
+          "nonprincipal": 73,
+          "principal": 36,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 35,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 444,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 8001,
+        "hi": 10000,
+        "types": {
+          "inert": 116,
+          "nonprincipal": 72,
+          "principal": 34,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 36,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 418,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12000,
+        "types": {
+          "inert": 100,
+          "nonprincipal": 71,
+          "principal": 38,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 37,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 428,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12001,
+        "hi": 14000,
+        "types": {
+          "inert": 112,
+          "nonprincipal": 68,
+          "principal": 34,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 38,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 420,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 14001,
+        "hi": 16000,
+        "types": {
+          "inert": 102,
+          "nonprincipal": 68,
+          "principal": 40,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 39,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 404,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 16001,
+        "hi": 18000,
+        "types": {
+          "inert": 96,
+          "nonprincipal": 78,
+          "principal": 28,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 40,
+      "topic": "Frobenius trace and quadratic determinant",
+      "checks": 396,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 18001,
+        "hi": 20000,
+        "types": {
+          "inert": 96,
+          "nonprincipal": 69,
+          "principal": 33,
+          "ramified": 0
+        }
+      }
+    },
+    {
+      "id": 41,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 1999,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2000
+      }
+    },
+    {
+      "id": 42,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2001,
+        "hi": 4000
+      }
+    },
+    {
+      "id": 43,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 4001,
+        "hi": 6000
+      }
+    },
+    {
+      "id": 44,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 6001,
+        "hi": 8000
+      }
+    },
+    {
+      "id": 45,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 8001,
+        "hi": 10000
+      }
+    },
+    {
+      "id": 46,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12000
+      }
+    },
+    {
+      "id": 47,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12001,
+        "hi": 14000
+      }
+    },
+    {
+      "id": 48,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 14001,
+        "hi": 16000
+      }
+    },
+    {
+      "id": 49,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 16001,
+        "hi": 18000
+      }
+    },
+    {
+      "id": 50,
+      "topic": "Hecke recurrence at every integer",
+      "checks": 2000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 18001,
+        "hi": 20000
+      }
+    },
+    {
+      "id": 51,
+      "topic": "Coprime multiplicativity",
+      "checks": 42236,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 1,
+        "mMax": 10,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 52,
+      "topic": "Coprime multiplicativity",
+      "checks": 8451,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 11,
+        "mMax": 20,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 53,
+      "topic": "Coprime multiplicativity",
+      "checks": 4706,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 21,
+        "mMax": 30,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 54,
+      "topic": "Coprime multiplicativity",
+      "checks": 3450,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 31,
+        "mMax": 40,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 55,
+      "topic": "Coprime multiplicativity",
+      "checks": 2783,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 41,
+        "mMax": 50,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 56,
+      "topic": "Coprime multiplicativity",
+      "checks": 2143,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 51,
+        "mMax": 60,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 57,
+      "topic": "Coprime multiplicativity",
+      "checks": 1850,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 61,
+        "mMax": 70,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 58,
+      "topic": "Coprime multiplicativity",
+      "checks": 1669,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 71,
+        "mMax": 80,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 59,
+      "topic": "Coprime multiplicativity",
+      "checks": 1412,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 81,
+        "mMax": 90,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 60,
+      "topic": "Coprime multiplicativity",
+      "checks": 1244,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "mMin": 91,
+        "mMax": 100,
+        "productMax": 20000
+      }
+    },
+    {
+      "id": 61,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2000,
+        "zeroRank": 1485,
+        "fullRank": 515
+      }
+    },
+    {
+      "id": 62,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2001,
+        "hi": 4000,
+        "zeroRank": 1538,
+        "fullRank": 462
+      }
+    },
+    {
+      "id": 63,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 4001,
+        "hi": 6000,
+        "zeroRank": 1558,
+        "fullRank": 442
+      }
+    },
+    {
+      "id": 64,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 6001,
+        "hi": 8000,
+        "zeroRank": 1561,
+        "fullRank": 439
+      }
+    },
+    {
+      "id": 65,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 8001,
+        "hi": 10000,
+        "zeroRank": 1563,
+        "fullRank": 437
+      }
+    },
+    {
+      "id": 66,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12000,
+        "zeroRank": 1572,
+        "fullRank": 428
+      }
+    },
+    {
+      "id": 67,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12001,
+        "hi": 14000,
+        "zeroRank": 1581,
+        "fullRank": 419
+      }
+    },
+    {
+      "id": 68,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 14001,
+        "hi": 16000,
+        "zeroRank": 1575,
+        "fullRank": 425
+      }
+    },
+    {
+      "id": 69,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 16001,
+        "hi": 18000,
+        "zeroRank": 1581,
+        "fullRank": 419
+      }
+    },
+    {
+      "id": 70,
+      "topic": "Integral pairing and exact compressed Gram determinant",
+      "checks": 4000,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 18001,
+        "hi": 20000,
+        "zeroRank": 1580,
+        "fullRank": 420
+      }
+    },
+    {
+      "id": 71,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2000,
+        "primes": 303,
+        "exactNumerator": 145,
+        "exactDenominator": 1979
+      }
+    },
+    {
+      "id": 72,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2001,
+        "hi": 4000,
+        "primes": 247,
+        "exactNumerator": 55,
+        "exactDenominator": 1568
+      }
+    },
+    {
+      "id": 73,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 4001,
+        "hi": 6000,
+        "primes": 233,
+        "exactNumerator": 14,
+        "exactDenominator": 1492
+      }
+    },
+    {
+      "id": 74,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 6001,
+        "hi": 8000,
+        "primes": 224,
+        "exactNumerator": 25,
+        "exactDenominator": 1386
+      }
+    },
+    {
+      "id": 75,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 8001,
+        "hi": 10000,
+        "primes": 222,
+        "exactNumerator": 107,
+        "exactDenominator": 1340
+      }
+    },
+    {
+      "id": 76,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12000,
+        "primes": 209,
+        "exactNumerator": 40,
+        "exactDenominator": 1250
+      }
+    },
+    {
+      "id": 77,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12001,
+        "hi": 14000,
+        "primes": 214,
+        "exactNumerator": 67,
+        "exactDenominator": 1239
+      }
+    },
+    {
+      "id": 78,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 14001,
+        "hi": 16000,
+        "primes": 210,
+        "exactNumerator": 168,
+        "exactDenominator": 1244
+      }
+    },
+    {
+      "id": 79,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 16001,
+        "hi": 18000,
+        "primes": 202,
+        "exactNumerator": 146,
+        "exactDenominator": 1138
+      }
+    },
+    {
+      "id": 80,
+      "topic": "Signed weighted representative and normalized norm",
+      "checks": 2,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 18001,
+        "hi": 20000,
+        "primes": 198,
+        "exactNumerator": 150,
+        "exactDenominator": 1128
+      }
+    },
+    {
+      "id": 81,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 864,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 2,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 82,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 1296,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 4,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 83,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 1728,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 6,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 84,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 2160,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 8,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 85,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 2592,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 10,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 86,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 3024,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 12,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 87,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 3456,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 14,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 88,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 3888,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 16,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 89,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 4320,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 18,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 90,
+      "topic": "Conditional M0.227 near-full-rank loss bound",
+      "checks": 4752,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "D": 20,
+        "scope": "integer examples of algebraic implication only; arithmetic premises not established"
+      }
+    },
+    {
+      "id": 91,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101
+        ],
+        "unnormalizedNorm": 4,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 92,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167
+        ],
+        "unnormalizedNorm": 6,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 93,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167,
+          173
+        ],
+        "unnormalizedNorm": 8,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 94,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167,
+          173,
+          211
+        ],
+        "unnormalizedNorm": 10,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 95,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167,
+          173,
+          211,
+          223
+        ],
+        "unnormalizedNorm": 12,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 96,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167,
+          173,
+          211,
+          223,
+          271
+        ],
+        "unnormalizedNorm": 14,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 97,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167,
+          173,
+          211,
+          223,
+          271,
+          307
+        ],
+        "unnormalizedNorm": 16,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 98,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167,
+          173,
+          211,
+          223,
+          271,
+          307,
+          317
+        ],
+        "unnormalizedNorm": 18,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 99,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167,
+          173,
+          211,
+          223,
+          271,
+          307,
+          317,
+          347
+        ],
+        "unnormalizedNorm": 20,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    },
+    {
+      "id": 100,
+      "topic": "Unnormalized global-bound counterexample",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": [
+          59,
+          101,
+          167,
+          173,
+          211,
+          223,
+          271,
+          307,
+          317,
+          347,
+          449
+        ],
+        "unnormalizedNorm": 22,
+        "normalizedNorm": 2,
+        "scope": "cyclic class group model, not a refutation of an unspecified master inequality"
+      }
+    }
+  ]
+}
