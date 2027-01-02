@@ -1,0 +1,69 @@
+{
+  "scope": "Aggregate factorial product checks and symbolic coefficient regression; no admissible master record.",
+  "stats": {
+    "aggregateFixtures": 2250,
+    "rankProfiles": 2250000,
+    "assertions": 6955091,
+    "primeFactorChecks": 200589,
+    "strictRankRefinements": 2247750,
+    "strictLocalRefinements": 2247750,
+    "strictCombinedRefinements": 2247750,
+    "equalCombined": 2250,
+    "maxFactorBits": 362636,
+    "zeroWindow": 450
+  },
+  "witness": {
+    "checkpoint": 3000000,
+    "rank": 100,
+    "gap": "1215",
+    "t": "1215",
+    "localRatio": [
+      "101",
+      "200"
+    ],
+    "rankIndependentRatio": [
+      "1",
+      "100"
+    ],
+    "factorBits": 362636
+  },
+  "groups": [
+    {
+      "h": 0,
+      "fixtures": 450,
+      "profiles": 450000,
+      "strict": 449550,
+      "checksum": "168581357"
+    },
+    {
+      "h": 1,
+      "fixtures": 450,
+      "profiles": 450000,
+      "strict": 449550,
+      "checksum": "168581357"
+    },
+    {
+      "h": 2,
+      "fixtures": 450,
+      "profiles": 450000,
+      "strict": 449550,
+      "checksum": "168581357"
+    },
+    {
+      "h": 3,
+      "fixtures": 450,
+      "profiles": 450000,
+      "strict": 449550,
+      "checksum": "168581357"
+    },
+    {
+      "h": 4,
+      "fixtures": 450,
+      "profiles": 450000,
+      "strict": 449550,
+      "checksum": "168581357"
+    }
+  ],
+  "checkpointEncoding": "750001+((h*450+b-1)*1000)+(rank-1)*10+gap, h=0..4,b=1..450,rank=1..100,gap=0..9. One coefficient profile per block. Aggregate reconstruction shared per fixture.",
+  "source": "TraceRelations.lean local defect and denominator budget, Basic.lean crystalline loss; pinned 7debf309b516d638efd26ab3da8f8975bae00ac5"
+}
