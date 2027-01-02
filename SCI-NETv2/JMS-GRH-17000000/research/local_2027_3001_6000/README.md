@@ -1,0 +1,19 @@
+# JMS-GRH-17000000 — Checkpoints 3001–6000
+JShackleford project attribution | 2027-01-01 | NOT_CERTIFIED
+Separate research ledger continuation. These are synthetic local linear algebra tests, not independent RH/GRH theorems. No novelty claim for classical Smith reduction.
+
+## Adaptive local certificate
+In a primitive integral kernel basis, the nontrivial block of the orthogonal projector is C^-1 F, where C is an invertible Gram matrix and F is the cross pairing. At a rational prime p, seek the minimum e>=0 such that p^e C^-1 F is integral over Z_p.
+Work modulo p^L. Apply invertible row and column operations to obtain U C V = diag(p^s_i) mod p^L, with 0<=s_1<=...<=s_r<L, applying the row operations to F as well. If a pivot is not visible, increase L and retry; never interpret a zero residue as exact rank deficiency. The implemented algorithm starts at L=1 and doubles until complete, with cap 128.
+Why the certificate lifts: choose integral lifts of U,V, both invertible over Z_p. Write UCV = D0 + p^L R = D0(I + p^L D0^-1 R), where D0=diag(p^s_i). Since L>max s_i, the factor in parentheses is invertible over Z_p. Thus the image of UCV equals D0 Z_p^r, even though the congruence is not an exact diagonalization. Consequently the exact minimal clearing exponent is
+e = max(0, max_{i,j}(s_i - v_p((UF)_ij))).
+Only valuations truncated at L are needed; a zero residue can be treated as valuation >= L. This also certifies nonsingularity. The determinant valuation is sum s_i; the Smith exponent is max s_i. The required precision depends on max s_i rather than their sum. The method is conditional on exact integral inputs or certified residues and appropriate local lattice; extension to a number-field DVR requires its uniformizer, residue arithmetic and correct pairing data.
+A proposed exponent e0 passes exactly when p^s_i divides p^e0 (UF)_ij for every entry. If e>0, testing e-1 supplies a minimality witness. No characteristic polynomial, determinant, or rational inverse is required in the modular solver itself. The regression oracle does use determinant and adjugate arithmetic independently. No wall-clock speed improvement benchmarked.
+
+## Reproduction and results
+Run node verify.cjs and compare parsed JSON to results.json. Fixed seed, exact BigInt arithmetic. 500 synthetic SPD matrices of dimensions 2–5, 1–3 RHS columns, generated using integral congruence by unimodular matrices. Test each at p=2,3,5,7,11,13. One checkpoint per local system. 3000 blocks; 30000 recorded local assertions plus 1000 exact-oracle assertions = 31000. All passed. Additional internal assertions not included in count. Cumulative recorded checks 775941 (previous 744941).
+1248 nonintegral local systems; 917 strict reductions versus determinant valuation; 825 versus largest Smith valuation; 359 successful precisions below determinant valuation. Maximum precision exponent 32, maximum determinant valuation 91, maximum actual clearing exponent 8 for these generated inputs. 3835 adaptive retries. 168 zero-RHS local cases. Largest savings 91 (determinant) and 24 (Smith), both integral solutions; not representative.
+Nonintegral witness checkpoint 3670, p=7, dimension 5: determinant valuation 33, largest Smith exponent 7, exact exponent 5, successful precision 8. Full matrix and RHS saved in results.json. Reduction relative to determinant exponent 28; relative to Smith exponent 2. This is a synthetic witness, not the principal-level Hecke operator.
+
+## Unresolved arithmetic blocker
+Actual source-specific principal-level Hecke matrix, number field, primitive lattice, ambient Gram form, cross pairing F and admitted vectors remain unavailable. This phase does not reconstruct them, reduce the historical 1048.26974 benchmark, or prove the target bound 2. No Lean replay, GitHub Actions verification, main branch merge or certification change. Do not treat local integer exponents as the master analytic norm without a proved comparison.
