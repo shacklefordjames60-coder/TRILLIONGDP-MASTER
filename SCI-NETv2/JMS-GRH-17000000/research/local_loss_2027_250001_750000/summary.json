@@ -1,0 +1,33 @@
+{
+  "scope": "Executed finite regression and illustrative source-shaped budget cases. Not a master proof.",
+  "checkpointStart": 250001,
+  "checkpointEnd": 750000,
+  "stats": {
+    "cases": 500000,
+    "checks": 2502401,
+    "zeroLoss": 1754,
+    "truncatedWindows": 200000,
+    "nontruncatedWindows": 300000,
+    "strictWindowUpperBound": 419587,
+    "maxLoss": "470537238",
+    "floorTerms": 1333378,
+    "prefixUpdates": 1789600,
+    "sourceRankCases": 600,
+    "strictRankBudgetSavings": 600
+  },
+  "witness": {
+    "checkpoint": 269999,
+    "ell": 2,
+    "h": 19,
+    "b": "35789",
+    "A": "1494",
+    "B": "70084",
+    "loss": "470537238",
+    "factorialVal": "71569",
+    "windowVal": "68591",
+    "carry": "11"
+  },
+  "priorChecks": 6273762,
+  "cumulativeChecks": 8776163,
+  "fullLedger": "Reproduce with node verify.cjs; full 500 group summaries and checksums generated locally. This file is a reduced summary; original full result upload blocked."
+}
