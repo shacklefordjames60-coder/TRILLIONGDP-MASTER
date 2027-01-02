@@ -1,0 +1,233 @@
+{
+  "scope": "Exact rational regression of a source-grounded scalar inequality; no master proof or admissible instance.",
+  "profiles": 3000000,
+  "checks": 9000006,
+  "strict": 3000000,
+  "smallestSlack": "9825108000",
+  "witness": {
+    "L": 56,
+    "j": 1000,
+    "checkpoint": 3001000,
+    "slack": "9825108000"
+  },
+  "group": [
+    {
+      "L": 155,
+      "firstCheckpoint": 3099001,
+      "lastCheckpoint": 3100000,
+      "minSlack": "577174803000",
+      "checksum": "542203691"
+    },
+    {
+      "L": 255,
+      "firstCheckpoint": 3199001,
+      "lastCheckpoint": 3200000,
+      "minSlack": "4228208203000",
+      "checksum": "108446397"
+    },
+    {
+      "L": 355,
+      "firstCheckpoint": 3299001,
+      "lastCheckpoint": 3300000,
+      "minSlack": "15882241603000",
+      "checksum": "618668110"
+    },
+    {
+      "L": 455,
+      "firstCheckpoint": 3399001,
+      "lastCheckpoint": 3400000,
+      "minSlack": "42859275003000",
+      "checksum": "21628816"
+    },
+    {
+      "L": 555,
+      "firstCheckpoint": 3499001,
+      "lastCheckpoint": 3500000,
+      "minSlack": "94879308403000",
+      "checksum": "249288529"
+    },
+    {
+      "L": 655,
+      "firstCheckpoint": 3599001,
+      "lastCheckpoint": 3600000,
+      "minSlack": "184062341803000",
+      "checksum": "216807242"
+    },
+    {
+      "L": 755,
+      "firstCheckpoint": 3699001,
+      "lastCheckpoint": 3700000,
+      "minSlack": "324928375203000",
+      "checksum": "822544962"
+    },
+    {
+      "L": 855,
+      "firstCheckpoint": 3799001,
+      "lastCheckpoint": 3800000,
+      "minSlack": "534397408603000",
+      "checksum": "948061682"
+    },
+    {
+      "L": 955,
+      "firstCheckpoint": 3899001,
+      "lastCheckpoint": 3900000,
+      "minSlack": "831789442003000",
+      "checksum": "458117402"
+    },
+    {
+      "L": 1055,
+      "firstCheckpoint": 3999001,
+      "lastCheckpoint": 4000000,
+      "minSlack": "1238824475403000",
+      "checksum": "200672129"
+    },
+    {
+      "L": 1155,
+      "firstCheckpoint": 4099001,
+      "lastCheckpoint": 4100000,
+      "minSlack": "1779622508803000",
+      "checksum": "6885863"
+    },
+    {
+      "L": 1255,
+      "firstCheckpoint": 4199001,
+      "lastCheckpoint": 4200000,
+      "minSlack": "2480703542203000",
+      "checksum": "691118611"
+    },
+    {
+      "L": 1355,
+      "firstCheckpoint": 4299001,
+      "lastCheckpoint": 4300000,
+      "minSlack": "3370987575603000",
+      "checksum": "50930359"
+    },
+    {
+      "L": 1455,
+      "firstCheckpoint": 4399001,
+      "lastCheckpoint": 4400000,
+      "minSlack": "4481794609003000",
+      "checksum": "867081128"
+    },
+    {
+      "L": 1555,
+      "firstCheckpoint": 4499001,
+      "lastCheckpoint": 4500000,
+      "minSlack": "5846844642403000",
+      "checksum": "903530904"
+    },
+    {
+      "L": 1655,
+      "firstCheckpoint": 4599001,
+      "lastCheckpoint": 4600000,
+      "minSlack": "7502257675803000",
+      "checksum": "907439694"
+    },
+    {
+      "L": 1755,
+      "firstCheckpoint": 4699001,
+      "lastCheckpoint": 4700000,
+      "minSlack": "9486553709203000",
+      "checksum": "609167498"
+    },
+    {
+      "L": 1855,
+      "firstCheckpoint": 4799001,
+      "lastCheckpoint": 4800000,
+      "minSlack": "11840652742603000",
+      "checksum": "722274323"
+    },
+    {
+      "L": 1955,
+      "firstCheckpoint": 4899001,
+      "lastCheckpoint": 4900000,
+      "minSlack": "14607874776003000",
+      "checksum": "943520169"
+    },
+    {
+      "L": 2055,
+      "firstCheckpoint": 4999001,
+      "lastCheckpoint": 5000000,
+      "minSlack": "17833939809403000",
+      "checksum": "952865036"
+    },
+    {
+      "L": 2155,
+      "firstCheckpoint": 5099001,
+      "lastCheckpoint": 5100000,
+      "minSlack": "21566967842803000",
+      "checksum": "413468924"
+    },
+    {
+      "L": 2255,
+      "firstCheckpoint": 5199001,
+      "lastCheckpoint": 5200000,
+      "minSlack": "25857478876203000",
+      "checksum": "971691847"
+    },
+    {
+      "L": 2355,
+      "firstCheckpoint": 5299001,
+      "lastCheckpoint": 5300000,
+      "minSlack": "30758392909603000",
+      "checksum": "257093791"
+    },
+    {
+      "L": 2455,
+      "firstCheckpoint": 5399001,
+      "lastCheckpoint": 5400000,
+      "minSlack": "36325029943003000",
+      "checksum": "882434777"
+    },
+    {
+      "L": 2555,
+      "firstCheckpoint": 5499001,
+      "lastCheckpoint": 5500000,
+      "minSlack": "42615109976403000",
+      "checksum": "443674791"
+    },
+    {
+      "L": 2655,
+      "firstCheckpoint": 5599001,
+      "lastCheckpoint": 5600000,
+      "minSlack": "49688753009803000",
+      "checksum": "519973847"
+    },
+    {
+      "L": 2755,
+      "firstCheckpoint": 5699001,
+      "lastCheckpoint": 5700000,
+      "minSlack": "57608479043203000",
+      "checksum": "673691945"
+    },
+    {
+      "L": 2855,
+      "firstCheckpoint": 5799001,
+      "lastCheckpoint": 5800000,
+      "minSlack": "66439208076603000",
+      "checksum": "450389085"
+    },
+    {
+      "L": 2955,
+      "firstCheckpoint": 5899001,
+      "lastCheckpoint": 5900000,
+      "minSlack": "76248260110003000",
+      "checksum": "378825274"
+    },
+    {
+      "L": 3055,
+      "firstCheckpoint": 5999001,
+      "lastCheckpoint": 6000000,
+      "minSlack": "87105355143403000",
+      "checksum": "970960519"
+    }
+  ],
+  "encoding": "checkpoint 3000001+(L-56)*1000+j-1, L=56..3055,j=1..1000; finite rational surrogate profiles, not actual Data P. All profiles reproducible from code. Group summaries sampled every 100 L values.",
+  "constants": {
+    "sourceLocalCoefficient": "exp(180)",
+    "refinedLocalCoefficient": 25,
+    "aggregateBudgetFractionUpper": "1/1000",
+    "sourceFinalCoefficient": 56,
+    "refinedFinalCoefficient": "42+23/log b <43"
+  }
+}
