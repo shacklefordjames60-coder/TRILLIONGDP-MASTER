@@ -1,0 +1,4402 @@
+{
+  "baseline": {
+    "N": 20000,
+    "primes": 2262,
+    "positive": 2142,
+    "negative": 2264,
+    "zero": 15594,
+    "secondMoment": 8413,
+    "maxAbs": 4,
+    "primeSum": -29,
+    "primeTypes": {
+      "principal": 366,
+      "nonprincipal": 762,
+      "inert": 1133,
+      "ramified": 1
+    }
+  },
+  "extended": {
+    "N": 100000,
+    "primes": 9592,
+    "positive": 9872,
+    "negative": 10365,
+    "zero": 79763,
+    "secondMoment": 42081,
+    "maxAbs": 4,
+    "primeSum": -66,
+    "primeTypes": {
+      "principal": 1567,
+      "nonprincipal": 3201,
+      "inert": 4823,
+      "ramified": 1
+    }
+  },
+  "maxNorm": {
+    "num": 459,
+    "den": 2603
+  },
+  "maxPrefix": 32,
+  "checks": 495564,
+  "records": [
+    {
+      "id": 101,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2500
+      }
+    },
+    {
+      "id": 102,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2501,
+        "hi": 5000
+      }
+    },
+    {
+      "id": 103,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 5001,
+        "hi": 7500
+      }
+    },
+    {
+      "id": 104,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 7501,
+        "hi": 10000
+      }
+    },
+    {
+      "id": 105,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12500
+      }
+    },
+    {
+      "id": 106,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12501,
+        "hi": 15000
+      }
+    },
+    {
+      "id": 107,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 15001,
+        "hi": 17500
+      }
+    },
+    {
+      "id": 108,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 17501,
+        "hi": 20000
+      }
+    },
+    {
+      "id": 109,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 20001,
+        "hi": 22500
+      }
+    },
+    {
+      "id": 110,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 22501,
+        "hi": 25000
+      }
+    },
+    {
+      "id": 111,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 25001,
+        "hi": 27500
+      }
+    },
+    {
+      "id": 112,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 27501,
+        "hi": 30000
+      }
+    },
+    {
+      "id": 113,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 30001,
+        "hi": 32500
+      }
+    },
+    {
+      "id": 114,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 32501,
+        "hi": 35000
+      }
+    },
+    {
+      "id": 115,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 35001,
+        "hi": 37500
+      }
+    },
+    {
+      "id": 116,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 37501,
+        "hi": 40000
+      }
+    },
+    {
+      "id": 117,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 40001,
+        "hi": 42500
+      }
+    },
+    {
+      "id": 118,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 42501,
+        "hi": 45000
+      }
+    },
+    {
+      "id": 119,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 45001,
+        "hi": 47500
+      }
+    },
+    {
+      "id": 120,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 47501,
+        "hi": 50000
+      }
+    },
+    {
+      "id": 121,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 50001,
+        "hi": 52500
+      }
+    },
+    {
+      "id": 122,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 52501,
+        "hi": 55000
+      }
+    },
+    {
+      "id": 123,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 55001,
+        "hi": 57500
+      }
+    },
+    {
+      "id": 124,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 57501,
+        "hi": 60000
+      }
+    },
+    {
+      "id": 125,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 60001,
+        "hi": 62500
+      }
+    },
+    {
+      "id": 126,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 62501,
+        "hi": 65000
+      }
+    },
+    {
+      "id": 127,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 65001,
+        "hi": 67500
+      }
+    },
+    {
+      "id": 128,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 67501,
+        "hi": 70000
+      }
+    },
+    {
+      "id": 129,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 70001,
+        "hi": 72500
+      }
+    },
+    {
+      "id": 130,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 72501,
+        "hi": 75000
+      }
+    },
+    {
+      "id": 131,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 75001,
+        "hi": 77500
+      }
+    },
+    {
+      "id": 132,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 77501,
+        "hi": 80000
+      }
+    },
+    {
+      "id": 133,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 80001,
+        "hi": 82500
+      }
+    },
+    {
+      "id": 134,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 82501,
+        "hi": 85000
+      }
+    },
+    {
+      "id": 135,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 85001,
+        "hi": 87500
+      }
+    },
+    {
+      "id": 136,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 87501,
+        "hi": 90000
+      }
+    },
+    {
+      "id": 137,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 90001,
+        "hi": 92500
+      }
+    },
+    {
+      "id": 138,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 92501,
+        "hi": 95000
+      }
+    },
+    {
+      "id": 139,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 95001,
+        "hi": 97500
+      }
+    },
+    {
+      "id": 140,
+      "topic": "Theta/eta exact comparison",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 97501,
+        "hi": 100000
+      }
+    },
+    {
+      "id": 141,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 734,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 367
+      }
+    },
+    {
+      "id": 142,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 604,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 302
+      }
+    },
+    {
+      "id": 143,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 562,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 281
+      }
+    },
+    {
+      "id": 144,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 558,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 279
+      }
+    },
+    {
+      "id": 145,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 526,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 263
+      }
+    },
+    {
+      "id": 146,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 524,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 262
+      }
+    },
+    {
+      "id": 147,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 520,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 260
+      }
+    },
+    {
+      "id": 148,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 496,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 248
+      }
+    },
+    {
+      "id": 149,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 506,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 253
+      }
+    },
+    {
+      "id": 150,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 494,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 247
+      }
+    },
+    {
+      "id": 151,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 484,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 242
+      }
+    },
+    {
+      "id": 152,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 482,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 241
+      }
+    },
+    {
+      "id": 153,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 484,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 242
+      }
+    },
+    {
+      "id": 154,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 490,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 245
+      }
+    },
+    {
+      "id": 155,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 472,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 236
+      }
+    },
+    {
+      "id": 156,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 470,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 235
+      }
+    },
+    {
+      "id": 157,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 488,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 244
+      }
+    },
+    {
+      "id": 158,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 456,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 228
+      }
+    },
+    {
+      "id": 159,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 440,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 220
+      }
+    },
+    {
+      "id": 160,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 476,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 238
+      }
+    },
+    {
+      "id": 161,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 452,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 226
+      }
+    },
+    {
+      "id": 162,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 462,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 231
+      }
+    },
+    {
+      "id": 163,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 474,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 237
+      }
+    },
+    {
+      "id": 164,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 460,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 230
+      }
+    },
+    {
+      "id": 165,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 436,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 218
+      }
+    },
+    {
+      "id": 166,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 436,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 218
+      }
+    },
+    {
+      "id": 167,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 464,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 232
+      }
+    },
+    {
+      "id": 168,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 420,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 210
+      }
+    },
+    {
+      "id": 169,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 474,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 237
+      }
+    },
+    {
+      "id": 170,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 442,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 221
+      }
+    },
+    {
+      "id": 171,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 440,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 220
+      }
+    },
+    {
+      "id": 172,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 448,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 224
+      }
+    },
+    {
+      "id": 173,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 456,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 228
+      }
+    },
+    {
+      "id": 174,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 424,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 212
+      }
+    },
+    {
+      "id": 175,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 430,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 215
+      }
+    },
+    {
+      "id": 176,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 442,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 221
+      }
+    },
+    {
+      "id": 177,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 444,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 222
+      }
+    },
+    {
+      "id": 178,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 444,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 222
+      }
+    },
+    {
+      "id": 179,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 436,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 218
+      }
+    },
+    {
+      "id": 180,
+      "topic": "Cubic polynomial gcd and Frobenius trace/determinant",
+      "checks": 434,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "primes": 217
+      }
+    },
+    {
+      "id": 181,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2500
+      }
+    },
+    {
+      "id": 182,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2501,
+        "hi": 5000
+      }
+    },
+    {
+      "id": 183,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 5001,
+        "hi": 7500
+      }
+    },
+    {
+      "id": 184,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 7501,
+        "hi": 10000
+      }
+    },
+    {
+      "id": 185,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12500
+      }
+    },
+    {
+      "id": 186,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12501,
+        "hi": 15000
+      }
+    },
+    {
+      "id": 187,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 15001,
+        "hi": 17500
+      }
+    },
+    {
+      "id": 188,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 17501,
+        "hi": 20000
+      }
+    },
+    {
+      "id": 189,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 20001,
+        "hi": 22500
+      }
+    },
+    {
+      "id": 190,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 22501,
+        "hi": 25000
+      }
+    },
+    {
+      "id": 191,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 25001,
+        "hi": 27500
+      }
+    },
+    {
+      "id": 192,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 27501,
+        "hi": 30000
+      }
+    },
+    {
+      "id": 193,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 30001,
+        "hi": 32500
+      }
+    },
+    {
+      "id": 194,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 32501,
+        "hi": 35000
+      }
+    },
+    {
+      "id": 195,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 35001,
+        "hi": 37500
+      }
+    },
+    {
+      "id": 196,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 37501,
+        "hi": 40000
+      }
+    },
+    {
+      "id": 197,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 40001,
+        "hi": 42500
+      }
+    },
+    {
+      "id": 198,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 42501,
+        "hi": 45000
+      }
+    },
+    {
+      "id": 199,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 45001,
+        "hi": 47500
+      }
+    },
+    {
+      "id": 200,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 47501,
+        "hi": 50000
+      }
+    },
+    {
+      "id": 201,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 50001,
+        "hi": 52500
+      }
+    },
+    {
+      "id": 202,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 52501,
+        "hi": 55000
+      }
+    },
+    {
+      "id": 203,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 55001,
+        "hi": 57500
+      }
+    },
+    {
+      "id": 204,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 57501,
+        "hi": 60000
+      }
+    },
+    {
+      "id": 205,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 60001,
+        "hi": 62500
+      }
+    },
+    {
+      "id": 206,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 62501,
+        "hi": 65000
+      }
+    },
+    {
+      "id": 207,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 65001,
+        "hi": 67500
+      }
+    },
+    {
+      "id": 208,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 67501,
+        "hi": 70000
+      }
+    },
+    {
+      "id": 209,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 70001,
+        "hi": 72500
+      }
+    },
+    {
+      "id": 210,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 72501,
+        "hi": 75000
+      }
+    },
+    {
+      "id": 211,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 75001,
+        "hi": 77500
+      }
+    },
+    {
+      "id": 212,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 77501,
+        "hi": 80000
+      }
+    },
+    {
+      "id": 213,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 80001,
+        "hi": 82500
+      }
+    },
+    {
+      "id": 214,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 82501,
+        "hi": 85000
+      }
+    },
+    {
+      "id": 215,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 85001,
+        "hi": 87500
+      }
+    },
+    {
+      "id": 216,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 87501,
+        "hi": 90000
+      }
+    },
+    {
+      "id": 217,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 90001,
+        "hi": 92500
+      }
+    },
+    {
+      "id": 218,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 92501,
+        "hi": 95000
+      }
+    },
+    {
+      "id": 219,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 95001,
+        "hi": 97500
+      }
+    },
+    {
+      "id": 220,
+      "topic": "Independent Euler reconstruction",
+      "checks": 2500,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 97501,
+        "hi": 100000
+      }
+    },
+    {
+      "id": 221,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 402,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2500
+      }
+    },
+    {
+      "id": 222,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 309,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2501,
+        "hi": 5000
+      }
+    },
+    {
+      "id": 223,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 287,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 5001,
+        "hi": 7500
+      }
+    },
+    {
+      "id": 224,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 282,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 7501,
+        "hi": 10000
+      }
+    },
+    {
+      "id": 225,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 268,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12500
+      }
+    },
+    {
+      "id": 226,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 264,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12501,
+        "hi": 15000
+      }
+    },
+    {
+      "id": 227,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 265,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 15001,
+        "hi": 17500
+      }
+    },
+    {
+      "id": 228,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 251,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 17501,
+        "hi": 20000
+      }
+    },
+    {
+      "id": 229,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 254,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 20001,
+        "hi": 22500
+      }
+    },
+    {
+      "id": 230,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 250,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 22501,
+        "hi": 25000
+      }
+    },
+    {
+      "id": 231,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 243,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 25001,
+        "hi": 27500
+      }
+    },
+    {
+      "id": 232,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 245,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 27501,
+        "hi": 30000
+      }
+    },
+    {
+      "id": 233,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 243,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 30001,
+        "hi": 32500
+      }
+    },
+    {
+      "id": 234,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 247,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 32501,
+        "hi": 35000
+      }
+    },
+    {
+      "id": 235,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 238,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 35001,
+        "hi": 37500
+      }
+    },
+    {
+      "id": 236,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 237,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 37501,
+        "hi": 40000
+      }
+    },
+    {
+      "id": 237,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 244,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 40001,
+        "hi": 42500
+      }
+    },
+    {
+      "id": 238,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 229,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 42501,
+        "hi": 45000
+      }
+    },
+    {
+      "id": 239,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 220,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 45001,
+        "hi": 47500
+      }
+    },
+    {
+      "id": 240,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 239,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 47501,
+        "hi": 50000
+      }
+    },
+    {
+      "id": 241,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 229,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 50001,
+        "hi": 52500
+      }
+    },
+    {
+      "id": 242,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 232,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 52501,
+        "hi": 55000
+      }
+    },
+    {
+      "id": 243,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 238,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 55001,
+        "hi": 57500
+      }
+    },
+    {
+      "id": 244,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 232,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 57501,
+        "hi": 60000
+      }
+    },
+    {
+      "id": 245,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 218,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 60001,
+        "hi": 62500
+      }
+    },
+    {
+      "id": 246,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 219,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 62501,
+        "hi": 65000
+      }
+    },
+    {
+      "id": 247,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 234,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 65001,
+        "hi": 67500
+      }
+    },
+    {
+      "id": 248,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 212,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 67501,
+        "hi": 70000
+      }
+    },
+    {
+      "id": 249,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 238,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 70001,
+        "hi": 72500
+      }
+    },
+    {
+      "id": 250,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 222,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 72501,
+        "hi": 75000
+      }
+    },
+    {
+      "id": 251,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 221,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 75001,
+        "hi": 77500
+      }
+    },
+    {
+      "id": 252,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 227,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 77501,
+        "hi": 80000
+      }
+    },
+    {
+      "id": 253,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 229,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 80001,
+        "hi": 82500
+      }
+    },
+    {
+      "id": 254,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 213,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 82501,
+        "hi": 85000
+      }
+    },
+    {
+      "id": 255,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 216,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 85001,
+        "hi": 87500
+      }
+    },
+    {
+      "id": 256,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 221,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 87501,
+        "hi": 90000
+      }
+    },
+    {
+      "id": 257,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 222,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 90001,
+        "hi": 92500
+      }
+    },
+    {
+      "id": 258,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 223,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 92501,
+        "hi": 95000
+      }
+    },
+    {
+      "id": 259,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 219,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 95001,
+        "hi": 97500
+      }
+    },
+    {
+      "id": 260,
+      "topic": "Prime-power logarithmic coefficients by cycle type",
+      "checks": 218,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 97501,
+        "hi": 100000
+      }
+    },
+    {
+      "id": 261,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 34,
+        "den": 3806,
+        "triangle": 2414
+      }
+    },
+    {
+      "id": 262,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 8,
+        "den": 3206,
+        "triangle": 2206
+      }
+    },
+    {
+      "id": 263,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 199,
+        "den": 2961,
+        "triangle": 1859
+      }
+    },
+    {
+      "id": 264,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 34,
+        "den": 2838,
+        "triangle": 1840
+      }
+    },
+    {
+      "id": 265,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 12,
+        "den": 2802,
+        "triangle": 1874
+      }
+    },
+    {
+      "id": 266,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 272,
+        "den": 2752,
+        "triangle": 1866
+      }
+    },
+    {
+      "id": 267,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 56,
+        "den": 2795,
+        "triangle": 1852
+      }
+    },
+    {
+      "id": 268,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 57,
+        "den": 2595,
+        "triangle": 1737
+      }
+    },
+    {
+      "id": 269,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 222,
+        "den": 2568,
+        "triangle": 1738
+      }
+    },
+    {
+      "id": 270,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 459,
+        "den": 2603,
+        "triangle": 1761
+      }
+    },
+    {
+      "id": 271,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 81,
+        "den": 2614,
+        "triangle": 1795
+      }
+    },
+    {
+      "id": 272,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 168,
+        "den": 2463,
+        "triangle": 1530
+      }
+    },
+    {
+      "id": 273,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 176,
+        "den": 2501,
+        "triangle": 1662
+      }
+    },
+    {
+      "id": 274,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 138,
+        "den": 2648,
+        "triangle": 1770
+      }
+    },
+    {
+      "id": 275,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 70,
+        "den": 2514,
+        "triangle": 1648
+      }
+    },
+    {
+      "id": 276,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 148,
+        "den": 2402,
+        "triangle": 1542
+      }
+    },
+    {
+      "id": 277,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 69,
+        "den": 2632,
+        "triangle": 1543
+      }
+    },
+    {
+      "id": 278,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 370,
+        "den": 2369,
+        "triangle": 1554
+      }
+    },
+    {
+      "id": 279,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 251,
+        "den": 2372,
+        "triangle": 1691
+      }
+    },
+    {
+      "id": 280,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 7,
+        "den": 2417,
+        "triangle": 1705
+      }
+    },
+    {
+      "id": 281,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 19,
+        "den": 2433,
+        "triangle": 1659
+      }
+    },
+    {
+      "id": 282,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 110,
+        "den": 2318,
+        "triangle": 1676
+      }
+    },
+    {
+      "id": 283,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 23,
+        "den": 2481,
+        "triangle": 1639
+      }
+    },
+    {
+      "id": 284,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 296,
+        "den": 2374,
+        "triangle": 1528
+      }
+    },
+    {
+      "id": 285,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 12,
+        "den": 2231,
+        "triangle": 1354
+      }
+    },
+    {
+      "id": 286,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 56,
+        "den": 2250,
+        "triangle": 1420
+      }
+    },
+    {
+      "id": 287,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 384,
+        "den": 2393,
+        "triangle": 1626
+      }
+    },
+    {
+      "id": 288,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 22,
+        "den": 2206,
+        "triangle": 1542
+      }
+    },
+    {
+      "id": 289,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 98,
+        "den": 2535,
+        "triangle": 1714
+      }
+    },
+    {
+      "id": 290,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 107,
+        "den": 2363,
+        "triangle": 1463
+      }
+    },
+    {
+      "id": 291,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 238,
+        "den": 2326,
+        "triangle": 1404
+      }
+    },
+    {
+      "id": 292,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 178,
+        "den": 2369,
+        "triangle": 1620
+      }
+    },
+    {
+      "id": 293,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 94,
+        "den": 2357,
+        "triangle": 1528
+      }
+    },
+    {
+      "id": 294,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 40,
+        "den": 2225,
+        "triangle": 1346
+      }
+    },
+    {
+      "id": 295,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 49,
+        "den": 2263,
+        "triangle": 1479
+      }
+    },
+    {
+      "id": 296,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 111,
+        "den": 2385,
+        "triangle": 1701
+      }
+    },
+    {
+      "id": 297,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 101,
+        "den": 2387,
+        "triangle": 1537
+      }
+    },
+    {
+      "id": 298,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 33,
+        "den": 2380,
+        "triangle": 1741
+      }
+    },
+    {
+      "id": 299,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 157,
+        "den": 2275,
+        "triangle": 1507
+      }
+    },
+    {
+      "id": 300,
+      "topic": "Exact signed weighted norm and triangle bounds",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 37,
+        "den": 2235,
+        "triangle": 1311
+      }
+    },
+    {
+      "id": 301,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -3049,
+        "prefixMax": 16,
+        "weightMax": 367
+      }
+    },
+    {
+      "id": 302,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 564,
+        "prefixMax": 9,
+        "weightMax": 302
+      }
+    },
+    {
+      "id": 303,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -2392,
+        "prefixMax": 18,
+        "weightMax": 281
+      }
+    },
+    {
+      "id": 304,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 2198,
+        "prefixMax": 23,
+        "weightMax": 279
+      }
+    },
+    {
+      "id": 305,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 541,
+        "prefixMax": 7,
+        "weightMax": 263
+      }
+    },
+    {
+      "id": 306,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -88,
+        "prefixMax": 8,
+        "weightMax": 262
+      }
+    },
+    {
+      "id": 307,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 1182,
+        "prefixMax": 18,
+        "weightMax": 260
+      }
+    },
+    {
+      "id": 308,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -657,
+        "prefixMax": 13,
+        "weightMax": 248
+      }
+    },
+    {
+      "id": 309,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -2488,
+        "prefixMax": 17,
+        "weightMax": 253
+      }
+    },
+    {
+      "id": 310,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 885,
+        "prefixMax": 17,
+        "weightMax": 247
+      }
+    },
+    {
+      "id": 311,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 2930,
+        "prefixMax": 20,
+        "weightMax": 242
+      }
+    },
+    {
+      "id": 312,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -438,
+        "prefixMax": 15,
+        "weightMax": 241
+      }
+    },
+    {
+      "id": 313,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 1477,
+        "prefixMax": 14,
+        "weightMax": 242
+      }
+    },
+    {
+      "id": 314,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 3057,
+        "prefixMax": 23,
+        "weightMax": 245
+      }
+    },
+    {
+      "id": 315,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -1452,
+        "prefixMax": 19,
+        "weightMax": 236
+      }
+    },
+    {
+      "id": 316,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 1030,
+        "prefixMax": 11,
+        "weightMax": 235
+      }
+    },
+    {
+      "id": 317,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 1871,
+        "prefixMax": 19,
+        "weightMax": 244
+      }
+    },
+    {
+      "id": 318,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 3284,
+        "prefixMax": 23,
+        "weightMax": 228
+      }
+    },
+    {
+      "id": 319,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -907,
+        "prefixMax": 13,
+        "weightMax": 220
+      }
+    },
+    {
+      "id": 320,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -2947,
+        "prefixMax": 24,
+        "weightMax": 238
+      }
+    },
+    {
+      "id": 321,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 1338,
+        "prefixMax": 17,
+        "weightMax": 226
+      }
+    },
+    {
+      "id": 322,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -1210,
+        "prefixMax": 15,
+        "weightMax": 231
+      }
+    },
+    {
+      "id": 323,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 2606,
+        "prefixMax": 23,
+        "weightMax": 237
+      }
+    },
+    {
+      "id": 324,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 2057,
+        "prefixMax": 20,
+        "weightMax": 230
+      }
+    },
+    {
+      "id": 325,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -410,
+        "prefixMax": 10,
+        "weightMax": 218
+      }
+    },
+    {
+      "id": 326,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -279,
+        "prefixMax": 10,
+        "weightMax": 218
+      }
+    },
+    {
+      "id": 327,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -3201,
+        "prefixMax": 23,
+        "weightMax": 232
+      }
+    },
+    {
+      "id": 328,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -812,
+        "prefixMax": 15,
+        "weightMax": 210
+      }
+    },
+    {
+      "id": 329,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -1926,
+        "prefixMax": 16,
+        "weightMax": 237
+      }
+    },
+    {
+      "id": 330,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -1472,
+        "prefixMax": 14,
+        "weightMax": 221
+      }
+    },
+    {
+      "id": 331,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 2047,
+        "prefixMax": 21,
+        "weightMax": 220
+      }
+    },
+    {
+      "id": 332,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 62,
+        "prefixMax": 15,
+        "weightMax": 224
+      }
+    },
+    {
+      "id": 333,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -355,
+        "prefixMax": 11,
+        "weightMax": 228
+      }
+    },
+    {
+      "id": 334,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 1235,
+        "prefixMax": 12,
+        "weightMax": 212
+      }
+    },
+    {
+      "id": 335,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -146,
+        "prefixMax": 10,
+        "weightMax": 215
+      }
+    },
+    {
+      "id": 336,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 1030,
+        "prefixMax": 21,
+        "weightMax": 221
+      }
+    },
+    {
+      "id": 337,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -3118,
+        "prefixMax": 22,
+        "weightMax": 222
+      }
+    },
+    {
+      "id": 338,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -1634,
+        "prefixMax": 15,
+        "weightMax": 222
+      }
+    },
+    {
+      "id": 339,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": 683,
+        "prefixMax": 15,
+        "weightMax": 218
+      }
+    },
+    {
+      "id": 340,
+      "topic": "Abel summation and finite prefix envelope",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "weightedSum": -2577,
+        "prefixMax": 32,
+        "weightMax": 217
+      }
+    },
+    {
+      "id": 341,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 36,
+        "den": 2738
+      }
+    },
+    {
+      "id": 342,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 184,
+        "den": 2362
+      }
+    },
+    {
+      "id": 343,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 92,
+        "den": 2108
+      }
+    },
+    {
+      "id": 344,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 139,
+        "den": 2168
+      }
+    },
+    {
+      "id": 345,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 127,
+        "den": 2080
+      }
+    },
+    {
+      "id": 346,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 61,
+        "den": 1992
+      }
+    },
+    {
+      "id": 347,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 194,
+        "den": 1946
+      }
+    },
+    {
+      "id": 348,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 171,
+        "den": 1942
+      }
+    },
+    {
+      "id": 349,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 19,
+        "den": 1904
+      }
+    },
+    {
+      "id": 350,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 54,
+        "den": 1906
+      }
+    },
+    {
+      "id": 351,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 26,
+        "den": 1812
+      }
+    },
+    {
+      "id": 352,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 192,
+        "den": 1974
+      }
+    },
+    {
+      "id": 353,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 163,
+        "den": 1860
+      }
+    },
+    {
+      "id": 354,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 35,
+        "den": 1922
+      }
+    },
+    {
+      "id": 355,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 178,
+        "den": 1866
+      }
+    },
+    {
+      "id": 356,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 211,
+        "den": 1742
+      }
+    },
+    {
+      "id": 357,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 1,
+        "den": 1888
+      }
+    },
+    {
+      "id": 358,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 25,
+        "den": 1888
+      }
+    },
+    {
+      "id": 359,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 123,
+        "den": 1704
+      }
+    },
+    {
+      "id": 360,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 68,
+        "den": 1764
+      }
+    },
+    {
+      "id": 361,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 316,
+        "den": 1738
+      }
+    },
+    {
+      "id": 362,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 66,
+        "den": 1746
+      }
+    },
+    {
+      "id": 363,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 103,
+        "den": 1756
+      }
+    },
+    {
+      "id": 364,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 76,
+        "den": 1862
+      }
+    },
+    {
+      "id": 365,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 71,
+        "den": 1628
+      }
+    },
+    {
+      "id": 366,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 105,
+        "den": 1636
+      }
+    },
+    {
+      "id": 367,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 71,
+        "den": 1832
+      }
+    },
+    {
+      "id": 368,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 95,
+        "den": 1594
+      }
+    },
+    {
+      "id": 369,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 46,
+        "den": 1858
+      }
+    },
+    {
+      "id": 370,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 117,
+        "den": 1632
+      }
+    },
+    {
+      "id": 371,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 82,
+        "den": 1560
+      }
+    },
+    {
+      "id": 372,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 97,
+        "den": 1722
+      }
+    },
+    {
+      "id": 373,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 24,
+        "den": 1746
+      }
+    },
+    {
+      "id": 374,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 263,
+        "den": 1598
+      }
+    },
+    {
+      "id": 375,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 109,
+        "den": 1704
+      }
+    },
+    {
+      "id": 376,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 31,
+        "den": 1686
+      }
+    },
+    {
+      "id": 377,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 66,
+        "den": 1692
+      }
+    },
+    {
+      "id": 378,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 70,
+        "den": 1696
+      }
+    },
+    {
+      "id": 379,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 107,
+        "den": 1772
+      }
+    },
+    {
+      "id": 380,
+      "topic": "Zero-sum weights: sharp centered L1 bound 3/2",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "num": 24,
+        "den": 1724
+      }
+    },
+    {
+      "id": 381,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-28264",
+        "varA": "126446",
+        "varW": "2879914"
+      }
+    },
+    {
+      "id": 382,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "7840",
+        "varA": "93000",
+        "varW": "1894588"
+      }
+    },
+    {
+      "id": 383,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-21686",
+        "varA": "71680",
+        "varW": "1683612"
+      }
+    },
+    {
+      "id": 384,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "28017",
+        "varA": "75872",
+        "varW": "1632672"
+      }
+    },
+    {
+      "id": 385,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "8471",
+        "varA": "69942",
+        "varW": "1501130"
+      }
+    },
+    {
+      "id": 386,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "8592",
+        "varA": "69688",
+        "varW": "1463196"
+      }
+    },
+    {
+      "id": 387,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-17548",
+        "varA": "68104",
+        "varW": "1427611"
+      }
+    },
+    {
+      "id": 388,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "11446",
+        "varA": "62460",
+        "varW": "1301271"
+      }
+    },
+    {
+      "id": 389,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-23817",
+        "varA": "62322",
+        "varW": "1352658"
+      }
+    },
+    {
+      "id": 390,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "4316",
+        "varA": "61828",
+        "varW": "1305732"
+      }
+    },
+    {
+      "id": 391,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-21920",
+        "varA": "60948",
+        "varW": "1151752"
+      }
+    },
+    {
+      "id": 392,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-8268",
+        "varA": "53140",
+        "varW": "1319850"
+      }
+    },
+    {
+      "id": 393,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "29109",
+        "varA": "60741",
+        "varW": "1209353"
+      }
+    },
+    {
+      "id": 394,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-14520",
+        "varA": "61696",
+        "varW": "1184440"
+      }
+    },
+    {
+      "id": 395,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "6798",
+        "varA": "53283",
+        "varW": "1169300"
+      }
+    },
+    {
+      "id": 396,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-7670",
+        "varA": "51684",
+        "varW": "1198680"
+      }
+    },
+    {
+      "id": 397,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-19104",
+        "varA": "51204",
+        "varW": "1331364"
+      }
+    },
+    {
+      "id": 398,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "1878",
+        "varA": "53595",
+        "varW": "1086356"
+      }
+    },
+    {
+      "id": 399,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-17786",
+        "varA": "49276",
+        "varW": "1066931"
+      }
+    },
+    {
+      "id": 400,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "27914",
+        "varA": "58021",
+        "varW": "1117324"
+      }
+    },
+    {
+      "id": 401,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-2630",
+        "varA": "52740",
+        "varW": "1076068"
+      }
+    },
+    {
+      "id": 402,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-3030",
+        "varA": "55898",
+        "varW": "1150140"
+      }
+    },
+    {
+      "id": 403,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-21704",
+        "varA": "56642",
+        "varW": "1259372"
+      }
+    },
+    {
+      "id": 404,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "20627",
+        "varA": "53761",
+        "varW": "1136289"
+      }
+    },
+    {
+      "id": 405,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-683",
+        "varA": "45117",
+        "varW": "1042213"
+      }
+    },
+    {
+      "id": 406,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-23052",
+        "varA": "43536",
+        "varW": "923072"
+      }
+    },
+    {
+      "id": 407,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "5951",
+        "varA": "52543",
+        "varW": "1071711"
+      }
+    },
+    {
+      "id": 408,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "19690",
+        "varA": "44516",
+        "varW": "896180"
+      }
+    },
+    {
+      "id": 409,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "21854",
+        "varA": "54104",
+        "varW": "1276226"
+      }
+    },
+    {
+      "id": 410,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "2735",
+        "varA": "48390",
+        "varW": "1032606"
+      }
+    },
+    {
+      "id": 411,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "18848",
+        "varA": "47131",
+        "varW": "1041944"
+      }
+    },
+    {
+      "id": 412,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-11055",
+        "varA": "51735",
+        "varW": "1112711"
+      }
+    },
+    {
+      "id": 413,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-8337",
+        "varA": "49427",
+        "varW": "1177299"
+      }
+    },
+    {
+      "id": 414,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-7210",
+        "varA": "44259",
+        "varW": "987444"
+      }
+    },
+    {
+      "id": 415,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-7695",
+        "varA": "46866",
+        "varW": "937700"
+      }
+    },
+    {
+      "id": 416,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-7987",
+        "varA": "53524",
+        "varW": "947834"
+      }
+    },
+    {
+      "id": 417,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "-8524",
+        "varA": "43445",
+        "varW": "1120388"
+      }
+    },
+    {
+      "id": 418,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "1416",
+        "varA": "49532",
+        "varW": "1041477"
+      }
+    },
+    {
+      "id": 419,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "4104",
+        "varA": "47424",
+        "varW": "1001713"
+      }
+    },
+    {
+      "id": 420,
+      "topic": "Exact centered Cauchy-Schwarz covariance",
+      "checks": 1,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "cov": "6531",
+        "varA": "40120",
+        "varW": "998816"
+      }
+    },
+    {
+      "id": 421,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 5646,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 1,
+        "hi": 2500
+      }
+    },
+    {
+      "id": 422,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6092,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 2501,
+        "hi": 5000
+      }
+    },
+    {
+      "id": 423,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6236,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 5001,
+        "hi": 7500
+      }
+    },
+    {
+      "id": 424,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6326,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 7501,
+        "hi": 10000
+      }
+    },
+    {
+      "id": 425,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6388,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 10001,
+        "hi": 12500
+      }
+    },
+    {
+      "id": 426,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6443,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 12501,
+        "hi": 15000
+      }
+    },
+    {
+      "id": 427,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6477,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 15001,
+        "hi": 17500
+      }
+    },
+    {
+      "id": 428,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6518,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 17501,
+        "hi": 20000
+      }
+    },
+    {
+      "id": 429,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6547,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 20001,
+        "hi": 22500
+      }
+    },
+    {
+      "id": 430,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6568,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 22501,
+        "hi": 25000
+      }
+    },
+    {
+      "id": 431,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6598,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 25001,
+        "hi": 27500
+      }
+    },
+    {
+      "id": 432,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6616,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 27501,
+        "hi": 30000
+      }
+    },
+    {
+      "id": 433,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6633,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 30001,
+        "hi": 32500
+      }
+    },
+    {
+      "id": 434,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6649,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 32501,
+        "hi": 35000
+      }
+    },
+    {
+      "id": 435,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6671,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 35001,
+        "hi": 37500
+      }
+    },
+    {
+      "id": 436,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6682,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 37501,
+        "hi": 40000
+      }
+    },
+    {
+      "id": 437,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6694,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 40001,
+        "hi": 42500
+      }
+    },
+    {
+      "id": 438,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6716,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 42501,
+        "hi": 45000
+      }
+    },
+    {
+      "id": 439,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6726,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 45001,
+        "hi": 47500
+      }
+    },
+    {
+      "id": 440,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6728,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 47501,
+        "hi": 50000
+      }
+    },
+    {
+      "id": 441,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6747,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 50001,
+        "hi": 52500
+      }
+    },
+    {
+      "id": 442,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6758,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 52501,
+        "hi": 55000
+      }
+    },
+    {
+      "id": 443,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6760,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 55001,
+        "hi": 57500
+      }
+    },
+    {
+      "id": 444,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6776,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 57501,
+        "hi": 60000
+      }
+    },
+    {
+      "id": 445,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6788,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 60001,
+        "hi": 62500
+      }
+    },
+    {
+      "id": 446,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6792,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 62501,
+        "hi": 65000
+      }
+    },
+    {
+      "id": 447,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6797,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 65001,
+        "hi": 67500
+      }
+    },
+    {
+      "id": 448,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6810,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 67501,
+        "hi": 70000
+      }
+    },
+    {
+      "id": 449,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6814,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 70001,
+        "hi": 72500
+      }
+    },
+    {
+      "id": 450,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6824,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 72501,
+        "hi": 75000
+      }
+    },
+    {
+      "id": 451,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6831,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 75001,
+        "hi": 77500
+      }
+    },
+    {
+      "id": 452,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6832,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 77501,
+        "hi": 80000
+      }
+    },
+    {
+      "id": 453,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6843,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 80001,
+        "hi": 82500
+      }
+    },
+    {
+      "id": 454,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6852,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 82501,
+        "hi": 85000
+      }
+    },
+    {
+      "id": 455,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6858,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 85001,
+        "hi": 87500
+      }
+    },
+    {
+      "id": 456,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6865,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 87501,
+        "hi": 90000
+      }
+    },
+    {
+      "id": 457,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6866,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 90001,
+        "hi": 92500
+      }
+    },
+    {
+      "id": 458,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6878,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 92501,
+        "hi": 95000
+      }
+    },
+    {
+      "id": 459,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6875,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 95001,
+        "hi": 97500
+      }
+    },
+    {
+      "id": 460,
+      "topic": "Prime-specific formal logarithmic derivative identities",
+      "checks": 6880,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "lo": 97501,
+        "hi": 100000
+      }
+    },
+    {
+      "id": 461,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 55,
+        "nonprincipal": 124,
+        "ramified": 1,
+        "traceSum": -13,
+        "principalWitness": [
+          59,
+          101
+        ],
+        "nonprincipalWitness": 2
+      }
+    },
+    {
+      "id": 462,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 52,
+        "nonprincipal": 100,
+        "ramified": 0,
+        "traceSum": 4,
+        "principalWitness": [
+          2539,
+          2647
+        ],
+        "nonprincipalWitness": 2531
+      }
+    },
+    {
+      "id": 463,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 40,
+        "nonprincipal": 96,
+        "ramified": 0,
+        "traceSum": -16,
+        "principalWitness": [
+          5087,
+          5107
+        ],
+        "nonprincipalWitness": 5003
+      }
+    },
+    {
+      "id": 464,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 46,
+        "nonprincipal": 88,
+        "ramified": 0,
+        "traceSum": 4,
+        "principalWitness": [
+          7537,
+          7547
+        ],
+        "nonprincipalWitness": 7507
+      }
+    },
+    {
+      "id": 465,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 45,
+        "nonprincipal": 86,
+        "ramified": 0,
+        "traceSum": 4,
+        "principalWitness": [
+          10067,
+          10133
+        ],
+        "nonprincipalWitness": 10007
+      }
+    },
+    {
+      "id": 466,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 44,
+        "nonprincipal": 90,
+        "ramified": 0,
+        "traceSum": -2,
+        "principalWitness": [
+          12653,
+          12659
+        ],
+        "nonprincipalWitness": 12539
+      }
+    },
+    {
+      "id": 467,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 43,
+        "nonprincipal": 90,
+        "ramified": 0,
+        "traceSum": -4,
+        "principalWitness": [
+          15083,
+          15091
+        ],
+        "nonprincipalWitness": 15031
+      }
+    },
+    {
+      "id": 468,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 41,
+        "nonprincipal": 88,
+        "ramified": 0,
+        "traceSum": -6,
+        "principalWitness": [
+          17519,
+          17539
+        ],
+        "nonprincipalWitness": 17509
+      }
+    },
+    {
+      "id": 469,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 39,
+        "nonprincipal": 91,
+        "ramified": 0,
+        "traceSum": -13,
+        "principalWitness": [
+          20143,
+          20149
+        ],
+        "nonprincipalWitness": 20011
+      }
+    },
+    {
+      "id": 470,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 44,
+        "nonprincipal": 75,
+        "ramified": 0,
+        "traceSum": 13,
+        "principalWitness": [
+          22543,
+          22549
+        ],
+        "nonprincipalWitness": 22541
+      }
+    },
+    {
+      "id": 471,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 43,
+        "nonprincipal": 80,
+        "ramified": 0,
+        "traceSum": 6,
+        "principalWitness": [
+          25073,
+          25111
+        ],
+        "nonprincipalWitness": 25013
+      }
+    },
+    {
+      "id": 472,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 35,
+        "nonprincipal": 81,
+        "ramified": 0,
+        "traceSum": -11,
+        "principalWitness": [
+          27581,
+          27583
+        ],
+        "nonprincipalWitness": 27509
+      }
+    },
+    {
+      "id": 473,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 42,
+        "nonprincipal": 83,
+        "ramified": 0,
+        "traceSum": 1,
+        "principalWitness": [
+          30097,
+          30109
+        ],
+        "nonprincipalWitness": 30047
+      }
+    },
+    {
+      "id": 474,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 45,
+        "nonprincipal": 73,
+        "ramified": 0,
+        "traceSum": 17,
+        "principalWitness": [
+          32507,
+          32531
+        ],
+        "nonprincipalWitness": 32503
+      }
+    },
+    {
+      "id": 475,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 35,
+        "nonprincipal": 87,
+        "ramified": 0,
+        "traceSum": -17,
+        "principalWitness": [
+          35053,
+          35083
+        ],
+        "nonprincipalWitness": 35081
+      }
+    },
+    {
+      "id": 476,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 36,
+        "nonprincipal": 76,
+        "ramified": 0,
+        "traceSum": -4,
+        "principalWitness": [
+          37529,
+          37537
+        ],
+        "nonprincipalWitness": 37517
+      }
+    },
+    {
+      "id": 477,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 34,
+        "nonprincipal": 74,
+        "ramified": 0,
+        "traceSum": -6,
+        "principalWitness": [
+          40009,
+          40193
+        ],
+        "nonprincipalWitness": 40013
+      }
+    },
+    {
+      "id": 478,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 43,
+        "nonprincipal": 65,
+        "ramified": 0,
+        "traceSum": 21,
+        "principalWitness": [
+          42533,
+          42577
+        ],
+        "nonprincipalWitness": 42589
+      }
+    },
+    {
+      "id": 479,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 37,
+        "nonprincipal": 76,
+        "ramified": 0,
+        "traceSum": -2,
+        "principalWitness": [
+          45061,
+          45127
+        ],
+        "nonprincipalWitness": 45013
+      }
+    },
+    {
+      "id": 480,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 38,
+        "nonprincipal": 93,
+        "ramified": 0,
+        "traceSum": -17,
+        "principalWitness": [
+          47507,
+          47527
+        ],
+        "nonprincipalWitness": 47501
+      }
+    },
+    {
+      "id": 481,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 41,
+        "nonprincipal": 70,
+        "ramified": 0,
+        "traceSum": 12,
+        "principalWitness": [
+          50119,
+          50153
+        ],
+        "nonprincipalWitness": 50033
+      }
+    },
+    {
+      "id": 482,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 40,
+        "nonprincipal": 82,
+        "ramified": 0,
+        "traceSum": -2,
+        "principalWitness": [
+          52511,
+          52571
+        ],
+        "nonprincipalWitness": 52517
+      }
+    },
+    {
+      "id": 483,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 40,
+        "nonprincipal": 79,
+        "ramified": 0,
+        "traceSum": 1,
+        "principalWitness": [
+          55117,
+          55147
+        ],
+        "nonprincipalWitness": 55001
+      }
+    },
+    {
+      "id": 484,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 42,
+        "nonprincipal": 67,
+        "ramified": 0,
+        "traceSum": 17,
+        "principalWitness": [
+          57527,
+          57559
+        ],
+        "nonprincipalWitness": 57503
+      }
+    },
+    {
+      "id": 485,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 34,
+        "nonprincipal": 71,
+        "ramified": 0,
+        "traceSum": -3,
+        "principalWitness": [
+          60077,
+          60101
+        ],
+        "nonprincipalWitness": 60013
+      }
+    },
+    {
+      "id": 486,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 32,
+        "nonprincipal": 72,
+        "ramified": 0,
+        "traceSum": -8,
+        "principalWitness": [
+          62539,
+          62563
+        ],
+        "nonprincipalWitness": 62507
+      }
+    },
+    {
+      "id": 487,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 36,
+        "nonprincipal": 83,
+        "ramified": 0,
+        "traceSum": -11,
+        "principalWitness": [
+          65027,
+          65071
+        ],
+        "nonprincipalWitness": 65011
+      }
+    },
+    {
+      "id": 488,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 35,
+        "nonprincipal": 72,
+        "ramified": 0,
+        "traceSum": -2,
+        "principalWitness": [
+          67523,
+          67537
+        ],
+        "nonprincipalWitness": 67511
+      }
+    },
+    {
+      "id": 489,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 36,
+        "nonprincipal": 85,
+        "ramified": 0,
+        "traceSum": -13,
+        "principalWitness": [
+          70181,
+          70271
+        ],
+        "nonprincipalWitness": 70001
+      }
+    },
+    {
+      "id": 490,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 36,
+        "nonprincipal": 75,
+        "ramified": 0,
+        "traceSum": -3,
+        "principalWitness": [
+          72613,
+          72643
+        ],
+        "nonprincipalWitness": 72551
+      }
+    },
+    {
+      "id": 491,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 38,
+        "nonprincipal": 63,
+        "ramified": 0,
+        "traceSum": 13,
+        "principalWitness": [
+          75011,
+          75193
+        ],
+        "nonprincipalWitness": 75029
+      }
+    },
+    {
+      "id": 492,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 39,
+        "nonprincipal": 75,
+        "ramified": 0,
+        "traceSum": 3,
+        "principalWitness": [
+          77549,
+          77551
+        ],
+        "nonprincipalWitness": 77513
+      }
+    },
+    {
+      "id": 493,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 35,
+        "nonprincipal": 77,
+        "ramified": 0,
+        "traceSum": -7,
+        "principalWitness": [
+          80141,
+          80173
+        ],
+        "nonprincipalWitness": 80021
+      }
+    },
+    {
+      "id": 494,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 36,
+        "nonprincipal": 65,
+        "ramified": 0,
+        "traceSum": 7,
+        "principalWitness": [
+          82507,
+          82571
+        ],
+        "nonprincipalWitness": 82549
+      }
+    },
+    {
+      "id": 495,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 36,
+        "nonprincipal": 74,
+        "ramified": 0,
+        "traceSum": -2,
+        "principalWitness": [
+          85009,
+          85049
+        ],
+        "nonprincipalWitness": 85021
+      }
+    },
+    {
+      "id": 496,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 44,
+        "nonprincipal": 68,
+        "ramified": 0,
+        "traceSum": 20,
+        "principalWitness": [
+          87517,
+          87523
+        ],
+        "nonprincipalWitness": 87539
+      }
+    },
+    {
+      "id": 497,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 30,
+        "nonprincipal": 77,
+        "ramified": 0,
+        "traceSum": -17,
+        "principalWitness": [
+          90011,
+          90023
+        ],
+        "nonprincipalWitness": 90001
+      }
+    },
+    {
+      "id": 498,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 35,
+        "nonprincipal": 84,
+        "ramified": 0,
+        "traceSum": -14,
+        "principalWitness": [
+          92593,
+          92623
+        ],
+        "nonprincipalWitness": 92507
+      }
+    },
+    {
+      "id": 499,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 38,
+        "nonprincipal": 66,
+        "ramified": 0,
+        "traceSum": 10,
+        "principalWitness": [
+          95003,
+          95071
+        ],
+        "nonprincipalWitness": 95021
+      }
+    },
+    {
+      "id": 500,
+      "topic": "Exact prime-count discrepancy and sharpness witnesses",
+      "checks": 3,
+      "status": "PASS_AT_STATED_SCOPE",
+      "detail": {
+        "principal": 27,
+        "nonprincipal": 80,
+        "ramified": 0,
+        "traceSum": -26,
+        "principalWitness": [
+          97523,
+          97549
+        ],
+        "nonprincipalWitness": 97501
+      }
+    }
+  ]
+}
